@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="난방기 아이콘">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff8f4"/><stop offset="1" stop-color="#fbe6dc"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f6ded2"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <circle cx="86" cy="76" r="48" fill="#c8452a" opacity=".08"/>
+  <circle cx="318" cy="232" r="52" fill="#c8452a" opacity=".06"/>
+  <g fill="none" stroke="#c8452a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="112" y="150" width="176" height="96" rx="14" fill="url(#body)"/>
+    <path d="M132 176h136M132 196h136M132 216h136"/>
+    <path d="M136 246v14M200 246v14M264 246v14"/>
+  </g>
+  <g fill="none" stroke="#e08a63" stroke-width="6" stroke-linecap="round">
+    <path d="M148 128c18-12 18-24 0-36M200 128c18-12 18-24 0-36M252 128c18-12 18-24 0-36"/>
+    <path d="M148 96c-8-6-8-12 0-18M200 96c-8-6-8-12 0-18M252 96c-8-6-8-12 0-18"/>
+  </g>
+  <circle cx="320" cy="92" r="26" fill="#f2b27a" opacity=".35"/>
+</svg>

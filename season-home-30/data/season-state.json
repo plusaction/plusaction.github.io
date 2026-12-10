@@ -1,0 +1,12 @@
+{
+  "season": "winter",
+  "name": "겨울",
+  "month": 12,
+  "syncedAt": "2026-12-10",
+  "previousSeason": "winter",
+  "pack": "data/packs/winter.js",
+  "backup": "data/backups/products-winter-20261210.js",
+  "catalogSeason": "winter",
+  "verified": "30개·시즌 일치·rank 1~30",
+  "source": "manual-sync"
+}

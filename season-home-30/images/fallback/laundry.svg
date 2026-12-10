@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="의류건조기 아이콘">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#faf7ff"/><stop offset="1" stop-color="#ebe4fb"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e6dff8"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <circle cx="312" cy="70" r="46" fill="#6b46c9" opacity=".08"/>
+  <circle cx="82" cy="236" r="50" fill="#6b46c9" opacity=".06"/>
+  <g fill="none" stroke="#6b46c9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="130" y="46" width="140" height="212" rx="18" fill="url(#body)"/>
+    <circle cx="200" cy="160" r="52" fill="#ffffff"/>
+    <circle cx="200" cy="160" r="34" opacity=".45"/>
+    <circle cx="160" cy="76" r="5" fill="#6b46c9"/>
+    <path d="M226 70h24"/>
+  </g>
+  <g fill="none" stroke="#a58ae0" stroke-width="5" stroke-linecap="round">
+    <path d="M176 176c10-18 38-18 48 0"/>
+    <path d="M180 148h40"/>
+  </g>
+  <g fill="none" stroke="#a58ae0" stroke-width="5" stroke-linecap="round">
+    <path d="M300 132c10 8 10 18 0 26M316 124c14 12 14 30 0 42"/>
+  </g>
+</svg>
