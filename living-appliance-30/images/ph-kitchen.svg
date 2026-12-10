@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="식기세척기·주방가전 이미지 준비 중">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#dfe5ec"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.24" cy="0.14" r="0.8">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7f93a6"/>
+      <stop offset="0.5" stop-color="#3d556c"/>
+      <stop offset="1" stop-color="#7f93a6"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#g)"/>
+  <rect width="400" height="300" fill="url(#glow)"/>
+  <circle cx="200" cy="146" r="98" fill="none" stroke="url(#metal)" stroke-opacity="0.35" stroke-width="1.6"/>
+  <circle cx="200" cy="146" r="80" fill="none" stroke="#2f4a63" stroke-opacity="0.1" stroke-width="1"/>
+  <g fill="none" stroke="#2f4a63" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.86">
+    <rect x="104" y="74" width="192" height="152" rx="12"/><path d="M104 108h192"/><path d="M120 91h44"/><circle cx="266" cy="91" r="6"/><path d="M136 132h128"/><path d="M150 132v56M200 132v56M250 132v56"/><path d="M136 188h128"/>
+  </g>
+  <text x="200" y="272" text-anchor="middle" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif"
+        font-size="16" font-weight="600" fill="#5c6b7a" letter-spacing="0.02em">식기세척기·주방가전</text>
+  <text x="200" y="34" text-anchor="middle" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif"
+        font-size="11" font-weight="700" fill="#9aa8b6" letter-spacing="0.18em">IMAGE PLACEHOLDER</text>
+</svg>
