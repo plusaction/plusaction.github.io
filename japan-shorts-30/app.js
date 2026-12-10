@@ -131,6 +131,7 @@
     $('setsGrid').innerHTML = setsHTML();
     $('guideGrid').innerHTML = guidesHTML();
     $('cmbar').hidden = state.compare.length === 0;
+    $('cmbar').style.display = state.compare.length ? 'flex' : 'none';
     $('cmCount').textContent = state.compare.length;
   }
 
