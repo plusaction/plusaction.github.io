@@ -7,7 +7,7 @@
 - 가격 기준일: 2026-12-10 (쿠팡 판매가. 쿠팡 파트너스 제휴 링크 ID AF8029035)
 - 언어: 한국어 (ko-KR)
 - 운영 형태: 개인 큐레이션. 모든 구매 버튼은 쿠팡 파트너스 단축 링크(ID AF8029035)이며, 구매자 결제 금액은 제휴 여부와 무관하게 같습니다.
-- 구조화 데이터: 홈은 ItemList(30개) + FAQPage(6문항), 비교 가이드 3편은 Article + FAQPage JSON-LD를 제공합니다.
+- 구조화 데이터: 홈은 ItemList(30개) + FAQPage(6문항), 비교 가이드 5편은 Article + FAQPage JSON-LD를 제공합니다.
 
 ## 시즌 자동 전환 구조
 
@@ -37,7 +37,7 @@
 - [자주 묻는 질문](https://plusaction.github.io/season-home-30/#guide-faq)
 - [사이트맵](https://plusaction.github.io/season-home-30/sitemap.xml)
 
-## 비교 가이드 3편과 핵심 결론
+## 비교 가이드 5편과 핵심 결론
 
 ### 1. 기화식 vs 가습·청정 복합 vs 복합식 가습기
 URL: https://plusaction.github.io/season-home-30/guides/humidifier-guide.html
@@ -62,6 +62,22 @@ URL: https://plusaction.github.io/season-home-30/guides/robot-vacuum-vs-stick.ht
 - 절반 가격의 올인원은 드리미 L10s Ultra Gen3 532,530원. 3년 총액 약 772,530원으로 가장 낮습니다.
 - 카펫·차량·침대는 무선이 먼저. 다이슨 V12 디텍트 슬림 714,980원(레이저 헤드), LG 코드제로 A9S + 올인원타워 977,600원.
 - 로봇과 무선은 역할이 다릅니다. 로봇+스틱 조합이 바닥 청소 시간을 가장 많이 줄입니다.
+
+### 4. 삼성 그랑데 AI 10kg vs LG 트롬 10kg 건조기
+URL: https://plusaction.github.io/season-home-30/guides/dryer-samsung-vs-lg.html
+
+- 삼성 비스포크 그랑데 AI 슬림 건조기 10kg(DV10BB8440GH) 915,000원(정가 1,298,000원), LG 트롬 건조기 10kg(RH10WTA) 847,450원(정가 1,190,000원)으로 차이는 67,550원입니다.
+- 둘 다 10kg 히트펌프 1등급입니다. 삼성은 코스 40여 종·소음 62dB, LG는 코스 30여 종·소음 63dB입니다.
+- LG는 1회 1.5kWh 안팎(주택용 200원/kWh 기준 약 300원), 본체 2년·모터 10년 보증입니다.
+- 삼성은 설치 공간 폭 70cm·깊이 90cm가 필요합니다. 직렬 설치는 세탁기 모델 호환을 먼저 확인하세요.
+
+### 5. LG 스타일러 5벌 vs 삼성 비스포크 에어드레서
+URL: https://plusaction.github.io/season-home-30/guides/styler-vs-airdresser.html
+
+- LG 스타일러 오브제컬렉션 5벌(SC5MBR42) 1,429,000원(정가 1,693,000원), 삼성 비스포크 에어드레서(DF18CB8600ER) 874,120원(정가 1,605,400원)으로 차이는 554,880원입니다.
+- 수용량은 5벌과 4벌, 1회 전기는 0.6kWh(약 120원)와 0.7kWh(약 140원)입니다. 둘 다 살균 99.9%·코스 20여 종입니다.
+- LG는 팬츠 크리저가 내장입니다. 삼성은 정가 대비 45.5% 할인된 가격입니다.
+- 둘 다 젖은 옷 건조용이 아닙니다. 자리가 좁다면 LG 스타일러 슬림 3벌 599,000원이 대안입니다.
 
 ## 겨울 30선 요약 (2026-12-10 쿠팡 판매가)
 
