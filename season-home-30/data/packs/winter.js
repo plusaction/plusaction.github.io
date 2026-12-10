@@ -70,7 +70,7 @@
       fallback: "images/fallback/climate.svg",
       affiliateUrl: "https://link.coupang.com/a/jmvA71StP2",
       affiliateType: "partners",
-      searchQuery: "LG 퓨리케어 360 공기청정기 AS183HWWA",
+      searchQuery: "LG 퓨리케어 360 공기청정기 AS186HWWL",
       season: 'winter'
     },
     {
@@ -109,7 +109,7 @@
       fallback: "images/fallback/climate.svg",
       affiliateUrl: "https://link.coupang.com/a/jmuPjn9dGS",
       affiliateType: "partners",
-      searchQuery: "삼성 블루스카이 5500 공기청정기 AX60R5080WD",
+      searchQuery: "삼성 블루스카이 5500 AP70F06103RTD",
       season: 'winter'
     },
     {
@@ -148,7 +148,7 @@
       fallback: "images/fallback/climate.svg",
       affiliateUrl: "https://link.coupang.com/a/jmuRMsR6QK",
       affiliateType: "partners",
-      searchQuery: "다이슨 퓨리파이어 핫앤쿨 HP09",
+      searchQuery: "다이슨 핫앤쿨 HP2",
       season: 'winter'
     },
     {
@@ -175,7 +175,7 @@
       fallback: "images/fallback/climate.svg",
       affiliateUrl: "https://link.coupang.com/a/jmuVBgAzBI",
       affiliateType: "partners",
-      searchQuery: "다이슨 휴미디파이 AM10 가습기",
+      searchQuery: "다이슨 휴미디파이 PH2",
       season: 'winter'
     },
     {
@@ -202,7 +202,7 @@
       fallback: "images/fallback/climate.svg",
       affiliateUrl: "https://link.coupang.com/a/jmuXb3lZyS",
       affiliateType: "partners",
-      searchQuery: "위닉스 올바른 가습기 5L WJU-350",
+      searchQuery: "위닉스 올바른 가습기 7.5L",
       season: 'winter'
     },
     {
@@ -229,7 +229,7 @@
       fallback: "images/fallback/climate.svg",
       affiliateUrl: "https://link.coupang.com/a/jmuYyZoKvA",
       affiliateType: "partners",
-      searchQuery: "발뮤다 가습기 ERN-1100SD",
+      searchQuery: "발뮤다 레인 가습기 AHM01JP",
       season: 'winter'
     }
     /* ── 난방기·전기요 ──────────────────────────────────────── */,
@@ -257,7 +257,7 @@
       fallback: "images/fallback/heat.svg",
       affiliateUrl: "https://link.coupang.com/a/jmuZ0tzO4O",
       affiliateType: "partners",
-      searchQuery: "신일 프리미엄 컨벡션히터 SEH-C5000HG",
+      searchQuery: "신일 프리미엄 컨벡터 SEH-PA4001WS",
       season: 'winter'
     },
     {
@@ -284,7 +284,7 @@
       fallback: "images/fallback/heat.svg",
       affiliateUrl: "https://link.coupang.com/a/jmu2zAS6AS",
       affiliateType: "partners",
-      searchQuery: "샤오미 미지아 스마트 히터 온풍기",
+      searchQuery: "샤오미 미지아 그래핀 온풍기 Pro",
       season: 'winter'
     },
     {
@@ -292,7 +292,7 @@
       icon: 'i-heat',
       rank: 9,
       cat: 'heat',
-      brand: '한일',
+      brand: '한일의료기',
       name: "한일의료기 프리미엄 탄소 전기매트 더블 (135×180cm)",
       short: "한일의료기 탄소 전기매트",
       summary: "하루 200원대, 이불 속 난방",
@@ -311,7 +311,7 @@
       fallback: "images/fallback/heat.svg",
       affiliateUrl: "https://link.coupang.com/a/jmu3Xw0uY0",
       affiliateType: "partners",
-      searchQuery: "한일 카본 전기요 더블 HG-1001",
+      searchQuery: "한일의료기 탄소 전기매트 더블",
       season: 'winter'
     },
     {
@@ -319,7 +319,7 @@
       icon: 'i-heat',
       rank: 10,
       cat: 'heat',
-      brand: '보국전자',
+      brand: '포레몽',
       name: "포레몽 프리미엄 온수매트 (퀸 1500×1900, 분리난방)",
       short: "포레몽 온수매트 퀸",
       summary: "물로 데우는 매트, 건조함이 없다",
@@ -338,7 +338,7 @@
       fallback: "images/fallback/heat.svg",
       affiliateUrl: "https://link.coupang.com/a/jmu5laxXmS",
       affiliateType: "partners",
-      searchQuery: "보국전자 온수매트 킹 BKH-12",
+      searchQuery: "포레몽 프리미엄 온수매트 퀸",
       season: 'winter'
     },
     {
@@ -365,7 +365,7 @@
       fallback: "images/fallback/heat.svg",
       affiliateUrl: "https://link.coupang.com/a/jmu6IivnWu",
       affiliateType: "partners",
-      searchQuery: "한경희 세라믹 온풍기 2000W",
+      searchQuery: "한경희 PTC 온풍기 IA-FH5300",
       season: 'winter'
     },
     {
@@ -444,7 +444,7 @@
       fallback: "images/fallback/laundry.svg",
       affiliateUrl: "https://link.coupang.com/a/jmu9tL1Zg4",
       affiliateType: "partners",
-      searchQuery: "삼성 비스포크 그랑데 AI 건조기 10kg DV10BB6740GB",
+      searchQuery: "삼성 비스포크 그랑데 AI 슬림 건조기 DV10BB8440GH",
       season: 'winter'
     },
     {
@@ -483,7 +483,7 @@
       fallback: "images/fallback/laundry.svg",
       affiliateUrl: "https://link.coupang.com/a/jmvaF1WG6e",
       affiliateType: "partners",
-      searchQuery: "LG 트롬 건조기 10kg RH10WTAN",
+      searchQuery: "LG 트롬 건조기 RH10WTA",
       season: 'winter'
     },
     {
@@ -522,7 +522,7 @@
       fallback: "images/fallback/laundry.svg",
       affiliateUrl: "https://link.coupang.com/a/jmvb1ygU1c",
       affiliateType: "partners",
-      searchQuery: "삼성 비스포크 에어드레서 4벌 DF60A8500CG",
+      searchQuery: "삼성 비스포크 에어드레서 DF18CB8600ER",
       season: 'winter'
     },
     {
@@ -561,7 +561,7 @@
       fallback: "images/fallback/laundry.svg",
       affiliateUrl: "https://link.coupang.com/a/jmvdwgEeuO",
       affiliateType: "partners",
-      searchQuery: "LG 스타일러 오브제컬렉션 5벌 S5MB",
+      searchQuery: "LG 스타일러 SC5MBR42",
       season: 'winter'
     },
     {
@@ -569,7 +569,7 @@
       icon: 'i-dry',
       rank: 17,
       cat: 'laundry',
-      brand: '하이얼',
+      brand: '쿠쿠',
       name: "쿠쿠 스테인리스 드럼 미니케어 건조기 3kg (CCD-A0310AW)",
       short: "쿠쿠 미니케어 3kg",
       summary: "1인 가구·아기 옷만 골라 말리는 3kg",
@@ -588,7 +588,7 @@
       fallback: "images/fallback/laundry.svg",
       affiliateUrl: "https://link.coupang.com/a/jmveSIA1OS",
       affiliateType: "partners",
-      searchQuery: "하이얼 미니 건조기 3kg HDT30MW",
+      searchQuery: "쿠쿠 미니케어 건조기 CCD-A0310AW",
       season: 'winter'
     },
     {
@@ -596,7 +596,7 @@
       icon: 'i-dry',
       rank: 18,
       cat: 'laundry',
-      brand: '삼성전자',
+      brand: 'LG전자',
       name: "LG 스타일러 슬림 3벌 (S3BF, 린넨블랙)",
       short: "LG 스타일러 슬림 3벌",
       summary: "폭이 좁은 3벌 스타일러, 현관 옆에 세워 두는 관리",
@@ -615,7 +615,7 @@
       fallback: "images/fallback/laundry.svg",
       affiliateUrl: "https://link.coupang.com/a/jmvgfBB95g",
       affiliateType: "partners",
-      searchQuery: "삼성 에어드레서 컴팩트 2벌",
+      searchQuery: "LG 스타일러 슬림 S3BF",
       season: 'winter'
     }
     /* ── 로봇·무선청소기 ────────────────────────────────────── */,
@@ -694,7 +694,7 @@
       fallback: "images/fallback/clean.svg",
       affiliateUrl: "https://link.coupang.com/a/jmviI0RcOG",
       affiliateType: "partners",
-      searchQuery: "삼성 비스포크 제트 봇 AI VR90B",
+      searchQuery: "삼성 비스포크 제트 봇 AI VR50T95935B",
       season: 'winter'
     },
     {
@@ -702,7 +702,7 @@
       icon: 'i-clean',
       rank: 21,
       cat: 'clean',
-      brand: '로보락',
+      brand: '드리미',
       name: "드리미 올인원 로봇청소기 (L10s Ultra Gen3)",
       short: "드리미 L10s Ultra Gen3",
       summary: "물걸레 세척·건조·먼지비움까지 도크가 하는 50만원대",
@@ -721,7 +721,7 @@
       fallback: "images/fallback/clean.svg",
       affiliateUrl: "https://link.coupang.com/a/jmvj0HG8B2",
       affiliateType: "partners",
-      searchQuery: "로보락 Q8 Max+ 로봇청소기",
+      searchQuery: "드리미 L10s Ultra Gen3",
       season: 'winter'
     },
     {
@@ -748,7 +748,7 @@
       fallback: "images/fallback/clean.svg",
       affiliateUrl: "https://link.coupang.com/a/jmvldNU4zY",
       affiliateType: "partners",
-      searchQuery: "다이슨 V15 디텍트 무선청소기",
+      searchQuery: "다이슨 V12 디텍트 슬림",
       season: 'winter'
     },
     {
@@ -787,7 +787,7 @@
       fallback: "images/fallback/clean.svg",
       affiliateUrl: "https://link.coupang.com/a/jmvmycYGVo",
       affiliateType: "partners",
-      searchQuery: "LG 코드제로 오브제컬렉션 A9S",
+      searchQuery: "LG 코드제로 A9S 올인원타워 AX958BWE",
       season: 'winter'
     },
     {
@@ -795,7 +795,7 @@
       icon: 'i-clean',
       rank: 24,
       cat: 'clean',
-      brand: '삼성전자',
+      brand: '쿠쿠',
       name: "쿠쿠 파워클론 제트슬림 BLDC 무선청소기 (CVC-JNLE20W)",
       short: "쿠쿠 제트슬림",
       summary: "거치대 겸 스테이션까지 붙은 30만원대 국산",
@@ -814,7 +814,7 @@
       fallback: "images/fallback/clean.svg",
       affiliateUrl: "https://link.coupang.com/a/jmvn4J4EfI",
       affiliateType: "partners",
-      searchQuery: "삼성 비스포크 제트2 VS20C8522TB",
+      searchQuery: "쿠쿠 파워클론 제트슬림 CVC-JNLE20W",
       season: 'winter'
     }
     /* ── 주방 생활가전 ──────────────────────────────────────── */,
@@ -854,7 +854,7 @@
       fallback: "images/fallback/kitchen.svg",
       affiliateUrl: "https://link.coupang.com/a/jmvpoot5wa",
       affiliateType: "partners",
-      searchQuery: "삼성 비스포크 식기세척기 12인용 DW60BG8110BB",
+      searchQuery: "삼성 비스포크 AI 식기세척기 DW80F71Y1UEWS",
       season: 'winter'
     },
     {
@@ -893,7 +893,7 @@
       fallback: "images/fallback/kitchen.svg",
       affiliateUrl: "https://link.coupang.com/a/jmvqG80rm0",
       affiliateType: "partners",
-      searchQuery: "LG 디오스 식기세척기 12인용 DUBJ1EE",
+      searchQuery: "LG 디오스 식기세척기 DUE4BGE",
       season: 'winter'
     },
     {
@@ -901,7 +901,7 @@
       icon: 'i-kitchen',
       rank: 27,
       cat: 'kitchen',
-      brand: '보쉬',
+      brand: '월풀',
       name: "월풀 자동문열림 프리스탠딩 식기세척기 14인용 (WFO3T123PLXD)",
       short: "월풀 14인용 식기세척기",
       summary: "문이 스스로 열리는 14인용, 건조까지 맡기는 수입 가전",
@@ -920,7 +920,7 @@
       fallback: "images/fallback/kitchen.svg",
       affiliateUrl: "https://link.coupang.com/a/jmvr5b5NsG",
       affiliateType: "partners",
-      searchQuery: "보쉬 식기세척기 12인용 SMS4HCI00K",
+      searchQuery: "월풀 자동문열림 식기세척기 WFO3T123PLXD",
       season: 'winter'
     },
     {
@@ -959,7 +959,7 @@
       fallback: "images/fallback/kitchen.svg",
       affiliateUrl: "https://link.coupang.com/a/jmvtqZPZTM",
       affiliateType: "partners",
-      searchQuery: "린클 음식물처리기 LND-02",
+      searchQuery: "린클 프라임300",
       season: 'winter'
     },
     {
@@ -998,7 +998,7 @@
       fallback: "images/fallback/kitchen.svg",
       affiliateUrl: "https://link.coupang.com/a/jmvuIetF4m",
       affiliateType: "partners",
-      searchQuery: "스마트카라 400 프로 음식물처리기",
+      searchQuery: "스마트카라 400 프로2",
       season: 'winter'
     },
     {
@@ -1006,7 +1006,7 @@
       icon: 'i-kitchen',
       rank: 30,
       cat: 'kitchen',
-      brand: '에코플래닛',
+      brand: '미닉스',
       name: "미닉스 더 플렌더 PRO 음식물처리기 (MNFD-120G, 건조분쇄)",
       short: "미닉스 더 플렌더 PRO",
       summary: "35만원대, 음식물처리기 입문",
@@ -1025,7 +1025,7 @@
       fallback: "images/fallback/kitchen.svg",
       affiliateUrl: "https://link.coupang.com/a/jmvvQKcvuK",
       affiliateType: "partners",
-      searchQuery: "에코플래닛 클린업 3세대 음식물처리기",
+      searchQuery: "미닉스 더 플렌더 PRO MNFD-120G",
       season: 'winter'
     }
 
