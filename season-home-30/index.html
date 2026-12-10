@@ -98,20 +98,19 @@
 </header>
 
 <main id="top">
-  <section class="hero">
+  <section class="hero" aria-labelledby="heroTitle">
     <div class="wrap hero-in">
-      <p class="eyebrow" id="heroKicker"><svg class="ic ic-14" aria-hidden="true"><use href="#i-spark"/></svg> 겨울 시즌 · 건조함과 한파</p>
-      <h1 id="heroTitle">건조한 공기와 한파,<br>집이 <span class="hl">먼저</span> 따뜻해야 합니다</h1>
-      <p class="hero-sub" id="heroSub">가습·청정·난방·건조·청소·주방까지, 12월에 실제로 쓰는 순서로 30가지를 줄 세웠습니다. 접속한 달에 따라 30선의 순서와 추천 문구가 바뀝니다.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#catalog" id="heroCta">겨울 시즌 30선 보기</a>
-        <a class="btn btn-ghost" href="#seasons">4계절 전환 구조</a>
+      <div class="hero-top">
+        <span class="hero-badge">TOP 30</span>
+        <p class="hero-kicker" id="heroKicker"><svg class="ic ic-14" aria-hidden="true"><use href="#i-spark"/></svg> 겨울 시즌 · 건조함과 한파</p>
+        <a class="hero-cta" href="#catalog" id="heroCta">겨울 시즌 30선 보기 →</a>
       </div>
-      <dl class="hero-stats">
-        <div><dt>장비</dt><dd>30<small>개</small></dd></div>
-        <div><dt>분류</dt><dd>5<small>개</small></dd></div>
-        <div><dt>가격대</dt><dd id="heroRange">3.7만~163만원</dd></div>
-        <div><dt>지금 시즌</dt><dd id="heroSeason">겨울</dd></div>
+      <h1 class="hero-title" id="heroTitle">건조한 공기와 한파,<br>집이 <span class="hl">먼저</span> 따뜻해야 합니다</h1>
+      <dl class="hero-meta">
+        <div><dt class="sr-only">사이트 구성</dt><dd>생활가전 30선</dd></div>
+        <div><dt class="sr-only">지금 시즌</dt><dd id="heroSeason">겨울</dd></div>
+        <div><dt class="sr-only">가격대</dt><dd id="heroRange">3.7만~163만원</dd></div>
+        <div><dt class="sr-only">가격 기준</dt><dd>2026.12.10 · 쿠팡 파트너스</dd></div>
       </dl>
     </div>
   </section>
@@ -142,10 +141,7 @@
 
   <section class="catalog" id="catalog" aria-labelledby="catalogTitle">
     <div class="wrap">
-      <div class="sec-head">
-        <h2 id="catalogTitle">겨울 30가지 생활가전</h2>
-        <p>시즌 추천순으로 정렬되어 있습니다. 분류·가격대로 좁히고, 최대 3개까지 나란히 비교해 보세요.</p>
-      </div>
+      <h2 class="sr-only" id="catalogTitle">30가지 생활가전</h2>
 
       <div class="controls" id="controls">
         <label class="search" for="search">
