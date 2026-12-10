@@ -201,7 +201,7 @@
 
     { id: 'shimomura-mujin-knife', cat: 'tools', rank: 11, icon: 'i-knife',
       brand: '시모무라', name: '시모무라 무채칼 VSV-02 (화이트)',
-      short: '시모무라 무채칼 VSV-02', summary: '8,300원 — 김장·샐러드 무채 전용',
+      short: '시모무라 무채칼 VSV-02', summary: '김장·샐러드 무채 전용',
       price: 8300, listPrice: 0, priceSource: '쿠팡 판매가 · 2026-12-10 확인',
       checkedAt: '2026-12-10', shipping: '로켓직구', badge: 'value', hot: 6,
       hotNote: '김장·샐러드 쇼츠에 단골', keywords: ['무채칼', '시모무라', '김장'],
@@ -247,7 +247,7 @@
 
     { id: 'iwaki-3p', cat: 'table', rank: 14, icon: 'i-bowl',
       brand: '이와키', name: '이와키 전자레인지용 내열유리 반찬통 3P 세트 (그린)',
-      short: '이와키 내열유리 3P', summary: '3만원대 — 반찬 세 가지 기본 구성',
+      short: '이와키 내열유리 3P', summary: '반찬 세 가지 기본 구성',
       price: 30000, listPrice: 40000, priceSource: '쿠팡 판매가 · 2026-12-10 확인',
       checkedAt: '2026-12-10', shipping: '로켓직구', badge: 'value', hot: 0, hotNote: '',
       keywords: ['반찬통', '내열유리', '3P'],
@@ -292,7 +292,7 @@
 
     { id: 'iwaki-square800', cat: 'table', rank: 17, icon: 'i-bowl',
       brand: '이와키', name: '이와키 오븐글라스 밀폐용기 정사각 800ml',
-      short: '이와키 오븐글라스 800ml', summary: '2만원대 단품 — 반찬 하나부터',
+      short: '이와키 오븐글라스 800ml', summary: '반찬 하나부터 시작하는 단품',
       price: 21900, listPrice: 0, priceSource: '쿠팡 판매가 · 2026-12-10 확인',
       checkedAt: '2026-12-10', shipping: '로켓직구', badge: 'value', hot: 0, hotNote: '',
       keywords: ['오븐글라스', '밀폐용기', '800ml'],
@@ -382,7 +382,7 @@
 
     { id: 'kokubo-laundry-net', cat: 'clean', rank: 23, icon: 'i-brush',
       brand: '코쿠보', name: '코쿠보 세탁망 3종 세트 (속옷·니트·양말)',
-      short: '코쿠보 세탁망 3종', summary: '9,900원 — 옷 늘어남을 막는 기본',
+      short: '코쿠보 세탁망 3종', summary: '옷 늘어남을 막는 기본',
       price: 9900, listPrice: 0, priceSource: '쿠팡 참고가 · 매일 점검에서 갱신',
       checkedAt: '2026-12-10', shipping: '로켓직구', badge: 'solo', hot: 0, hotNote: '',
       keywords: ['세탁망', '코쿠보', '속옷세탁'],
@@ -488,7 +488,7 @@
 
     { id: 'nitori-wood-tray', cat: 'home', rank: 30, icon: 'i-lamp',
       brand: '원목 트레이', name: '원목 트레이 M (32×22cm, 홈카페·소품 정리)',
-      short: '원목 트레이 M', summary: '9,900원 — 컵과 소품을 한 자리에',
+      short: '원목 트레이 M', summary: '컵과 소품을 한 자리에',
       price: 9900, listPrice: 0, priceSource: '쿠팡 참고가 · 매일 점검에서 갱신',
       checkedAt: '2026-12-10', shipping: '국내배송', badge: 'gift', hot: 0, hotNote: '',
       keywords: ['원목트레이', '홈카페', '정리트레이'],
