@@ -1,7 +1,7 @@
 /* 쇼츠 대란 일본 주방·홈 30선 — 상품 데이터
  * 기준일 2026-12-10. 가격은 쿠팡 파트너스에서 확인한 실제 판매가입니다.
- * · affiliateUrl : 쿠팡 파트너스 단축 링크(link.coupang.com/a/…) 또는 추적용 검색 링크
- * · linkType     : 'affiliate'(상품 단축 링크) | 'search'(상품명 검색 + lptag 추적)
+ * · affiliateUrl : 쿠팡 파트너스 개별 상품 단축 링크(link.coupang.com/a/…) — 30개 전부 발급됨
+ * · linkType     : 'affiliate'(상품 단축 링크, 30개) | 'search'(상품명 검색 + lptag 추적, 현재 0개)
  * · image        : images/products/{id}.jpg (실제 사진) 또는 images/fallback/{분류}.svg
  */
 (function () {
