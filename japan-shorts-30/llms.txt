@@ -1,5 +1,5 @@
 # 쇼츠 일본 주방·홈 30선
-> 쇼츠·릴스에서 반복해 본 일본 주방·홈 아이템 30가지를 실제 쿠팡 판매가와 사진으로 정리한 큐레이션. 가격 기준 2026-12-10, 5개 분류 각 6개, 세트 6가지, 비교 가이드 3편.
+> 쇼츠·릴스에서 반복해 본 일본 주방·홈 아이템 30가지를 실제 쿠팡 판매가와 사진으로 정리한 큐레이션. 가격 기준 2026-12-10, 5개 분류 각 6개, 세트 6가지, 비교 가이드 5편.
 
 - 사이트: https://plusaction.github.io/japan-shorts-30/
 - 상품 수: 30개 / 가격 범위 7,800원~114,000원 / 합계 1,001,000원
@@ -25,6 +25,8 @@
 - 야마자키 수납 4종 비교: https://plusaction.github.io/japan-shorts-30/guides/yamazaki-storage-guide.html
 - 일본 조리도구 6종 첫 세팅: https://plusaction.github.io/japan-shorts-30/guides/japanese-kitchen-tools-guide.html
 - 좁은 주방 정리 5단계: https://plusaction.github.io/japan-shorts-30/guides/small-kitchen-organization.html
+- 이와키 내열유리 7개 세트 vs 3P 세트: https://plusaction.github.io/japan-shorts-30/guides/iwaki-set-comparison.html
+- 시모무라 채칼 4종 세트 vs 무채칼: https://plusaction.github.io/japan-shorts-30/guides/shimomura-slicer-vs-mujin.html
 
 ## 30선 요약 (가격 내림차순)
 - 야마자키 슬림2단 식기건조대 — 114,000원 · 싱크대 옆 좁은 틈에 접시 12장 · https://plusaction.github.io/japan-shorts-30/#p=yamazaki-tower-dish-rack
