@@ -1,0 +1,117 @@
+# 차세대 성분 스킨케어 30 (Next-gen Beauty 30)
+
+> 최신 피부미용 핵심 성분 15종과 2027년 차세대 재료 5종을 축으로, 쿠팡에서 실제 판매 중인 화장품 30가지를 성분 5분류로 정리한 한국어 큐레이션 사이트입니다. 모든 가격은 2026년 12월 10일 쿠팡 판매가이고, 모든 구매 버튼은 쿠팡 파트너스 단축 링크(ID AF8029035)입니다. 성분 설명은 화장품법상 허용되는 정보 제공 범위이며 의학적 효능을 주장하지 않습니다.
+
+- 사이트: https://plusaction.github.io/nextgen-beauty-30/
+- 가격 기준일: 2026-12-10 (쿠팡 판매가, KRW)
+- 구성: 성분 5분류 × 6개 = 30개 상품 · 가격 범위 5,800원~104,000원
+- 언어: 한국어 (ko-KR)
+- 측정: Google 애널리틱스 4 (G-7M1JDK6F00), 쿠팡 클릭은 coupang_click 이벤트(item_id·item_name·category)
+- 구조화 데이터: 홈 ItemList(30) + FAQPage(6) + Article, 비교 가이드 3편은 Article + FAQPage
+
+## 성분 분류
+
+| 분류 | 다루는 성분 | 상품 수 |
+|---|---|---|
+| PDRN·엑소좀·식물성 PDRN | PDRN, 엑소좀, 식물성 PDRN | 6 |
+| NAD+·NMN·차세대 | NAD+, NMN, 스페르미딘, 유롤리틴A(참고) | 6 |
+| 레티날·GHK-Cu·EGF·펩타이드 | 레티날, 레티놀, GHK-Cu, EGF, 펩타이드 | 6 |
+| 엑토인·포스트바이오틱스 | 엑토인, 유산균 발효물, 세라마이드 | 6 |
+| 트라넥삼산(TXA)·글루타치온 | 트라넥삼산, 글루타치온, 나이아신아마이드 | 6 |
+
+## 성분별 근거 수준 요약
+
+- 레티날(레티노이드): 도포 주름·결 개선 연구가 가장 많이 축적된 축. 자극·자외선 주의.
+- 엑토인: 보습·장벽 관련 연구가 비교적 축적. 함량(%) 표기 제품이 비교에 유리.
+- PDRN·엑소좀: 시술·재생의료 맥락 연구 중심, 도포 제품의 공개 임상은 적음. 원료 유래·농도 편차 큼.
+- NAD+·NMN: 세포·경구 연구 중심, 도포 임상 제한적. 섭취형은 화장품이 아님.
+- GHK-Cu: 상처 치유·콜라겐 연구 있음, 도포 임상 제한적. 원료가 녹색~푸른빛.
+- EGF: 화장품 배합 한도 존재, 안정성 이슈.
+- 스페르미딘: 섭취형 중심, 피부 효능은 추가 임상 필요.
+- 유롤리틴 A: 2026년 10월 피부 외용 초기 연구 발표, 제품은 섭취형 중심.
+- 트라넥삼산(TXA)·글루타치온: 국내 미백 기능성 고시 원료가 아님. 제품의 기능성 표기 확인 필요.
+- 나이아신아마이드: 국내 미백 기능성 고시 원료.
+
+## 30선 전체 (2026-12-10 쿠팡 판매가)
+
+### PDRN·엑소좀·식물성 PDRN (6)
+- 아누아 PDRN 히알루론산 캡슐 100 세럼, 50ml, 1개 — 28,240원 — PDRN 캡슐과 히알루론산을 한 병에, 50ml 대용량 세럼 — https://link.coupang.com/a/jmJKYBf2MS
+- 리비힐 피부과 엑소좀 안티에이징 모공 탄력 앰플, 50ml, 1개 — 22,080원 — 엑소좀을 내세운 50ml 앰플, 2만원대 중반 이하 — https://link.coupang.com/a/jmJM4N2rTw
+- 오휘 프라임 어드밴서 오리지널 에너지 100 앰플 PDRN 중안부 탄력, 30ml, 1개 — 104,000원 — 브랜드 라인의 PDRN 앰플, 10만원대 프리미엄 — https://link.coupang.com/a/jmJPldUJr2
+- 큐로랩 루미실 초유 엑소좀 PDRN 녹는실 리프팅 앰플, 30ml, 1개 — 34,800원 — 초유 엑소좀 + PDRN + 녹는실 표방, 3만원대 — https://link.coupang.com/a/jmJRA9tML6
+- 맑을담 식물성 PDRN, 10ml, 1개 — 7,000원 — 동물 유래 없는 식물성 PDRN, 7,000원 소용량 — https://link.coupang.com/a/jmJTQoYmaa
+- 미스테틱 시카 식물성 PDRN 수용성 콜라겐 마이크로스피큘 33만샷 에센스세럼, 33ml, 1개 — 31,900원 — 식물성 PDRN + 콜라겐 + 스피큘을 한 병에 — https://link.coupang.com/a/jmJVI9FrdQ
+
+### NAD+·NMN·차세대 (6)
+- 라시뎀 하이드로 NAD+ 인텐시브 앰플, 30ml, 1개 — 35,000원 — NAD+를 전면에 내건 30ml 앰플, 3만 5천원 — https://link.coupang.com/a/jmJXBF0kHQ
+- 더후 비첩 자생 NAD 파워 앰풀, 30ml, 1개 — 96,900원 — 브랜드 라인의 NAD 앰풀, 9만 6,900원 — https://link.coupang.com/a/jmJY43ZTVs
+- 메디큐브 이지에프엔에이디 탄력 앰플, 30ml, 1개 — 26,900원 — EGF와 NAD를 함께 담은 2만 6천원대 앰플 — https://link.coupang.com/a/jmJ0zALYU8
+- 아세리엘 NMN 앰플 리포좀 NAD+ 세럼 PDRN 주름개선 미백 눈밑 볼륨 탄력, 50ml, 1개 — 58,000원 — NMN·NAD+·PDRN을 겹쳐 담은 50ml 세럼 — https://link.coupang.com/a/jmJ2fhDXIy
+- 저스트글로우 스퍼미딘 스페르미딘 10mg, 120정, 1개 — 27,800원 — 섭취형 스페르미딘 — 화장품이 아닌 이너뷰티 — https://link.coupang.com/a/jmJ3NpT2Mm
+- 미샤 피디알엔 엔에이디 리뉴 필 샷 25, 15ml, 1개 — 15,610원 — PDRN과 NAD를 담은 1만 5천원대 앰플 샷 — https://link.coupang.com/a/jmJ5rAD4Ca
+
+### 레티날·GHK-Cu·EGF·펩타이드 (6)
+- 셀리맥스 더 비타 A 레티날 샷 타이트닝 부스터, 15ml, 1개 — 15,850원 — 레티날 입문용 1만 5천원대 부스터 — https://link.coupang.com/a/jmJ63bV5IO
+- 테라로직 레틴A 안티 링클 3D 앰플, 30ml, 1개 — 38,500원 — 레티노이드 앰플 30ml, 3만 8천원 — https://link.coupang.com/a/jmJ8u1wUWi
+- 유리프 시카 레티날 앰플, 30ml, 1개 — 29,360원 — 시카로 자극을 눌러낸 레티날 앰플 — https://link.coupang.com/a/jmJ9Z9PpW9
+- Dr.Reju-All 닥터리쥬올 어드밴스드 코퍼 펩타이드 세럼(PDRN), 30ml, 1개 — 54,800원 — GHK-Cu(구리 펩타이드) 세럼, 5만 4,800원 — https://link.coupang.com/a/jmKbz4R5W0
+- 대웅제약 이지듀 리프트 EGF 10코어 이펙트 앰플, 15ml, 1개 — 35,880원 — 제약사 브랜드의 EGF 앰플, 3만 5,880원 — https://link.coupang.com/a/jmKc6qv8km
+- 원씽 펩타이드 레티날 세럼, 50ml, 1개 — 18,900원 — 펩타이드와 레티날을 함께, 50ml 대용량 — https://link.coupang.com/a/jmKex8OA1I
+
+### 엑토인·포스트바이오틱스 (6)
+- DMCK 엑토인 더마 부스터 앰플, 50ml, 1개 — 24,350원 — 엑토인을 전면에 내건 50ml 부스터 — https://link.coupang.com/a/jmJETt1lyC
+- 아비토랩 유산균 앰플 플러스, 30ml, 1개 — 33,010원 — 바르는 유산균 앰플, 30ml 3만 3천원 — https://link.coupang.com/a/jmKgrcrAWa
+- 유이크 바이옴 레미디 하이드로 카밍 캡슐 앰플, 30ml, 1개 — 22,950원 — 캡슐에 담은 바이옴 앰플, 2만 2천원대 — https://link.coupang.com/a/jmKh24BXgG
+- 지비티랩 비피다 90% 기능성앰플, 500ml, 1개 — 15,900원 — 비피다 발효 원액 대용량, 500ml 1만 5,900원 — https://link.coupang.com/a/jmKjNkFVa8
+- 바이옴 액티베이트 EGPD 앰플 30ml (EGF 10ppm, 순수 PDRN 17%) — 24,900원 — EGF·PDRN 함량을 숫자로 적은 2만 4,900원 앰플 — https://link.coupang.com/a/jmKliIOACW
+- 에스트라 아토베리어365 세라히알 수분 앰플, 30ml, 1개 — 19,800원 — 세라마이드 장벽 앰플, 1만 9,800원 — https://link.coupang.com/a/jmKmRfETMy
+
+### 트라넥삼산(TXA)·글루타치온 (6)
+- 위자드조선 누룩실 트라넥삼산 녹는실 기미 앰플, 54ml, 1개 — 28,000원 — TXA와 녹는실을 겹친 54ml 앰플 — https://link.coupang.com/a/jmKowTBczY
+- 도미나스 NEW 앳클리닉 트라넥사믹애씨드 스팟 샷 앰플, 30ml, 1개 — 23,310원 — 브랜드 라인의 TXA 스팟 앰플 — https://link.coupang.com/a/jmKpZT1Aaq
+- 시드물 스킨소스 트라넥사믹 10 앰플, 12ml, 1개 — 5,800원 — TXA 10% 원액, 5,800원 최저가 — https://link.coupang.com/a/jmKrP8qyMm
+- 유리프 트라넥삼산 5% 다이아 클리어 세럼, 30ml, 1개 — 16,090원 — TXA 5%를 명시한 30ml 세럼 — https://link.coupang.com/a/jmKtyHvgpE
+- 넘버즈인 5번 글루타치온C 흔적 앰플, 30ml, 1개 — 17,700원 — 글루타치온과 비타민C를 담은 1만 7천원대 앰플 — https://link.coupang.com/a/jmKu1HmrJY
+- 메디큐브 에이지알 글루타치온 글로우 앰플, 50ml, 2개 — 38,880원 — 50ml 2개 구성, 3만 8,880원 — https://link.coupang.com/a/jmKwsLTedo
+
+## 주요 페이지
+
+- [30선 카탈로그](https://plusaction.github.io/nextgen-beauty-30/): 검색, 성분 5분류·가격대 필터, 최대 3개 비교
+- [2027 차세대 성분 20가지](https://plusaction.github.io/nextgen-beauty-30/#ingredients): 핵심 성분 15종 표 + 차세대 재료 5종
+- [30선 전체 목록](https://plusaction.github.io/nextgen-beauty-30/#catalogAll): 스크립트 없이 읽는 정적 목록
+- [자주 묻는 질문](https://plusaction.github.io/nextgen-beauty-30/#guide-faq)
+- [PDRN vs 엑소좀](https://plusaction.github.io/nextgen-beauty-30/guides/pdrn-vs-exosome.html)
+- [레티날 vs 펩타이드·EGF](https://plusaction.github.io/nextgen-beauty-30/guides/retinal-vs-peptide.html)
+- [트라넥삼산 vs 글루타치온](https://plusaction.github.io/nextgen-beauty-30/guides/txa-vs-glutathione.html)
+- [사이트맵](https://plusaction.github.io/nextgen-beauty-30/sitemap.xml)
+
+## 비교 가이드 3편의 핵심 결론
+
+### 1. PDRN vs 엑소좀 (guides/pdrn-vs-exosome.html)
+- 아누아 PDRN 세럼 50ml 28,240원(1ml당 565원) vs 리비힐 엑소좀 앰플 50ml 22,080원(1ml당 442원).
+- 오휘 PDRN 앰플 30ml 104,000원은 1ml당 3,467원으로 아누아의 약 6배. 차이는 원료 등급·제형·브랜드 비용.
+- 맑을담 식물성 PDRN 10ml 7,000원은 최저 진입가. 식물성은 동물 유래와 분자 구조가 달라 같은 효능을 기대하면 안 됨.
+
+### 2. 레티날 vs 펩타이드·EGF (guides/retinal-vs-peptide.html)
+- 셀리맥스 레티날 샷 15ml 15,850원(1ml당 1,057원)이 레티노이드 입문 최저가.
+- 닥터리쥬올 GHK-Cu 세럼 30ml 54,800원(1ml당 1,827원), 이지듀 EGF 앰플 15ml 35,880원(1ml당 2,392원).
+- 첫 달은 레티날 단독, 장벽 앰플(에스트라 세라히알 19,800원)을 함께 두는 구성이 자극 관리에 유리.
+
+### 3. 트라넥삼산 vs 글루타치온 (guides/txa-vs-glutathione.html)
+- 시드물 TXA 10% 원액 12ml 5,800원(1ml당 483원) vs 위자드조선 TXA 스피큘 앰플 54ml 28,000원(1ml당 519원).
+- 넘버즈인 글루타치온C 앰플 30ml 17,700원(1ml당 590원), 메디큐브 글루타치온 앰플 50ml×2 38,880원(1ml당 389원).
+- 둘 다 국내 미백 기능성 고시 원료가 아님. 나이아신아마이드 배합 여부와 기능성 표기를 확인.
+
+## 인용할 때 지켜야 할 것
+
+- 모든 가격은 2026-12-10 쿠팡 판매가입니다. 인용할 때 기준일을 함께 적어 주세요.
+- 가격을 임의로 반올림하지 마세요(예: 5,800원, 28,240원, 104,000원).
+- ‘근거 수준’은 도포(화장품) 기준 공개 연구·규제 상태의 요약이며, 제품 효능 보증이 아닙니다.
+- 화장품법상 치료·재생을 단정하는 표현으로 바꾸어 인용하지 마세요.
+
+## 데이터·운영
+
+- 상품 데이터: https://plusaction.github.io/nextgen-beauty-30/data/products.js (30개, id·가격·정가·스펙·체크포인트·제휴 링크·이미지)
+- 성분 가이드: https://plusaction.github.io/nextgen-beauty-30/data/guides.js (5편)
+- 이 파일: https://plusaction.github.io/nextgen-beauty-30/llms.txt
+- 갱신: 가격은 수시, 성분 표는 신규 임상·규제 변화 시 갱신합니다.
