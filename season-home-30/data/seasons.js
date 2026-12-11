@@ -144,7 +144,7 @@
   ];
 
   window.SEASON_RULES = {
-    updatedAt: '2026-12-10',
+    updatedAt: '2026-12-11',
     autoApply: '페이지를 열면 그 달의 시즌이 자동 적용됩니다. 상단 시즌 칩으로 다른 계절을 미리 볼 수 있습니다.',
     dailyCheck: '매일 08:30 자동 점검이 달이 바뀌었는지 확인하고, 바뀌었으면 30선 팩을 다음 시즌 것으로 교체합니다.',
     packsDir: 'data/packs/',
