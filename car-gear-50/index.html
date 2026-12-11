@@ -55,85 +55,139 @@
     </div>
   </section>
 
-<style>
-.pick3{margin:10px 0 4px}
-.pick3-in{max-width:1080px;margin:0 auto;padding:0 14px}
-.pick3 h2{font-size:12.5px;letter-spacing:.02em;color:#6B6F60;margin:0 0 7px;font-weight:800}
-.pick3-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
-.pick3-card{display:flex;flex-direction:column;gap:3px;text-align:left;cursor:pointer;
-  border:1px solid #E4E2D8;background:#fff;border-radius:12px;padding:10px 11px;
-  font:inherit;color:inherit;-webkit-tap-highlight-color:transparent}
-.pick3-card:active{transform:scale(.99)}
-.pick3-card:hover,.pick3-card:focus-visible{border-color:#1F5E43;outline:none}
-.pick3-b{font-size:10.5px;font-weight:800;color:#1F5E43;background:#E7F0E9;border-radius:999px;padding:2px 7px;align-self:flex-start}
-.pick3-n{font-size:13px;font-weight:800;line-height:1.32;letter-spacing:-.01em;margin-top:2px;
-  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.pick3-p{font-size:11.5px;color:#6B6F60}
-@media (max-width:420px){.pick3-n{font-size:12.5px}}
-</style>
-<section class="pick3" aria-label="상황별 추천 3개">
-  <div class="pick3-in">
-    <h2>상황별 추천 3개 · 예산과 용도에 따라 먼저 볼 상품</h2>
-    <div class="pick3-grid">
-    <button type="button" class="pick3-card" data-detail="comet-microfiber"><span class="pick3-b">예산이 먼저</span><span class="pick3-n">코멧 극세사 양면 타월 3개</span><span class="pick3-p">3,240원 · 세차·코팅·광택</span></button>
-    <button type="button" class="pick3-card" data-detail="bolche-macford"><span class="pick3-b">중간에서 무난하게</span><span class="pick3-n">볼체 맥포드 맥세이프 거치대</span><span class="pick3-p">26,230원 · 거치대·무선충전·HUD·방향제</span></button>
-    <button type="button" class="pick3-card" data-detail="icar-x4"><span class="pick3-b">한 번에 제대로</span><span class="pick3-n">아이카 X4 4채널 128GB</span><span class="pick3-p">193,790원 · 블랙박스·주행기록</span></button>
-    </div>
-  </div>
-</section>
 
-<script>/* 상황별 추천 카드 → 상품 상세 */(function(){document.addEventListener("click",function(e){var el=e.target&&e.target.closest?e.target.closest(".pick3-card"):null;if(!el)return;var id=el.getAttribute("data-open")||el.getAttribute("data-detail");if(!id)return;e.preventDefault();location.hash="#p="+encodeURIComponent(id);},true);})();</script>
 
-  <section class="brief" id="brief">
-    <div class="wrap">
-      <p class="brief-who">내 차에 바로 쓰는 차량용품만 골라 비교하는 페이지 (생활가전·캠핑·튜닝 제외)</p>
-      <p class="brief-sub">블랙박스·주행기록, 세차·코팅, 실내 청소·공기압·비상전원, 거치대·HUD·방향제, 매트·안전용품 50개를 실제 판매가와 아쉬운 점까지 함께 적었습니다.</p>
-      <div class="trust">
+  <section class="brief" id="brief" aria-labelledby="briefTitle">
+  <div class="wrap brief-in">
+    <h2 class="sr-only" id="briefTitle">이 페이지 안내</h2>
+    <p class="brief-line">쿠팡 파트너스 제휴 링크 · 구매 시 일정액 수수료</p>
+    <details class="slim trust-more" id="infoFold">
+      <summary>ℹ️ 안내 · 선정 기준 · 주의사항</summary>
+      <div class="slim-body">
+        <p class="brief-who">내 차에 바로 쓰는 차량용품만 골라 비교하는 페이지 (생활가전·캠핑·튜닝 제외)</p>
+        <p class="brief-sub">블랙박스·주행기록, 세차·코팅, 실내 청소·공기압·비상전원, 거치대·HUD·방향제, 매트·안전용품 50개를 실제 판매가와 아쉬운 점까지 함께 적었습니다.</p>
         <p class="trust-line"><b>2026-12-11 확인 판매가</b> · 판매처·쿠폰에 따라 변동 · 쿠팡 파트너스 제휴 링크 포함(구매 시 일정액 수수료)</p>
-        <details class="trust-more">
-          <summary>선정 기준 · 확인 방법 보기</summary>
-          <div class="trust-body">
-            <ul class="trust-list">
+        <ul class="trust-list">
               <li>쿠팡 파트너스에서 실제 판매 중인 상품만 골랐습니다(품절·중복 옵션 제외).</li>
               <li>실판매가 기준 — 정가보다 실제 결제 금액을 먼저 봤습니다.</li>
               <li>같은 분류 안에서도 채널·용량·장착 방식이 다른 제품을 함께 두고 비교합니다.</li>
               <li>상품마다 아쉬운 점과 비추천 대상을 적었습니다. 광고비를 받고 순위를 정하지 않았습니다.</li>
             </ul>
-            <p class="trust-method">가격·구성은 2026-12-11 쿠팡 파트너스 상품 페이지에서 확인했습니다. 단축 링크 50개는 모두 개별 상품 링크이고, 응답과 연결 상품을 확인했습니다.</p>
-            <p class="trust-disc">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 결제 금액은 쿠팡에서 직접 사는 것과 같습니다.</p>
+        <p class="trust-method">가격·구성은 2026-12-11 쿠팡 파트너스 상품 페이지에서 확인했습니다. 단축 링크 50개는 모두 개별 상품 링크이고, 응답과 연결 상품을 확인했습니다.</p>
+        <p class="trust-disc">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 결제 금액은 쿠팡에서 직접 사는 것과 같습니다.</p>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- slim_top:start -->
+<style>
+/* ── 첫 화면 상단 슬림 레이아웃 (2026-12-11) ────────────────── */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.slimin{max-width:1080px;margin:0 auto;padding:0 16px}
+/* 상황별 추천 3개 — 모바일 1단 3줄, 데스크톱 3열 */
+.pick3{margin:9px 0 0}
+.pick3-in{padding:0 16px}
+.pick3 h2{display:flex;align-items:baseline;gap:6px;font-size:12px;letter-spacing:.02em;
+  color:var(--sub,#6c7a74);margin:0 0 6px;font-weight:800}
+.pick3-hint{font-size:10.5px;font-weight:600;opacity:.85}
+.p3-list{display:flex;flex-direction:column;gap:6px}
+.p3{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;column-gap:8px;
+  border:1px solid var(--line,#dde5e1);background:var(--surface,#fff);border-radius:10px;
+  padding:7px 10px;text-align:left;font:inherit;color:inherit;cursor:pointer;
+  -webkit-tap-highlight-color:transparent}
+.p3:active{transform:scale(.995)}
+.p3:hover,.p3:focus-visible{border-color:var(--accent,#0c6b57);outline:none}
+.p3-b{grid-row:1/span 2;align-self:center;font-size:9.5px;font-weight:800;color:var(--accent,#0c6b57);
+  background:var(--accent-soft,rgba(0,0,0,.06));border-radius:999px;padding:3px 6px;white-space:nowrap;line-height:1.25}
+.p3-c{grid-column:2;grid-row:1;min-width:0;display:flex;flex-direction:column}
+.p3-t{font-size:12.5px;font-weight:700;line-height:1.28;letter-spacing:-.01em;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.p3-p{font-size:11px;font-weight:650;color:var(--sub,#6c7a74);line-height:1.3}
+.p3-go{grid-column:3;grid-row:1/span 2;font-size:11px;font-weight:800;color:var(--accent,#0c6b57);white-space:nowrap}
+@media(min-width:760px){
+  .p3-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .p3{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:10px 12px}
+  .p3-b{align-self:flex-start;grid-row:auto}
+  .p3-c{align-self:stretch}
+  .p3-go{align-self:flex-end;margin-top:2px}
+}
+/* 안내 · 주의사항 접이식 */
+.brief{padding:8px 0 0}
+.brief-in{gap:0}
+.brief-line{margin:0 0 7px;font-size:11px;line-height:1.45;color:var(--sub,#6c7a74)}
+.brief-line b{color:var(--ink-2,#38443f);font-weight:700}
+.slim{border:1px solid var(--line,#dde5e1);background:var(--surface,#fff);border-radius:10px}
+.slim>summary{display:flex;align-items:center;gap:6px;padding:9px 11px;font-size:12px;font-weight:700;
+  color:var(--ink-2,#38443f);cursor:pointer;list-style:none;min-height:38px}
+.slim>summary::-webkit-details-marker{display:none}
+.slim>summary::after{content:"▾";margin-left:auto;color:var(--sub,#6c7a74);font-size:11px}
+.slim[open]>summary::after{content:"▴"}
+.slim-body{padding:0 11px 11px;display:flex;flex-direction:column;gap:7px}
+.slim-body .brief-who{font-size:13px}
+.slim-body .brief-what{font-size:12px}
+.slim-body .trust-list{margin:0;padding-left:15px;font-size:11.5px;line-height:1.6;color:var(--sub,#6c7a74)}
+.slim-body .trust-method,.slim-body .trust-disc{margin:0;font-size:11px;line-height:1.55;color:var(--sub,#6c7a74)}
+.slim-body .brief-safety{margin:0}
+/* 한눈에 비교 · 선택 가이드 접이식 */
+.gfold{margin:10px 0 0;border-top:1px solid var(--line,#dde5e1);border-bottom:1px solid var(--line,#dde5e1);
+  background:var(--surface,#fff)}
+.gfold>summary{list-style:none;cursor:pointer;display:block;padding:11px 0}
+.gfold>summary::-webkit-details-marker{display:none}
+.gfold-sum{display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:800;
+  letter-spacing:-.01em;color:var(--ink,#121a18)}
+.gfold-x{margin-left:auto;font-size:11px;font-weight:700;color:var(--accent,#0c6b57)}
+.gfold[open] .gfold-x{font-size:0}
+.gfold[open] .gfold-x::after{content:"접기";font-size:11px}
+.gfold-body .glance{padding-top:10px}
+.gfold-body .decisions{padding-bottom:14px}
+</style>
+<section class="pick3" aria-label="상황별 추천 3개">
+  <div class="pick3-in">
+    <h2>상황별 추천 3개<span class="pick3-hint">예산·용도에 따라 먼저 볼 상품</span></h2>
+    <div class="p3-list">
+      <button type="button" class="p3" data-detail="comet-microfiber"><span class="p3-b">예산이 먼저</span><span class="p3-c"><span class="p3-t">코멧 극세사 양면 타월 3개</span><span class="p3-p">3,240원</span></span><span class="p3-go">보기 ›</span></button>
+      <button type="button" class="p3" data-detail="bolche-macford"><span class="p3-b">중간에서 무난하게</span><span class="p3-c"><span class="p3-t">볼체 맥포드 맥세이프 거치대</span><span class="p3-p">26,230원</span></span><span class="p3-go">보기 ›</span></button>
+      <button type="button" class="p3" data-detail="icar-x4"><span class="p3-b">한 번에 제대로</span><span class="p3-c"><span class="p3-t">아이카 X4 4채널 128GB</span><span class="p3-p">193,790원</span></span><span class="p3-go">보기 ›</span></button>
+    </div>
+  </div>
+</section>
+
+<script>/* 상황별 추천 3개 → 상품 상세 */(function(){document.addEventListener("click",function(e){var el=e.target&&e.target.closest?e.target.closest(".pick3 [data-open], .pick3 [data-detail]"):null;if(!el)return;var id=el.getAttribute("data-open")||el.getAttribute("data-detail");if(!id)return;e.preventDefault();location.hash="#p="+encodeURIComponent(id);},true);})();</script>
+<!-- slim_top:end -->
+
+
+  <details class="gfold" id="glanceFold">
+  <summary><div class="slimin gfold-sum"><span>📊 한눈에 비교 · 선택 가이드</span><span class="gfold-x">펼쳐 보기</span></div></summary>
+  <div class="gfold-body">
+    <section class="glance">
+        <div class="wrap">
+          <div class="glance-head">
+            <h2>한눈에 비교</h2>
+            <p>5개 분류 · 확인 가격대는 2026-12-11 판매가 기준</p>
           </div>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <section class="glance">
-    <div class="wrap">
-      <div class="glance-head">
-        <h2>한눈에 비교</h2>
-        <p>5개 분류 · 확인 가격대는 2026-12-11 판매가 기준</p>
-      </div>
-      <table class="glance-table">
-        <caption class="sr-only">분류별 대상과 확인 가격대</caption>
-        <thead><tr><th scope="col">분류</th><th scope="col">이런 분께</th><th scope="col">확인 가격대</th><th scope="col">바로 보기</th></tr></thead>
-        <tbody>
-<tr><td class="g-name">블랙박스·주행기록<small>주행·주차 기록과 영상 확인</small></td><td>주행·주차 기록과 영상 확인</td><td class="g-price">52,100원~193,790원</td><td><button class="g-go" type="button" data-jump="blackbox" data-from="glance">10개 보기</button></td></tr><tr><td class="g-name">세차·코팅·광택<small>카샴푸·타월·코팅·세차기</small></td><td>카샴푸·타월·코팅·세차기</td><td class="g-price">3,240원~127,900원</td><td><button class="g-go" type="button" data-jump="wash" data-from="glance">10개 보기</button></td></tr><tr><td class="g-name">청소기·공기압·점프스타터<small>실내 청소·타이어·방전 대비</small></td><td>실내 청소·타이어·방전 대비</td><td class="g-price">9,500원~73,720원</td><td><button class="g-go" type="button" data-jump="care" data-from="glance">10개 보기</button></td></tr><tr><td class="g-name">거치대·무선충전·HUD·방향제<small>주행 중 쓰는 장비</small></td><td>주행 중 쓰는 장비</td><td class="g-price">9,880원~29,800원</td><td><button class="g-go" type="button" data-jump="mount" data-from="glance">10개 보기</button></td></tr><tr><td class="g-name">실내매트·햇빛가리개·안전용품<small>실내 관리와 비상 대비</small></td><td>실내 관리와 비상 대비</td><td class="g-price">8,900원~78,000원</td><td><button class="g-go" type="button" data-jump="interior" data-from="glance">10개 보기</button></td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="decisions" id="decisions">
-    <div class="wrap">
-      <div class="glance-head">
-        <h2>먼저 이 세 가지만 정하면 됩니다</h2>
-        <p>질문을 누르면 판단 기준과 후보가 열립니다</p>
-      </div>
-      <div class="dec-grid">
-<details class="dec" open><summary><span>블랙박스, 후방까지 필요할까?</span></summary><div class="dec-body"><p class="dec-a">후방 접촉 사고를 남기려면 2채널입니다. 전방만 필요하면 리드아이 K2(79,990원)로 비용을 줄이고, 전·후방 FHD를 원하면 아이리버 FH1(99,000원)→현대티앤알 UNIQ500(170,190원) 순으로 올라갑니다. 출장 장착권 포함 여부로 실제 비용이 5만~10만원 달라집니다.</p><ul class="dec-points"><li>1채널(전방) = K2 79,990원</li><li>2채널 FHD 입문 = FH1 99,000원 · R1 97,000원</li><li>전후방 FHD + 장착권 = FF2 148,000원 · UNIQ500 170,190원</li><li>32GB는 주행 기록 2~3일 분량</li></ul><button class="dec-go" type="button" data-jump="blackbox" data-from="question">블랙박스 10개 비교하기</button></div></details><details class="dec"><summary><span>세차용품, 5만원으로 어디까지 되나?</span></summary><div class="dec-body"><p class="dec-a">타월 3장(3,240원) + 카샴푸 18.75L(23,000원) + 광택 코트 800ml(24,000원)로 50,240원입니다. 여기에 유리 코팅(19,900원)을 더하면 7만원 선. 주차장에서 물·전원 없이 씻으려면 무선 세차기(62,980원~)를 더해야 합니다.</p><ul class="dec-points"><li>타월은 드라잉용과 실내용을 나눠 쓰세요</li><li>대용량 샴푸는 19kg, 보관 장소가 필요합니다</li><li>코팅제는 1~2개월마다 다시 바르는 소모품</li><li>무선 세차기는 배터리 사용 시간이 관건</li></ul><button class="dec-go" type="button" data-jump="wash" data-from="question">세차·코팅 10개 보기</button></div></details><details class="dec"><summary><span>겨울 대비, 무엇부터 사야 하나?</span></summary><div class="dec-body"><p class="dec-a">공기압 주입기(22,900원)가 1순위입니다. 한 달에 한 번 쓰고, 없으면 주유소까지 가야 합니다. 다음이 점프스타터(59,000원~), 그다음이 소화기(16,380원), 마지막이 정리함(8,900원)입니다.</p><ul class="dec-points"><li>공기압 주입기는 2만원대부터</li><li>점프스타터는 3~6개월마다 충전해야 쓸 수 있습니다</li><li>소화기 0.7kg는 초기 화재용</li><li>정리함은 무거운 공구에 부적합</li></ul><button class="dec-go" type="button" data-jump="care" data-from="question">비상용품 10개 보기</button></div></details>
-      </div>
-    </div>
-  </section>
+          <table class="glance-table">
+            <caption class="sr-only">분류별 대상과 확인 가격대</caption>
+            <thead><tr><th scope="col">분류</th><th scope="col">이런 분께</th><th scope="col">확인 가격대</th><th scope="col">바로 보기</th></tr></thead>
+            <tbody>
+    <tr><td class="g-name">블랙박스·주행기록<small>주행·주차 기록과 영상 확인</small></td><td>주행·주차 기록과 영상 확인</td><td class="g-price">52,100원~193,790원</td><td><button class="g-go" type="button" data-jump="blackbox" data-from="glance">10개 보기</button></td></tr><tr><td class="g-name">세차·코팅·광택<small>카샴푸·타월·코팅·세차기</small></td><td>카샴푸·타월·코팅·세차기</td><td class="g-price">3,240원~127,900원</td><td><button class="g-go" type="button" data-jump="wash" data-from="glance">10개 보기</button></td></tr><tr><td class="g-name">청소기·공기압·점프스타터<small>실내 청소·타이어·방전 대비</small></td><td>실내 청소·타이어·방전 대비</td><td class="g-price">9,500원~73,720원</td><td><button class="g-go" type="button" data-jump="care" data-from="glance">10개 보기</button></td></tr><tr><td class="g-name">거치대·무선충전·HUD·방향제<small>주행 중 쓰는 장비</small></td><td>주행 중 쓰는 장비</td><td class="g-price">9,880원~29,800원</td><td><button class="g-go" type="button" data-jump="mount" data-from="glance">10개 보기</button></td></tr><tr><td class="g-name">실내매트·햇빛가리개·안전용품<small>실내 관리와 비상 대비</small></td><td>실내 관리와 비상 대비</td><td class="g-price">8,900원~78,000원</td><td><button class="g-go" type="button" data-jump="interior" data-from="glance">10개 보기</button></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    <section class="decisions" id="decisions">
+        <div class="wrap">
+          <div class="glance-head">
+            <h2>먼저 이 세 가지만 정하면 됩니다</h2>
+            <p>질문을 누르면 판단 기준과 후보가 열립니다</p>
+          </div>
+          <div class="dec-grid">
+    <details class="dec" open><summary><span>블랙박스, 후방까지 필요할까?</span></summary><div class="dec-body"><p class="dec-a">후방 접촉 사고를 남기려면 2채널입니다. 전방만 필요하면 리드아이 K2(79,990원)로 비용을 줄이고, 전·후방 FHD를 원하면 아이리버 FH1(99,000원)→현대티앤알 UNIQ500(170,190원) 순으로 올라갑니다. 출장 장착권 포함 여부로 실제 비용이 5만~10만원 달라집니다.</p><ul class="dec-points"><li>1채널(전방) = K2 79,990원</li><li>2채널 FHD 입문 = FH1 99,000원 · R1 97,000원</li><li>전후방 FHD + 장착권 = FF2 148,000원 · UNIQ500 170,190원</li><li>32GB는 주행 기록 2~3일 분량</li></ul><button class="dec-go" type="button" data-jump="blackbox" data-from="question">블랙박스 10개 비교하기</button></div></details><details class="dec"><summary><span>세차용품, 5만원으로 어디까지 되나?</span></summary><div class="dec-body"><p class="dec-a">타월 3장(3,240원) + 카샴푸 18.75L(23,000원) + 광택 코트 800ml(24,000원)로 50,240원입니다. 여기에 유리 코팅(19,900원)을 더하면 7만원 선. 주차장에서 물·전원 없이 씻으려면 무선 세차기(62,980원~)를 더해야 합니다.</p><ul class="dec-points"><li>타월은 드라잉용과 실내용을 나눠 쓰세요</li><li>대용량 샴푸는 19kg, 보관 장소가 필요합니다</li><li>코팅제는 1~2개월마다 다시 바르는 소모품</li><li>무선 세차기는 배터리 사용 시간이 관건</li></ul><button class="dec-go" type="button" data-jump="wash" data-from="question">세차·코팅 10개 보기</button></div></details><details class="dec"><summary><span>겨울 대비, 무엇부터 사야 하나?</span></summary><div class="dec-body"><p class="dec-a">공기압 주입기(22,900원)가 1순위입니다. 한 달에 한 번 쓰고, 없으면 주유소까지 가야 합니다. 다음이 점프스타터(59,000원~), 그다음이 소화기(16,380원), 마지막이 정리함(8,900원)입니다.</p><ul class="dec-points"><li>공기압 주입기는 2만원대부터</li><li>점프스타터는 3~6개월마다 충전해야 쓸 수 있습니다</li><li>소화기 0.7kg는 초기 화재용</li><li>정리함은 무거운 공구에 부적합</li></ul><button class="dec-go" type="button" data-jump="care" data-from="question">비상용품 10개 보기</button></div></details>
+          </div>
+        </div>
+      </section>
+  </div>
+</details>
 
   <section class="wrap" id="catalog" aria-label="상품 목록">
     <div class="toolbar">

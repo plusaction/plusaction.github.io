@@ -106,151 +106,204 @@
     </div>
   </section>
 
-<style>
-.pick3{margin:10px 0 4px}
-.pick3-in{max-width:1080px;margin:0 auto;padding:0 14px}
-.pick3 h2{font-size:12.5px;letter-spacing:.02em;color:#6B6F60;margin:0 0 7px;font-weight:800}
-.pick3-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
-.pick3-card{display:flex;flex-direction:column;gap:3px;text-align:left;cursor:pointer;
-  border:1px solid #E4E2D8;background:#fff;border-radius:12px;padding:10px 11px;
-  font:inherit;color:inherit;-webkit-tap-highlight-color:transparent}
-.pick3-card:active{transform:scale(.99)}
-.pick3-card:hover,.pick3-card:focus-visible{border-color:#1F5E43;outline:none}
-.pick3-b{font-size:10.5px;font-weight:800;color:#1F5E43;background:#E7F0E9;border-radius:999px;padding:2px 7px;align-self:flex-start}
-.pick3-n{font-size:13px;font-weight:800;line-height:1.32;letter-spacing:-.01em;margin-top:2px;
-  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.pick3-p{font-size:11.5px;color:#6B6F60}
-@media (max-width:420px){.pick3-n{font-size:12.5px}}
-</style>
-<section class="pick3" aria-label="상황별 추천 3개">
-  <div class="pick3-in">
-    <h2>상황별 추천 3개 · 예산과 용도에 따라 먼저 볼 상품</h2>
-    <div class="pick3-grid">
-    <button type="button" class="pick3-card" data-open="kong-classic-l"><span class="pick3-b">예산이 먼저</span><span class="pick3-n">콩 클래식</span><span class="pick3-p">8,650원 · 사료·영양제·장난감</span></button>
-    <button type="button" class="pick3-card" data-open="catit-cabrio-carrier"><span class="pick3-b">중간에서 무난하게</span><span class="pick3-n">캣잇 카브리오</span><span class="pick3-p">111,700원 · 유모차·카시트·이동</span></button>
-    <button type="button" class="pick3-card" data-open="petkit-puramax-2-premium"><span class="pick3-b">한 번에 제대로</span><span class="pick3-n">펫킷 퓨라맥스 2</span><span class="pick3-p">890,140원 · 자동화장실·배변</span></button>
-    </div>
-  </div>
-</section>
 
-<script>/* 상황별 추천 카드 → 상품 상세 */(function(){document.addEventListener("click",function(e){var el=e.target&&e.target.closest?e.target.closest(".pick3-card"):null;if(!el)return;var id=el.getAttribute("data-open")||el.getAttribute("data-detail");if(!id)return;e.preventDefault();location.hash="#p="+encodeURIComponent(id);},true);})();</script>
 <!-- @front:start -->
 <section class="brief" id="brief" aria-labelledby="briefTitle">
   <div class="wrap brief-in">
     <h2 class="sr-only" id="briefTitle">이 페이지 안내</h2>
-    <p class="brief-who">반려동물과 사는 집의 프리미엄 용품 50선 — 자동급식·정수, 배변, 이동, 미용, 사료·영양제</p>
-    <p class="brief-what">개와 고양이를 함께 다룹니다. 자동화 장비부터 매일 먹는 사료까지 50개를 쓸 수 있는 체중·크기 기준과 아쉬운 점을 붙여 비교하는 참고 페이지입니다.</p>
-    <p class="brief-safety"><b>반려동물 안전 안내</b> 자동화장실과 펫드라이룸은 기기 안에 아이만 두고 자리를 비우지 마세요. 제품마다 쓸 수 있는 체중·나이가 다르니 상세의 ‘쓸 수 있는 기준’을 먼저 확인하세요.</p>
-    <div class="trust">
-      <p class="trust-line"><b>2026.12.11 확인 공개 판매가</b> · 판매처·쿠폰·옵션에 따라 변동 · 쿠팡 파트너스 제휴 링크 포함(구매 시 일정액 수수료)</p>
-      <details class="trust-more">
-        <summary>선정 기준 · 확인 방법 보기</summary>
-        <div class="trust-body">
-          <ul class="trust-list">
+    <p class="brief-line">쿠팡 파트너스 제휴 링크 · 구매 시 일정액 수수료</p>
+    <details class="slim trust-more" id="infoFold">
+      <summary>ℹ️ 안내 · 선정 기준 · 주의사항</summary>
+      <div class="slim-body">
+        <p class="brief-who">반려동물과 사는 집의 프리미엄 용품 50선 — 자동급식·정수, 배변, 이동, 미용, 사료·영양제</p>
+        <p class="brief-what">개와 고양이를 함께 다룹니다. 자동화 장비부터 매일 먹는 사료까지 50개를 쓸 수 있는 체중·크기 기준과 아쉬운 점을 붙여 비교하는 참고 페이지입니다.</p>
+        <p class="brief-safety"><b>반려동물 안전 안내</b> 자동화장실과 펫드라이룸은 기기 안에 아이만 두고 자리를 비우지 마세요. 제품마다 쓸 수 있는 체중·나이가 다르니 상세의 ‘쓸 수 있는 기준’을 먼저 확인하세요.</p>
+        <p class="trust-line"><b>2026.12.11 확인 공개 판매가</b> · 판매처·쿠폰·옵션에 따라 변동 · 쿠팡 파트너스 제휴 링크 포함(구매 시 일정액 수수료)</p>
+        <ul class="trust-list">
             <li>반려동물 체중·크기 기준을 상품마다 먼저 적었습니다(‘쓸 수 있는 기준’).</li>
             <li>안전 기준(감지 체중, 히터 방식, 모래 호환, 차량 고정)은 스펙이 아니라 체크포인트에 적었습니다.</li>
             <li>같은 분류에서 국내 A/S가 되는 모델과 수입·직구 모델을 섞어 비교합니다.</li>
             <li>상품마다 아쉬운 점과 비추천 대상을 적었습니다. 광고비를 받고 순위를 정하지 않았습니다.</li>
           </ul>
-          <p class="trust-method">가격은 2026-12-11에 국내 판매처·공식몰 공개 판매가를 기준으로 정리했습니다. 쿠팡 파트너스 단축 링크를 연결하는 단계에서 상품과 가격을 다시 확인하고, 링크가 끊기면 같은 분류의 동급 상품으로 교체합니다.</p>
-          <p class="trust-disc">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 결제 금액은 쿠팡에서 직접 사는 것과 같습니다.</p>
+        <p class="trust-method">가격은 2026-12-11에 국내 판매처·공식몰 공개 판매가를 기준으로 정리했습니다. 쿠팡 파트너스 단축 링크를 연결하는 단계에서 상품과 가격을 다시 확인하고, 링크가 끊기면 같은 분류의 동급 상품으로 교체합니다.</p>
+        <p class="trust-disc">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 결제 금액은 쿠팡에서 직접 사는 것과 같습니다.</p>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- slim_top:start -->
+<style>
+/* ── 첫 화면 상단 슬림 레이아웃 (2026-12-11) ────────────────── */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.slimin{max-width:1080px;margin:0 auto;padding:0 16px}
+/* 상황별 추천 3개 — 모바일 1단 3줄, 데스크톱 3열 */
+.pick3{margin:9px 0 0}
+.pick3-in{padding:0 16px}
+.pick3 h2{display:flex;align-items:baseline;gap:6px;font-size:12px;letter-spacing:.02em;
+  color:var(--sub,#6c7a74);margin:0 0 6px;font-weight:800}
+.pick3-hint{font-size:10.5px;font-weight:600;opacity:.85}
+.p3-list{display:flex;flex-direction:column;gap:6px}
+.p3{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;column-gap:8px;
+  border:1px solid var(--line,#dde5e1);background:var(--surface,#fff);border-radius:10px;
+  padding:7px 10px;text-align:left;font:inherit;color:inherit;cursor:pointer;
+  -webkit-tap-highlight-color:transparent}
+.p3:active{transform:scale(.995)}
+.p3:hover,.p3:focus-visible{border-color:var(--accent,#0c6b57);outline:none}
+.p3-b{grid-row:1/span 2;align-self:center;font-size:9.5px;font-weight:800;color:var(--accent,#0c6b57);
+  background:var(--accent-soft,rgba(0,0,0,.06));border-radius:999px;padding:3px 6px;white-space:nowrap;line-height:1.25}
+.p3-c{grid-column:2;grid-row:1;min-width:0;display:flex;flex-direction:column}
+.p3-t{font-size:12.5px;font-weight:700;line-height:1.28;letter-spacing:-.01em;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.p3-p{font-size:11px;font-weight:650;color:var(--sub,#6c7a74);line-height:1.3}
+.p3-go{grid-column:3;grid-row:1/span 2;font-size:11px;font-weight:800;color:var(--accent,#0c6b57);white-space:nowrap}
+@media(min-width:760px){
+  .p3-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .p3{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:10px 12px}
+  .p3-b{align-self:flex-start;grid-row:auto}
+  .p3-c{align-self:stretch}
+  .p3-go{align-self:flex-end;margin-top:2px}
+}
+/* 안내 · 주의사항 접이식 */
+.brief{padding:8px 0 0}
+.brief-in{gap:0}
+.brief-line{margin:0 0 7px;font-size:11px;line-height:1.45;color:var(--sub,#6c7a74)}
+.brief-line b{color:var(--ink-2,#38443f);font-weight:700}
+.slim{border:1px solid var(--line,#dde5e1);background:var(--surface,#fff);border-radius:10px}
+.slim>summary{display:flex;align-items:center;gap:6px;padding:9px 11px;font-size:12px;font-weight:700;
+  color:var(--ink-2,#38443f);cursor:pointer;list-style:none;min-height:38px}
+.slim>summary::-webkit-details-marker{display:none}
+.slim>summary::after{content:"▾";margin-left:auto;color:var(--sub,#6c7a74);font-size:11px}
+.slim[open]>summary::after{content:"▴"}
+.slim-body{padding:0 11px 11px;display:flex;flex-direction:column;gap:7px}
+.slim-body .brief-who{font-size:13px}
+.slim-body .brief-what{font-size:12px}
+.slim-body .trust-list{margin:0;padding-left:15px;font-size:11.5px;line-height:1.6;color:var(--sub,#6c7a74)}
+.slim-body .trust-method,.slim-body .trust-disc{margin:0;font-size:11px;line-height:1.55;color:var(--sub,#6c7a74)}
+.slim-body .brief-safety{margin:0}
+/* 한눈에 비교 · 선택 가이드 접이식 */
+.gfold{margin:10px 0 0;border-top:1px solid var(--line,#dde5e1);border-bottom:1px solid var(--line,#dde5e1);
+  background:var(--surface,#fff)}
+.gfold>summary{list-style:none;cursor:pointer;display:block;padding:11px 0}
+.gfold>summary::-webkit-details-marker{display:none}
+.gfold-sum{display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:800;
+  letter-spacing:-.01em;color:var(--ink,#121a18)}
+.gfold-x{margin-left:auto;font-size:11px;font-weight:700;color:var(--accent,#0c6b57)}
+.gfold[open] .gfold-x{font-size:0}
+.gfold[open] .gfold-x::after{content:"접기";font-size:11px}
+.gfold-body .glance{padding-top:10px}
+.gfold-body .decisions{padding-bottom:14px}
+</style>
+<section class="pick3" aria-label="상황별 추천 3개">
+  <div class="pick3-in">
+    <h2>상황별 추천 3개<span class="pick3-hint">예산·용도에 따라 먼저 볼 상품</span></h2>
+    <div class="p3-list">
+      <button type="button" class="p3" data-open="kong-classic-l"><span class="p3-b">예산이 먼저</span><span class="p3-c"><span class="p3-t">콩 클래식</span><span class="p3-p">8,650원</span></span><span class="p3-go">보기 ›</span></button>
+      <button type="button" class="p3" data-open="catit-cabrio-carrier"><span class="p3-b">중간에서 무난하게</span><span class="p3-c"><span class="p3-t">캣잇 카브리오</span><span class="p3-p">111,700원</span></span><span class="p3-go">보기 ›</span></button>
+      <button type="button" class="p3" data-open="petkit-puramax-2-premium"><span class="p3-b">한 번에 제대로</span><span class="p3-c"><span class="p3-t">펫킷 퓨라맥스 2</span><span class="p3-p">890,140원</span></span><span class="p3-go">보기 ›</span></button>
+    </div>
+  </div>
+</section>
+
+<script>/* 상황별 추천 3개 → 상품 상세 */(function(){document.addEventListener("click",function(e){var el=e.target&&e.target.closest?e.target.closest(".pick3 [data-open], .pick3 [data-detail]"):null;if(!el)return;var id=el.getAttribute("data-open")||el.getAttribute("data-detail");if(!id)return;e.preventDefault();location.hash="#p="+encodeURIComponent(id);},true);})();</script>
+<!-- slim_top:end -->
+
+
+<details class="gfold" id="glanceFold">
+  <summary><div class="slimin gfold-sum"><span>📊 한눈에 비교 · 선택 가이드</span><span class="gfold-x">펼쳐 보기</span></div></summary>
+  <div class="gfold-body">
+    <section class="glance" id="glance" aria-labelledby="glanceTitle">
+      <div class="wrap">
+        <div class="glance-head">
+          <h2 id="glanceTitle">한눈에 비교</h2>
+          <p>목적별로 5묶음 · 확인 가격대는 2026.12.11 공개 판매가 기준</p>
         </div>
-      </details>
-    </div>
+        <table class="glance-table">
+          <caption class="sr-only">용품군별 추천 상황과 확인 가격대</caption>
+          <thead><tr><th scope="col">용품군</th><th scope="col">이런 분께</th><th scope="col">확인 가격대</th><th scope="col">바로 보기</th></tr></thead>
+          <tbody>
+            <tr>
+              <th scope="row" data-label="용품군"><span class="g-name">스마트 급식·정수</span><span class="g-n">10개</span></th>
+              <td data-label="이런 분께">물·밥 급여를 자동으로</td>
+              <td data-label="확인 가격대"><b>3.2만~21.9만원</b></td>
+              <td data-label="바로 보기"><button type="button" class="g-go" data-jump="feed" data-from="glance">10개 보기</button></td>
+            </tr>
+            <tr>
+              <th scope="row" data-label="용품군"><span class="g-name">자동화장실·배변</span><span class="g-n">10개</span></th>
+              <td data-label="이런 분께">모래 떠내는 일을 줄이려는 분</td>
+              <td data-label="확인 가격대"><b>1.9만~89만원</b></td>
+              <td data-label="바로 보기"><button type="button" class="g-go" data-jump="litter" data-from="glance">10개 보기</button></td>
+            </tr>
+            <tr>
+              <th scope="row" data-label="용품군"><span class="g-name">유모차·카시트·이동</span><span class="g-n">10개</span></th>
+              <td data-label="이런 분께">외출·차량 이동이 잦은 분</td>
+              <td data-label="확인 가격대"><b>8.9만~85.2만원</b></td>
+              <td data-label="바로 보기"><button type="button" class="g-go" data-jump="travel" data-from="glance">10개 보기</button></td>
+            </tr>
+            <tr>
+              <th scope="row" data-label="용품군"><span class="g-name">드라이룸·미용</span><span class="g-n">10개</span></th>
+              <td data-label="이런 분께">목욕 뒤 말리기가 부담인 분</td>
+              <td data-label="확인 가격대"><b>6.9만~95.1만원</b></td>
+              <td data-label="바로 보기"><button type="button" class="g-go" data-jump="groom" data-from="glance">10개 보기</button></td>
+            </tr>
+            <tr>
+              <th scope="row" data-label="용품군"><span class="g-name">사료·영양제·장난감</span><span class="g-n">10개</span></th>
+              <td data-label="이런 분께">매일 먹는 것부터 바꾸려는 분</td>
+              <td data-label="확인 가격대"><b>1.7만~14.4만원</b></td>
+              <td data-label="바로 보기"><button type="button" class="g-go" data-jump="food" data-from="glance">10개 보기</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section class="decisions" id="decisions" aria-labelledby="decTitle">
+      <div class="wrap">
+        <div class="glance-head">
+          <h2 id="decTitle">먼저 이 세 가지만 정하면 됩니다</h2>
+          <p>질문을 누르면 판단 기준과 후보가 열립니다</p>
+        </div>
+        <div class="dec-grid">
+            <details class="dec" open>
+              <summary><span class="dec-q">고양이 한 마리, 자동화장실을 들여도 될까요</span></summary>
+              <div class="dec-body">
+                <p class="dec-a">체중과 나이가 제조사 기준을 넘는지가 첫 조건입니다. 대부분 1.5kg·생후 6개월부터 자동 모드를 켜도록 적혀 있고, 그보다 가벼우면 센서가 아이를 놓칠 수 있습니다. 청소하는 동안 입구가 닫히는 구조는 피하고, 쓰던 모래를 그대로 쓸 수 있는지도 확인하세요.</p>
+                <ul class="dec-points">
+                <li>1.5kg·6개월 전에는 자동 청소를 끄고 일반 화장실처럼 쓰세요.</li>
+                <li>회전 중 입구가 열려 있거나, 위가 트인 오픈형이 안전합니다.</li>
+                <li>기존 화장실은 1~2주 함께 두세요. 화장실 두 개가 권장됩니다.</li>
+                </ul>
+                <button type="button" class="dec-go" data-jump="litter" data-from="question">자동화장실·배변 10개 보기</button>
+              </div>
+            </details>
+            <details class="dec">
+              <summary><span class="dec-q">펫드라이룸, 살까 말까 판단 기준</span></summary>
+              <div class="dec-body">
+                <p class="dec-a">기계값이 거의 전부이고 전기요금은 한 달 300원 안팎입니다. 그래서 값이 아니라 체급과 자리로 정합니다. 외부 크기는 가로·세로 45~75cm, 높이 50~82cm이고 문 열림 공간까지 필요합니다. 아이가 안에서 몸을 돌리지 못하면 두 번 다시 들어가지 않습니다.</p>
+                <ul class="dec-points">
+                <li>5kg 이하 소형견·고양이면 20만원 안쪽 모델로 시작해도 됩니다.</li>
+                <li>10kg를 넘으면 대형(높이 82cm급)을 보세요.</li>
+                <li>1~3주 적응 순서를 지키고, 사용 중에는 자리를 비우지 마세요.</li>
+                </ul>
+                <button type="button" class="dec-go" data-jump="groom" data-from="question">드라이룸·미용 10개 보기</button>
+              </div>
+            </details>
+            <details class="dec">
+              <summary><span class="dec-q">우리 집에 유모차가 필요한가요</span></summary>
+              <div class="dec-body">
+                <p class="dec-a">유모차·차량 고정 장치·캐리어는 역할이 다릅니다. 도보 산책이 대부분이면 유모차 하나로 충분하지만, 차를 자주 탄다면 뒷좌석 고정 장치가 따로 필요합니다. 내하중은 아이 몸무게에 짐을 더해 한 단계 여유 있게 잡으세요.</p>
+                <ul class="dec-points">
+                <li>계단이 많으면 7kg 안쪽 경량, 평지 위주면 12kg 대형 프레임도 괜찮습니다.</li>
+                <li>폴딩 후 크기를 트렁크와 현관 실측에 맞춰 보세요.</li>
+                <li>차 안에서는 하네스나 카시트로 뒷좌석에 고정하세요.</li>
+                </ul>
+                <button type="button" class="dec-go" data-jump="travel" data-from="question">유모차·카시트·이동 10개 보기</button>
+              </div>
+            </details>
+        </div>
+      </div>
+    </section>
   </div>
-</section>
-
-<section class="glance" id="glance" aria-labelledby="glanceTitle">
-  <div class="wrap">
-    <div class="glance-head">
-      <h2 id="glanceTitle">한눈에 비교</h2>
-      <p>목적별로 5묶음 · 확인 가격대는 2026.12.11 공개 판매가 기준</p>
-    </div>
-    <table class="glance-table">
-      <caption class="sr-only">용품군별 추천 상황과 확인 가격대</caption>
-      <thead><tr><th scope="col">용품군</th><th scope="col">이런 분께</th><th scope="col">확인 가격대</th><th scope="col">바로 보기</th></tr></thead>
-      <tbody>
-        <tr>
-          <th scope="row" data-label="용품군"><span class="g-name">스마트 급식·정수</span><span class="g-n">10개</span></th>
-          <td data-label="이런 분께">물·밥 급여를 자동으로</td>
-          <td data-label="확인 가격대"><b>3.2만~21.9만원</b></td>
-          <td data-label="바로 보기"><button type="button" class="g-go" data-jump="feed" data-from="glance">10개 보기</button></td>
-        </tr>
-        <tr>
-          <th scope="row" data-label="용품군"><span class="g-name">자동화장실·배변</span><span class="g-n">10개</span></th>
-          <td data-label="이런 분께">모래 떠내는 일을 줄이려는 분</td>
-          <td data-label="확인 가격대"><b>1.9만~89만원</b></td>
-          <td data-label="바로 보기"><button type="button" class="g-go" data-jump="litter" data-from="glance">10개 보기</button></td>
-        </tr>
-        <tr>
-          <th scope="row" data-label="용품군"><span class="g-name">유모차·카시트·이동</span><span class="g-n">10개</span></th>
-          <td data-label="이런 분께">외출·차량 이동이 잦은 분</td>
-          <td data-label="확인 가격대"><b>8.9만~85.2만원</b></td>
-          <td data-label="바로 보기"><button type="button" class="g-go" data-jump="travel" data-from="glance">10개 보기</button></td>
-        </tr>
-        <tr>
-          <th scope="row" data-label="용품군"><span class="g-name">드라이룸·미용</span><span class="g-n">10개</span></th>
-          <td data-label="이런 분께">목욕 뒤 말리기가 부담인 분</td>
-          <td data-label="확인 가격대"><b>6.9만~95.1만원</b></td>
-          <td data-label="바로 보기"><button type="button" class="g-go" data-jump="groom" data-from="glance">10개 보기</button></td>
-        </tr>
-        <tr>
-          <th scope="row" data-label="용품군"><span class="g-name">사료·영양제·장난감</span><span class="g-n">10개</span></th>
-          <td data-label="이런 분께">매일 먹는 것부터 바꾸려는 분</td>
-          <td data-label="확인 가격대"><b>1.7만~14.4만원</b></td>
-          <td data-label="바로 보기"><button type="button" class="g-go" data-jump="food" data-from="glance">10개 보기</button></td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section class="decisions" id="decisions" aria-labelledby="decTitle">
-  <div class="wrap">
-    <div class="glance-head">
-      <h2 id="decTitle">먼저 이 세 가지만 정하면 됩니다</h2>
-      <p>질문을 누르면 판단 기준과 후보가 열립니다</p>
-    </div>
-    <div class="dec-grid">
-        <details class="dec" open>
-          <summary><span class="dec-q">고양이 한 마리, 자동화장실을 들여도 될까요</span></summary>
-          <div class="dec-body">
-            <p class="dec-a">체중과 나이가 제조사 기준을 넘는지가 첫 조건입니다. 대부분 1.5kg·생후 6개월부터 자동 모드를 켜도록 적혀 있고, 그보다 가벼우면 센서가 아이를 놓칠 수 있습니다. 청소하는 동안 입구가 닫히는 구조는 피하고, 쓰던 모래를 그대로 쓸 수 있는지도 확인하세요.</p>
-            <ul class="dec-points">
-            <li>1.5kg·6개월 전에는 자동 청소를 끄고 일반 화장실처럼 쓰세요.</li>
-            <li>회전 중 입구가 열려 있거나, 위가 트인 오픈형이 안전합니다.</li>
-            <li>기존 화장실은 1~2주 함께 두세요. 화장실 두 개가 권장됩니다.</li>
-            </ul>
-            <button type="button" class="dec-go" data-jump="litter" data-from="question">자동화장실·배변 10개 보기</button>
-          </div>
-        </details>
-        <details class="dec">
-          <summary><span class="dec-q">펫드라이룸, 살까 말까 판단 기준</span></summary>
-          <div class="dec-body">
-            <p class="dec-a">기계값이 거의 전부이고 전기요금은 한 달 300원 안팎입니다. 그래서 값이 아니라 체급과 자리로 정합니다. 외부 크기는 가로·세로 45~75cm, 높이 50~82cm이고 문 열림 공간까지 필요합니다. 아이가 안에서 몸을 돌리지 못하면 두 번 다시 들어가지 않습니다.</p>
-            <ul class="dec-points">
-            <li>5kg 이하 소형견·고양이면 20만원 안쪽 모델로 시작해도 됩니다.</li>
-            <li>10kg를 넘으면 대형(높이 82cm급)을 보세요.</li>
-            <li>1~3주 적응 순서를 지키고, 사용 중에는 자리를 비우지 마세요.</li>
-            </ul>
-            <button type="button" class="dec-go" data-jump="groom" data-from="question">드라이룸·미용 10개 보기</button>
-          </div>
-        </details>
-        <details class="dec">
-          <summary><span class="dec-q">우리 집에 유모차가 필요한가요</span></summary>
-          <div class="dec-body">
-            <p class="dec-a">유모차·차량 고정 장치·캐리어는 역할이 다릅니다. 도보 산책이 대부분이면 유모차 하나로 충분하지만, 차를 자주 탄다면 뒷좌석 고정 장치가 따로 필요합니다. 내하중은 아이 몸무게에 짐을 더해 한 단계 여유 있게 잡으세요.</p>
-            <ul class="dec-points">
-            <li>계단이 많으면 7kg 안쪽 경량, 평지 위주면 12kg 대형 프레임도 괜찮습니다.</li>
-            <li>폴딩 후 크기를 트렁크와 현관 실측에 맞춰 보세요.</li>
-            <li>차 안에서는 하네스나 카시트로 뒷좌석에 고정하세요.</li>
-            </ul>
-            <button type="button" class="dec-go" data-jump="travel" data-from="question">유모차·카시트·이동 10개 보기</button>
-          </div>
-        </details>
-    </div>
-  </div>
-</section>
+</details>
 <!-- @front:end -->
 
   <section class="catalog" id="catalog" aria-labelledby="catalogTitle">

@@ -916,7 +916,6 @@
     openGuide: openGuide,
     openCompare: openCompare,
     toggleCompare: toggleCompare,
-    commission: commission,
     modalHTML: function () { return els.modalBody.innerHTML; },
     barCount: function () { return els.cmCount.textContent; },
     view: function () { return currentView; },
