@@ -1,6 +1,6 @@
 # 시즌 생활가전 30 (Season Home 30)
 
-> 계절에 따라 추천 순서와 30선 구성이 자동으로 바뀌는 한국어 생활가전 큐레이션 사이트입니다. 겨울(12~2월)은 가습기·공기청정기, 난방기·전기요·온수매트, 의류건조기·스타일러, 로봇·무선청소기, 주방 생활가전 5개 분류 30가지로 구성됩니다. 페이지는 접속한 달의 시즌을 자동 적용하고, 매일 08:30 점검에서 달이 바뀌면 30선 팩을 다음 시즌 것으로 교체합니다.
+> 계절에 따라 추천 순서와 50선 구성이 자동으로 바뀌는 한국어 생활가전 큐레이션 사이트입니다. 겨울(12~2월)은 가습기·공기청정기, 난방기·전기요·온수매트, 의류건조기·스타일러, 로봇·무선청소기, 주방 생활가전 5개 분류 30가지로 구성됩니다. 페이지는 접속한 달의 시즌을 자동 적용하고, 매일 08:30 점검에서 달이 바뀌면 50선 팩을 다음 시즌 것으로 교체합니다.
 
 - 사이트: https://plusaction.github.io/season-home-30/
 - 현재 활성 시즌: 겨울 (12~2월) · 30개 겨울 팩
@@ -12,7 +12,7 @@
 ## 이 사이트의 범위와 선정 기준
 
 - 범위: 계절이 바뀔 때마다 우선순위가 달라지는 시즌 필수 가전 비교
-- 내용: 12~2월 난방·가습·건조를 기준으로, 계절마다 교체되는 생활가전 30개를 실제 판매가로 비교하는 참고 페이지입니다. 매월 1일 시즌 목록이 자동으로 바뀝니다.
+- 내용: 12~2월 난방·가습·건조를 기준으로, 계절마다 교체되는 생활가전 50개를 실제 판매가로 비교하는 참고 페이지입니다. 매월 1일 시즌 목록이 자동으로 바뀝니다.
 - 지금 시즌(12~2월)에 실제로 쓰는 제품을 우선 배치합니다.
 - 실판매가 기준 — 필터·소모품·전기요금을 3년 총비용으로 봅니다.
 - 같은 분류 안에서 가성비·설치 난이도·관리 편의가 다른 6개를 비교합니다.
@@ -22,7 +22,7 @@
 
 ## 시즌 자동 전환 구조
 
-| 시즌 | 달 | 먼저 보는 것 | 30선 정렬 우선순위 |
+| 시즌 | 달 | 먼저 보는 것 | 50선 정렬 우선순위 |
 |---|---|---|---|
 | 겨울 | 12·1·2월 | 가습·청정, 난방, 건조 | 가습기·공기청정기 → 난방기·전기요 → 건조기·스타일러 → 로봇·무선청소기 → 주방 |
 | 봄 | 3·4·5월 | 공기청정 필터, 로봇청소기, 제습·에어컨 사전 점검 | 공기청정기 → 청소기 → 건조기 → 주방 → 난방기 |
@@ -41,9 +41,9 @@
 
 ## 주요 페이지
 
-- [겨울 30선 카탈로그](https://plusaction.github.io/season-home-30/): 시즌 자동 적용, 검색, 5개 분류·가격대 필터, 최대 3개 비교
+- [겨울 50선 카탈로그](https://plusaction.github.io/season-home-30/): 시즌 자동 적용, 검색, 5개 분류·가격대 필터, 최대 3개 비교
 - [4계절 시즌 캘린더](https://plusaction.github.io/season-home-30/#seasons): 시즌별 우선순위와 다음 시즌 준비
-- [30선 전체 목록](https://plusaction.github.io/season-home-30/#catalogAll): 스크립트 없이 읽는 정적 목록 30개
+- [50선 전체 목록](https://plusaction.github.io/season-home-30/#catalogAll): 스크립트 없이 읽는 정적 목록 30개
 - [비교 가이드 허브](https://plusaction.github.io/season-home-30/#compare-guides)
 - [자주 묻는 질문](https://plusaction.github.io/season-home-30/#guide-faq)
 - [사이트맵](https://plusaction.github.io/season-home-30/sitemap.xml)
@@ -74,7 +74,7 @@ URL: https://plusaction.github.io/season-home-30/guides/robot-vacuum-vs-stick.ht
 - 카펫·차량·침대는 무선이 먼저. 다이슨 V12 디텍트 슬림 673,040원(레이저 헤드), LG 코드제로 A9S + 올인원타워 894,370원.
 - 로봇과 무선은 역할이 다릅니다. 로봇+스틱 조합이 바닥 청소 시간을 가장 많이 줄입니다.
 
-## 겨울 30선 요약 (2026-12-11 쿠팡 판매가)
+## 겨울 50선 요약 (2026-12-11 쿠팡 판매가)
 
 ### 가습기·공기청정기 (6)
 - LG 퓨리케어 360 공기청정기 (AS186HWWL, 62㎡) — 394,000원 — 거실 한가운데서 사방으로 돌리는 62㎡ 청정
@@ -118,9 +118,9 @@ URL: https://plusaction.github.io/season-home-30/guides/robot-vacuum-vs-stick.ht
 
 ## 데이터·운영
 
-- 상품 데이터: https://plusaction.github.io/season-home-30/data/products.js (30개, id·가격·스펙·체크포인트·제휴 링크)
+- 상품 데이터: https://plusaction.github.io/season-home-30/data/products.js (50개, id·가격·스펙·체크포인트·제휴 링크)
 - 시즌 정의: https://plusaction.github.io/season-home-30/data/seasons.js (4계절 문구·우선순위·다음 시즌 준비)
 - 시즌 교체 이력: https://plusaction.github.io/season-home-30/data/season-state.json
 - 사이트맵: https://plusaction.github.io/season-home-30/sitemap.xml
 - 이 파일: https://plusaction.github.io/season-home-30/llms.txt
-- 갱신: 가격은 매일, 30선 팩은 시즌이 바뀔 때, 비교 가이드는 가격이 크게 움직이거나 신제품이 들어올 때 갱신합니다.
+- 갱신: 가격은 매일, 50선 팩은 시즌이 바뀔 때, 비교 가이드는 가격이 크게 움직이거나 신제품이 들어올 때 갱신합니다.
