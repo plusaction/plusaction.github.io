@@ -42,6 +42,7 @@ SITES = {
     "home-cafe-30": REPO_ROOT / "home-cafe-30" / "sitemap.xml",
     "japan-shorts-30": REPO_ROOT / "japan-shorts-30" / "sitemap.xml",
     "nextgen-beauty-30": REPO_ROOT / "nextgen-beauty-30" / "sitemap.xml",
+    "car-gear-50": REPO_ROOT / "car-gear-50" / "sitemap.xml",
 }
 
 LOC_RE = re.compile(r"<loc>\s*([^<\s]+)\s*</loc>")
