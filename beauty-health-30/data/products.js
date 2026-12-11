@@ -45,12 +45,14 @@
         '2,320,000원은 마스크 단품 기준입니다. 함께 쓰는 젤·앰플 등 소모품의 1년치 비용을 따로 계산해 두세요.',
         '주 2~3회 루틴을 실제로 지킬 수 있는지 먼저 따져보세요. 못 지키면 100만원 이하 제품이 낫습니다.'
       ],
-      commissionNote: '2,320,000원 단품으로 3% 기준 약 6만 9천원. 이 사이트에서 최고가 품목이라 클릭 한 번의 기대 수익이 가장 큽니다.',
+      commissionNote: '2,320,000원 단품으로 3% 기준 약 6만 9천원. 이 사이트에서 가장 비싼 품목이라 클릭 한 번의 기대 수익이 가장 큽니다.',
       tags: ['LED마스크', '홈케어', '광선케어', '안티에이징', '셀리턴'],
       pair: ['prarel-led-mask', 'medicube-ultratune'],
       image: 'images/cellreturn-led.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmsXXQCo1s',
-      searchQuery: '셀리턴 LED 마스크'
+      searchQuery: '셀리턴 LED 마스크',
+      drawback: '2,320,000원에 젤·앰플 같은 소모품비가 따로 들고, 주 2~3회 루틴을 지키지 못하면 체감이 어렵습니다.',
+      notFor: '주 2~3회 사용 시간을 확보하기 어려운 분, 눈 부위 자극이 걱정되는 분'
     },
     {
       id: 'dyson-airwrap',
@@ -85,7 +87,9 @@
       pair: ['ts-shampoo', 'moremo-hair-oil'],
       image: 'images/dyson-airwrap.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmsVjwzGrQ',
-      searchQuery: '다이슨 에어랩 i.d'
+      searchQuery: '다이슨 에어랩 i.d',
+      drawback: '본체 0.7kg에 노즐을 계속 갈아 끼워야 하고, 해외 구매 대행은 AS가 어렵습니다.',
+      notFor: '짧은 머리를 빠르게 말리는 용도만 필요한 분'
     },
     {
       id: 'braun-ipl-pro5',
@@ -120,7 +124,9 @@
       pair: ['dyson-airwrap', 'illiyoon-lotion'],
       image: 'images/braun-ipl-pro5.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmsRJ6X34C',
-      searchQuery: '브라운 실크엑스퍼트 프로5'
+      searchQuery: '브라운 실크엑스퍼트 프로5',
+      drawback: '피부 톤·모발 색에 따라 사용 범위가 제한되고, 첫 4주는 주 2회 사용을 지켜야 합니다.',
+      notFor: '임신·수유 중이거나 광과민성 약을 복용 중인 분, 밝은 금발·흰머리'
     },
     {
       id: 'prarel-led-mask',
@@ -155,7 +161,9 @@
       pair: ['cellreturn-led', 'medicube-booster-pro'],
       image: 'images/prarel-led-mask.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmsTZwQU3g',
-      searchQuery: '프라엘 더마 LED 마스크'
+      searchQuery: '프라엘 더마 LED 마스크',
+      drawback: '거치형이면 코드 때문에 자리를 옮기기 번거롭고, 젤을 바르는 타입은 젤값이 따로 듭니다.',
+      notFor: '여행·출장에 들고 다니며 쓰려는 분'
     },
     {
       id: 'medicube-booster-pro',
@@ -190,7 +198,9 @@
       pair: ['medicube-ultratune', 'rejuran-turnover'],
       image: 'images/medicube-booster-pro.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmsO3t34RE',
-      searchQuery: '메디큐브 에이지알 부스터 프로'
+      searchQuery: '메디큐브 에이지알 부스터 프로',
+      drawback: '전용 젤·세럼이 소모품이라 3개월에 한 번 추가 지출이 생기고, 구성에 따라 젤이 빠진 단품도 있습니다.',
+      notFor: '손으로 바르는 것만으로 충분한 분, 매일 5~10분을 내기 어려운 분'
     },
     {
       id: 'medicube-ultratune',
@@ -225,7 +235,9 @@
       pair: ['medicube-booster-pro', 'estee-anr'],
       image: 'images/medicube-ultratune.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmsWvcYX24',
-      searchQuery: '메디큐브 에이지알 울트라튠 40.68'
+      searchQuery: '메디큐브 에이지알 울트라튠 40.68',
+      drawback: '고주파라 젤을 두껍게 발라야 하고, 피부과 시술 직후나 금속 임플란트 부위에는 쓸 수 없습니다.',
+      notFor: '임신 중이거나 심박조율기·금속 임플란트가 있는 분'
     },
 
     /* ── 스킨케어·안티에이징 ──────────────────────────────── */
@@ -262,7 +274,9 @@
       pair: ['estee-anr', 'sulwhasoo-yoonjo'],
       image: 'images/skii-fte.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jms6tONV9w',
-      searchQuery: 'SK-II 피테라 에센스 230ml'
+      searchQuery: 'SK-II 피테라 에센스 230ml',
+      drawback: '230ml 대용량은 개봉 후 12개월 안에 써야 하고, 발효 성분에 예민한 피부는 적응 기간이 필요합니다.',
+      notFor: '향·발효 성분에 예민한 피부, 20만원대 예산이 부담인 분'
     },
     {
       id: 'estee-anr',
@@ -297,7 +311,9 @@
       pair: ['skii-fte', 'aestura-365'],
       image: 'images/estee-anr.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jms0IKQiDQ',
-      searchQuery: '에스티로더 갈색병 50ml'
+      searchQuery: '에스티로더 갈색병 50ml',
+      drawback: '50ml에 153,000원으로 ml당 3,000원이 넘고, 향과 제형의 호불호가 갈립니다.',
+      notFor: '무향 제품을 찾는 분, 첫 안티에이징 세럼을 저가로 시작하려는 분'
     },
     {
       id: 'sulwhasoo-yoonjo',
@@ -332,7 +348,9 @@
       pair: ['estee-anr', 'iope-supervital'],
       image: 'images/sulwhasoo-yoonjo.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmsZhe2bFk',
-      searchQuery: '설화수 윤조에센스 6세대'
+      searchQuery: '설화수 윤조에센스 6세대',
+      drawback: '향이 있는 제품이고 90ml 단품이라 세트 구성보다 ml당 가격이 높게 나올 수 있습니다.',
+      notFor: '무향·저자극 제품만 쓰는 분'
     },
     {
       id: 'iope-supervital',
@@ -367,7 +385,9 @@
       pair: ['sulwhasoo-yoonjo', 'aestura-365'],
       image: 'images/iope-supervital.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jms2zjLqPk',
-      searchQuery: '아이오페 슈퍼바이탈 3종'
+      searchQuery: '아이오페 슈퍼바이탈 3종',
+      drawback: '견본 5종이 포함돼 본품은 3종뿐이고, 중건성 라인이라 지성·여드름 피부에는 무겁습니다.',
+      notFor: '지성·트러블이 잦은 피부'
     },
     {
       id: 'rejuran-turnover',
@@ -402,7 +422,9 @@
       pair: ['medicube-booster-pro', 'estee-anr'],
       image: 'images/rejuran-turnover.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jms3SgcV8S',
-      searchQuery: '리쥬란 턴오버 앰플'
+      searchQuery: '리쥬란 턴오버 앰플',
+      drawback: '30ml 앰플은 개봉 후 산화가 빨라 두세 달 안에 쓰는 편이 좋습니다.',
+      notFor: '여러 앰플을 번갈아 쓰는 분, 시술 직후 자극이 걱정되는 분'
     },
     {
       id: 'aestura-365',
@@ -437,7 +459,9 @@
       pair: ['estee-anr', 'illiyoon-lotion'],
       image: 'images/aestura-365.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jms5a1JFXU',
-      searchQuery: '에스트라 아토베리어365 크림'
+      searchQuery: '에스트라 아토베리어365 크림',
+      drawback: '90ml 고보습 크림은 여름·지성 피부에 무겁게 느껴질 수 있고, 크림 플러스와 제형이 다릅니다.',
+      notFor: '지성·여드름성 피부로 로션 타입을 찾는 분'
     },
 
     /* ── 이너뷰티·콜라겐 ──────────────────────────────────── */
@@ -474,7 +498,9 @@
       pair: ['evercollagen-joint', 'innerbee-hyaluronic'],
       image: 'images/esther-glutathione.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmtgm5OG0y',
-      searchQuery: '리포좀 글루타치온'
+      searchQuery: '리포좀 글루타치온',
+      drawback: '정가에서 크게 할인된 상품이라 행사 종료 후 가격이 오를 수 있고, 액상은 개봉 후 바로 먹어야 합니다.',
+      notFor: '냉장 보관이 어려운 환경에서 휴대하며 먹으려는 분'
     },
     {
       id: 'evercollagen-joint',
@@ -509,7 +535,9 @@
       pair: ['esther-glutathione', 'esther-menopause'],
       image: 'images/evercollagen-joint.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmteYOqjo4',
-      searchQuery: '에버콜라겐 관절콜라겐'
+      searchQuery: '에버콜라겐 관절콜라겐',
+      drawback: '1일 2정 기준이라 84정 2병이 약 3개월분이고, 어류 유래 콜라겐이면 알레르기 확인이 필요합니다.',
+      notFor: '생선 알레르기가 있는 분, 피부 목적만 원하는 분'
     },
     {
       id: 'source-naturals-pomegranate',
@@ -544,7 +572,9 @@
       pair: ['esther-menopause', 'evercollagen-joint'],
       image: 'images/source-naturals-pomegranate.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmtjqpYm4G',
-      searchQuery: '석류 추출물'
+      searchQuery: '석류 추출물',
+      drawback: '1정 500mg이 추출물 기준인지 원료 분말 기준인지 표기가 불분명하고, 미국 직수입이라 한글 표기를 확인해야 합니다.',
+      notFor: '호르몬 관련 질환이 있거나 약을 복용 중인 분'
     },
     {
       id: 'esther-menopause',
@@ -579,7 +609,9 @@
       pair: ['source-naturals-pomegranate', 'esther-glutathione'],
       image: 'images/esther-menopause.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmtp1yz1Cm',
-      searchQuery: '여에스더 갱년기엔 리얼플라본'
+      searchQuery: '여에스더 갱년기엔 리얼플라본',
+      drawback: '이소플라본 제품이라 호르몬 요법 중이거나 유방·자궁 질환 병력이 있으면 먼저 상담이 필요합니다.',
+      notFor: '폐경 전이거나 호르몬 치료를 받는 분'
     },
     {
       id: 'purefood-redginseng',
@@ -614,7 +646,9 @@
       pair: ['esther-menopause', 'lactofit-gold'],
       image: 'images/purefood-redginseng.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmthJIgajc',
-      searchQuery: '홍삼정진액 스틱'
+      searchQuery: '홍삼정진액 스틱',
+      drawback: '100포 28,890원대는 진세노사이드 함량이 낮은 편이라 함량 표기를 확인해야 하고, 당 함량이 높습니다.',
+      notFor: '혈당 관리 중인 분, 고함량 홍삼을 찾는 분'
     },
     {
       id: 'innerbee-hyaluronic',
@@ -649,7 +683,9 @@
       pair: ['evercollagen-joint', 'esther-glutathione'],
       image: 'images/innerbee-hyaluronic.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmtrpCUReS',
-      searchQuery: '히알루론산 이너뷰티'
+      searchQuery: '히알루론산 이너뷰티',
+      drawback: '56정이 4주분이라 효과를 판단하기에는 짧고, 히알루론산은 분자량 표기가 제품마다 다릅니다.',
+      notFor: '한 달만 먹고 효과를 판단하려는 분'
     },
 
     /* ── 건강기능식품 ────────────────────────────────────── */
@@ -686,7 +722,9 @@
       pair: ['kirkland-omega3', 'lactofit-gold'],
       image: 'images/orthomol-immun.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmtv1vOPvw',
-      searchQuery: '오쏘몰 이뮨'
+      searchQuery: '오쏘몰 이뮨',
+      drawback: '정과 액상 병을 함께 먹는 구성이라 휴대가 번거롭고, 다른 영양제와 비타민A·철분이 겹칠 수 있습니다.',
+      notFor: '이미 멀티비타민을 먹고 있는 분, 30일 8만원대가 부담인 분'
     },
     {
       id: 'goryeundan-vitc',
@@ -721,7 +759,9 @@
       pair: ['orthomol-immun', 'iwon-lutein'],
       image: 'images/goryeundan-vitc.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmtxZqwInI',
-      searchQuery: '고려은단 비타민C 1000'
+      searchQuery: '고려은단 비타민C 1000',
+      drawback: '액상 80병은 냉장고 자리를 차지하고, 1,000mg은 위가 예민하면 나눠 먹어야 합니다.',
+      notFor: '냉장 보관 공간이 부족한 분, 분말·정 형태를 선호하는 분'
     },
     {
       id: 'lactofit-gold',
@@ -756,7 +796,9 @@
       pair: ['orthomol-immun', 'kirkland-omega3'],
       image: 'images/lactofit-gold.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmtoczQdd6',
-      searchQuery: '락토핏 골드'
+      searchQuery: '락토핏 골드',
+      drawback: '180g 통은 개봉 후 습기를 피해 보관해야 하고, 보장균수 표기가 제품마다 달라 비교가 필요합니다.',
+      notFor: '항생제를 복용 중인 분(복용 시간을 2시간 이상 띄워야 함)'
     },
     {
       id: 'kirkland-omega3',
@@ -791,7 +833,9 @@
       pair: ['iwon-lutein', 'goryeundan-vitc'],
       image: 'images/kirkland-omega3.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmtsWkkuAu',
-      searchQuery: '커클랜드 오메가3 rTG'
+      searchQuery: '커클랜드 오메가3 rTG',
+      drawback: '180정 대용량이라 유통기한 안에 다 먹기 어려울 수 있고, 미국 직수입은 한글 표기를 확인해야 합니다.',
+      notFor: '항응고제를 복용 중이거나 수술을 앞둔 분'
     },
     {
       id: 'nowfoods-milkthistle',
@@ -826,7 +870,9 @@
       pair: ['kirkland-omega3', 'orthomol-immun'],
       image: 'images/nowfoods-milkthistle.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmtzeVpgHY',
-      searchQuery: '밀크씨슬 실리마린'
+      searchQuery: '밀크씨슬 실리마린',
+      drawback: '실리마린 600mg은 고함량이라 처음에는 부담이 될 수 있고, 간 수치 이상이 있으면 영양제보다 진료가 먼저입니다.',
+      notFor: '간 질환 진단을 받았거나 간 수치가 높은 분'
     },
     {
       id: 'iwon-lutein',
@@ -861,7 +907,9 @@
       pair: ['kirkland-omega3', 'goryeundan-vitc'],
       image: 'images/iwon-lutein.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmtuq185DM',
-      searchQuery: '루테인 지아잔틴'
+      searchQuery: '루테인 지아잔틴',
+      drawback: '90정 18,000원대는 루테인·지아잔틴 함량이 10mg/2mg 수준으로 높지 않은 편입니다.',
+      notFor: '흡연자(베타카로틴 함유 제품), 고함량을 찾는 분'
     },
 
     /* ── 두피·헤어·바디 ───────────────────────────────────── */
@@ -898,7 +946,9 @@
       pair: ['ts-shampoo', 'moremo-hair-oil'],
       image: 'images/drforhair-tonic.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmtBXOlCnI',
-      searchQuery: '닥터포헤어 두피토닉'
+      searchQuery: '닥터포헤어 두피토닉',
+      drawback: '분사형이라 긴 머리는 가르마 단위로 나눠 뿌려야 하고, 탈모 치료제가 아닌 두피 케어 제품입니다.',
+      notFor: '탈모 진행이 뚜렷해 치료가 필요한 분'
     },
     {
       id: 'ts-shampoo',
@@ -933,7 +983,9 @@
       pair: ['drforhair-tonic', 'roundlab-sunscreen'],
       image: 'images/ts-shampoo.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmtAF3QjgO',
-      searchQuery: 'TS 샴푸'
+      searchQuery: 'TS 샴푸',
+      drawback: '실리콘 프리라 처음에는 뻣뻣하게 느껴지고, 4개 묶음이라 6개월 이상 보관하게 됩니다.',
+      notFor: '부드러운 세정감을 바로 원하는 분'
     },
     {
       id: 'loccitane-hand-cream',
@@ -968,7 +1020,9 @@
       pair: ['illiyoon-lotion', 'dyson-airwrap'],
       image: 'images/loccitane-hand-cream.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmtHsgAZzw',
-      searchQuery: '록시땅 핸드크림 75ml'
+      searchQuery: '록시땅 핸드크림 75ml',
+      drawback: '75ml에 29,430원으로 ml당 390원 수준이고, 시어버터 향의 호불호가 갈립니다.',
+      notFor: '무향 핸드크림을 찾는 분'
     },
     {
       id: 'illiyoon-lotion',
@@ -1003,7 +1057,9 @@
       pair: ['aestura-365', 'loccitane-hand-cream'],
       image: 'images/illiyoon-lotion.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmtEDqrdDw',
-      searchQuery: '일리윤 세라마이드 아토 로션'
+      searchQuery: '일리윤 세라마이드 아토 로션',
+      drawback: '800ml 펌프형은 개봉 후 12개월 안에 써야 하고, 얼굴에 쓰기에는 보습이 무거울 수 있습니다.',
+      notFor: '얼굴 전용으로 가벼운 로션을 찾는 분'
     },
     {
       id: 'roundlab-sunscreen',
@@ -1038,7 +1094,9 @@
       pair: ['aestura-365', 'illiyoon-lotion'],
       image: 'images/roundlab-sunscreen.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmtDjmnUUS',
-      searchQuery: '라운드랩 자작나무 수분 선크림'
+      searchQuery: '라운드랩 자작나무 수분 선크림',
+      drawback: '선크림은 2~3시간마다 덧발라야 효과가 유지되고, 50ml는 얼굴·목 기준 한 달 남짓입니다.',
+      notFor: '한 번 바르고 하루 종일 야외에 있는 분'
     },
     {
       id: 'moremo-hair-oil',
@@ -1073,7 +1131,9 @@
       pair: ['ts-shampoo', 'drforhair-tonic'],
       image: 'images/moremo-hair-oil.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmtF0EmdWv',
-      searchQuery: '모레모 헤어오일'
+      searchQuery: '모레모 헤어오일',
+      drawback: '실리콘 오일 기반이라 두피에 직접 바르면 모근이 눌리고, 120ml는 개봉 후 12개월 안에 써야 합니다.',
+      notFor: '두피에 직접 바르는 제품을 찾는 분'
     }
   ];
 })();

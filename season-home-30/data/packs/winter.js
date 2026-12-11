@@ -436,7 +436,7 @@
         '필터를 매번 비우고, 열교환기 청소는 3개월에 한 번입니다.',
         '배수 호스를 연결하면 물통을 비우지 않아도 됩니다. 설치 기사에게 요청하세요.'
       ],
-      commissionNote: '91만원대로 이 사이트 최고가 품목. 건당 수익이 가장 큽니다.',
+      commissionNote: '91만원대로 이 사이트에서 가장 비싼 품목. 건당 수익이 가장 큽니다.',
       tags: ['건조기', '10kg', '히트펌프', '삼성', '겨울빨래'],
       pair: ['lg-dryer-10kg', 'samsung-airdresser'],
       image: "images/products/samsung-dryer-10kg.jpg",

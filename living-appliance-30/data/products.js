@@ -52,7 +52,9 @@
       pair: ['ecovacs-x2-omni', 'smartcara-400pro'],
       image: 'images/roborock-s8-maxv-ultra.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmwONRCD8u',
-      searchQuery: '로보락 S8 MaxV Ultra 올인원 도크'
+      searchQuery: '로보락 S8 MaxV Ultra 올인원 도크',
+      drawback: '도크에 급수·배수 호스가 필요하고, 소모품(먼지봉투·세제·브러시)이 연 8만~12만원 듭니다.',
+      notFor: '도크 옆에 급배수 지점이 없는 자리'
     },
     {
       id: 'ecovacs-x2-omni',
@@ -87,7 +89,9 @@
       pair: ['roborock-s8-maxv-ultra', 'dreame-x40-ultra'],
       image: 'images/ecovacs-x2-omni.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmwQuJrXZ6',
-      searchQuery: '에코백스 디봇 X2 옴니'
+      searchQuery: '에코백스 디봇 X2 옴니',
+      drawback: '사각 몸체가 좁은 통로에서 걸릴 수 있고, 걸레 세척이 상온수입니다.',
+      notFor: '통로 폭 35cm 이하가 많은 집, 기름때가 많은 주방'
     },
     {
       id: 'dreame-x40-ultra',
@@ -122,7 +126,9 @@
       pair: ['roborock-s8-maxv-ultra', 'lg-codzero-m9'],
       image: 'images/dreame-x40-ultra.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmwRWKnPWK',
-      searchQuery: '드리미 X40 Ultra 로봇청소기'
+      searchQuery: '드리미 X40 Ultra 로봇청소기',
+      drawback: '걸레 리프트가 10.5mm라 두꺼운 러그에서는 걸레가 닿습니다.',
+      notFor: '두꺼운 러그가 많은 집(금지구역 설정이 필요합니다)'
     },
     {
       id: 'lg-codzero-m9',
@@ -157,7 +163,9 @@
       pair: ['dreame-x40-ultra', 'samsung-jet-ai'],
       image: 'images/lg-codzero-m9.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmwTqGZZcq',
-      searchQuery: 'LG 코드제로 오브제컬렉션 M9 로봇청소기'
+      searchQuery: 'LG 코드제로 오브제컬렉션 M9 로봇청소기',
+      drawback: '물걸레 전용이라 카펫 속 먼지는 별도 진공청소기가 필요합니다.',
+      notFor: '카펫이 많은 집, 진공 흡입까지 한 대로 하려는 분'
     },
     {
       id: 'dyson-gen5detect',
@@ -180,7 +188,7 @@
         ['무게', '약 3.5kg'],
         ['부가', '레이저 헤드 · LCD 화면']
       ],
-      reasons: '로봇청소기가 지나간 바닥과 계단·차량·틈새는 결국 손으로 닦아야 합니다. 이 모델은 무선청소기 중 최고 수준인 280AW로 카펫 속 모래와 반려동물 털을 한 번에 빨아들이고, 레이저 헤드가 남은 먼지를 눈으로 확인시켜 줍니다. 로봇청소기와 역할이 겹치지 않아 함께 두는 조합이 자연스럽습니다.',
+      reasons: '로봇청소기가 지나간 바닥과 계단·차량·틈새는 결국 손으로 닦아야 합니다. 이 모델은 무선청소기 중 높은 축인 280AW로 카펫 속 모래와 반려동물 털을 한 번에 빨아들이고, 레이저 헤드가 남은 먼지를 눈으로 확인시켜 줍니다. 로봇청소기와 역할이 겹치지 않아 함께 두는 조합이 자연스럽습니다.',
       checkpoints: [
         '무게가 3.5kg입니다. 계단이 많은 집이나 손목이 약하면 2kg대 모델이 낫습니다.',
         '배터리가 일체형이라 셀만 교체할 수 없습니다. 3년 뒤 배터리 수리는 유상입니다.',
@@ -192,7 +200,9 @@
       pair: ['samsung-jet-ai', 'dyson-bigquiet-bp04'],
       image: 'images/dyson-gen5detect.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmwU7Msw8W',
-      searchQuery: '다이슨 Gen5detect 앱솔루트 SV23'
+      searchQuery: '다이슨 Gen5detect 앱솔루트 SV23',
+      drawback: '무게 3.5kg에 배터리가 일체형이라 3년 뒤 수리는 유상입니다.',
+      notFor: '계단이 많거나 손목이 약한 분'
     },
     {
       id: 'samsung-jet-ai',
@@ -227,7 +237,9 @@
       pair: ['dyson-gen5detect', 'lg-codzero-m9'],
       image: 'images/samsung-jet-ai.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmwWjMzFqS',
-      searchQuery: '삼성 비스포크 제트 AI 무선청소기'
+      searchQuery: '삼성 비스포크 제트 AI 무선청소기',
+      drawback: '스테이션 먼지 비움 소음이 80dB 안팎이고, 구성에 따라 클린 스테이션이 빠집니다.',
+      notFor: '아침 시간대 자동 비움을 쓰려는 분'
     },
     /* ── 2. 식기세척기·음식물처리기·주방 대형가전 ─────────────────── */
     {
@@ -263,7 +275,9 @@
       pair: ['lg-dishwasher-14', 'smartcara-400pro'],
       image: 'images/samsung-dishwasher-14.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmwXCsH1MG',
-      searchQuery: '삼성 비스포크 식기세척기 14인용 DW80B7070'
+      searchQuery: '삼성 비스포크 식기세척기 14인용 DW80B7070',
+      drawback: '빌트인이라 상판 절개·배수 높이 등 설치 조건이 비용을 좌우합니다.',
+      notFor: '임대 주택이라 상판 절개가 어려운 집'
     },
     {
       id: 'lg-dishwasher-14',
@@ -298,7 +312,9 @@
       pair: ['samsung-dishwasher-14', 'minix-flender'],
       image: 'images/lg-dishwasher-14.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmwYVn5GW4',
-      searchQuery: 'LG 디오스 오브제컬렉션 식기세척기 14인용 XD3E07SE'
+      searchQuery: 'LG 디오스 오브제컬렉션 식기세척기 14인용 XD3E07SE',
+      drawback: '오픈도어 건조라 문 앞 40cm가 필요하고, 문이 열린 채 뜨거운 김이 나옵니다.',
+      notFor: '식탁이 바로 앞에 있는 주방'
     },
     {
       id: 'minix-flender',
@@ -333,7 +349,9 @@
       pair: ['smartcara-400pro', 'samsung-dishwasher-14'],
       image: 'images/minix-flender.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmw0if86pg',
-      searchQuery: '미닉스 더 플렌더 음식물처리기'
+      searchQuery: '미닉스 더 플렌더 음식물처리기',
+      drawback: '건조·분쇄 방식이라 월 5,000~8,000원 전기요금이 들고, 탈취 카트리지가 소모품입니다.',
+      notFor: '전기요금을 아끼려는 분'
     },
     {
       id: 'smartcara-400pro',
@@ -368,7 +386,9 @@
       pair: ['minix-flender', 'samsung-induction-3'],
       image: 'images/smartcara-400pro.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmw1xxvvFc',
-      searchQuery: '스마트카라 400 프로 음식물처리기'
+      searchQuery: '스마트카라 400 프로 음식물처리기',
+      drawback: '무게 15kg에 3중 필터가 연 6만~9만원으로 100만원 이하 모델보다 소모품비가 높습니다.',
+      notFor: '선반 위에 올려 쓰려는 분, 소모품비를 줄이려는 분'
     },
     {
       id: 'samsung-induction-3',
@@ -403,7 +423,9 @@
       pair: ['lg-induction-3', 'samsung-dishwasher-14'],
       image: 'images/samsung-induction-3.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmw2Qv5Ntc',
-      searchQuery: '삼성 비스포크 인덕션 3구 NZ63B6000'
+      searchQuery: '삼성 비스포크 인덕션 3구 NZ63B6000',
+      drawback: '5,600W라 30A 전용 차단기와 상판 절개가 필요합니다.',
+      notFor: '전기 공사가 어려운 집, 알루미늄 냄비를 쓰는 분'
     },
     {
       id: 'lg-induction-3',
@@ -438,7 +460,9 @@
       pair: ['samsung-induction-3', 'lg-dishwasher-14'],
       image: 'images/lg-induction-3.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmw36gX0p2',
-      searchQuery: 'LG 디오스 오브제컬렉션 인덕션 3구 BEI3MQ'
+      searchQuery: 'LG 디오스 오브제컬렉션 인덕션 3구 BEI3MQ',
+      drawback: '5,400W도 30A 차단기를 권장하고, 무빙 슬라이더는 물기에 오작동할 수 있습니다.',
+      notFor: '전기 용량이 20A로 한정된 집'
     },
     /* ── 3. 세탁·건조·의류관리기 ────────────────────────────────── */
     {
@@ -474,7 +498,9 @@
       pair: ['samsung-grande-wd', 'lg-styler-s5'],
       image: 'images/lg-washtower-25-20.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmw5iETSFw',
-      searchQuery: 'LG 트롬 오브제컬렉션 워시타워 25kg 20kg'
+      searchQuery: 'LG 트롬 오브제컬렉션 워시타워 25kg 20kg',
+      drawback: '높이 1,990mm라 천장·복도 통과 폭을 실측해야 하고, 25kg은 1~2인 가구에 과합니다.',
+      notFor: '천장이 낮거나 현관 폭이 좁은 집'
     },
     {
       id: 'samsung-grande-wd',
@@ -509,7 +535,9 @@
       pair: ['lg-washtower-25-20', 'samsung-washer-25'],
       image: 'images/samsung-grande-wd.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmw7tkBRi8',
-      searchQuery: '삼성 비스포크 그랑데 AI 세탁건조기 24kg 20kg'
+      searchQuery: '삼성 비스포크 그랑데 AI 세탁건조기 24kg 20kg',
+      drawback: '일체형이라 세탁물이 많으면 건조 대기가 생기고, 24kg은 세탁 기준(건조 20kg)입니다.',
+      notFor: '하루 두 번 이상 세탁하는 집'
     },
     {
       id: 'lg-dryer-20',
@@ -544,7 +572,9 @@
       pair: ['lg-washtower-25-20', 'samsung-airdresser-20'],
       image: 'images/lg-dryer-20.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmw8JHHNtI',
-      searchQuery: 'LG 트롬 오브제컬렉션 건조기 20kg 히트펌프'
+      searchQuery: 'LG 트롬 오브제컬렉션 건조기 20kg 히트펌프',
+      drawback: '물통을 비우거나 배수 호스를 연결해야 하고, 20kg은 1~2인 가구에 과합니다.',
+      notFor: '배수 연결이 안 되는 자리, 1~2인 가구'
     },
     {
       id: 'samsung-washer-25',
@@ -579,7 +609,9 @@
       pair: ['lg-dryer-20', 'samsung-grande-wd'],
       image: 'images/samsung-washer-25.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmw97cLkLk',
-      searchQuery: '삼성 비스포크 그랑데 AI 세탁기 25kg'
+      searchQuery: '삼성 비스포크 그랑데 AI 세탁기 25kg',
+      drawback: '25kg는 세탁물이 적으면 헹굼이 길어 오히려 불편하고, 폭 686mm는 설치 여유가 거의 없습니다.',
+      notFor: '1~2인 가구, 설치장 폭이 65cm인 집'
     },
     {
       id: 'lg-styler-s5',
@@ -614,7 +646,9 @@
       pair: ['samsung-airdresser-20', 'lg-washtower-25-20'],
       image: 'images/lg-styler-s5.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmxblCPHWe',
-      searchQuery: 'LG 스타일러 오브제컬렉션 S5'
+      searchQuery: 'LG 스타일러 오브제컬렉션 S5',
+      drawback: '정장·니트에는 효과가 크지만 캐주얼 위주면 활용도가 떨어지고, 향균 시트가 소모품입니다.',
+      notFor: '운동복·기능성 소재 위주로 입는 분'
     },
     {
       id: 'samsung-airdresser-20',
@@ -649,7 +683,9 @@
       pair: ['lg-styler-s5', 'lg-dryer-20'],
       image: 'images/samsung-airdresser-20.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmxcu1A9Dg',
-      searchQuery: '삼성 비스포크 에어드레서 2.0 대용량'
+      searchQuery: '삼성 비스포크 에어드레서 2.0 대용량',
+      drawback: '제트에어 팬 구동으로 전기를 더 쓰고, 전용 시트 없이 돌리면 탈취 효과가 크게 떨어집니다.',
+      notFor: '매일 돌리면서 전기요금을 아끼려는 분'
     },
     /* ── 4. 공기청정기·정수기·환경가전 ─────────────────────────── */
     {
@@ -685,7 +721,9 @@
       pair: ['lg-puricare-360', 'samsung-cube-air'],
       image: 'images/dyson-bigquiet-bp04.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmxdDPRSge',
-      searchQuery: '다이슨 빅+콰이엇 BP04 공기청정기'
+      searchQuery: '다이슨 빅+콰이엇 BP04 공기청정기',
+      drawback: '촉매 필터 교체 주기가 HEPA와 달라 연 10만~15만원이 들고, 무게가 11kg입니다.',
+      notFor: '층간 이동이 잦은 집'
     },
     {
       id: 'lg-puricare-360',
@@ -720,7 +758,9 @@
       pair: ['dyson-bigquiet-bp04', 'samsung-cube-air'],
       image: 'images/lg-puricare-360.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmxeZI40xE',
-      searchQuery: 'LG 퓨리케어 360 공기청정기 AS280DWFC'
+      searchQuery: 'LG 퓨리케어 360 공기청정기 AS280DWFC',
+      drawback: '360° 흡입은 중앙 배치가 전제라 벽에 붙이면 절반이 막혀 성능이 크게 떨어집니다.',
+      notFor: '코너에 밀어 넣어야 하는 배치'
     },
     {
       id: 'samsung-cube-air',
@@ -755,7 +795,9 @@
       pair: ['lg-puricare-360', 'lg-puricare-water'],
       image: 'images/samsung-cube-air.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmxCIj6wFM',
-      searchQuery: '삼성 비스포크 큐브 에어 33㎡ 무풍청정'
+      searchQuery: '삼성 비스포크 큐브 에어 33㎡ 무풍청정',
+      drawback: '30평형 모델이라 10~17평 방에는 크고, 무풍 모드는 냄새 배출이 느립니다.',
+      notFor: '원룸·작은 방'
     },
     {
       id: 'coway-noble',
@@ -790,7 +832,9 @@
       pair: ['lg-puricare-water', 'skmagic-water'],
       image: 'images/coway-noble.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmxiz3D2js',
-      searchQuery: '코웨이 노블 정수기 CHP-7210L'
+      searchQuery: '코웨이 노블 정수기 CHP-7210L',
+      drawback: '구매는 필터 자가 교체(연 8만~12만원)이고, RO 방식은 정수 과정에서 폐수가 나옵니다.',
+      notFor: '관리 서비스를 원하는 분(렌탈이 유리합니다)'
     },
     {
       id: 'lg-puricare-water',
@@ -825,7 +869,9 @@
       pair: ['coway-noble', 'skmagic-water'],
       image: 'images/lg-puricare-water.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmxks20zq8',
-      searchQuery: 'LG 퓨리케어 오브제컬렉션 정수기 WD523AS'
+      searchQuery: 'LG 퓨리케어 오브제컬렉션 정수기 WD523AS',
+      drawback: '직수는 첫 출수에서 온도 편차가 있고, 필터가 연 10만원 안팎입니다.',
+      notFor: '뜨거운 물을 바로 대량으로 받으려는 분'
     },
     {
       id: 'skmagic-water',
@@ -860,7 +906,9 @@
       pair: ['lg-puricare-water', 'coway-noble'],
       image: 'images/skmagic-water.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmxlMbJnIy',
-      searchQuery: 'SK매직 초슬림 직수 정수기 WPS-290AR'
+      searchQuery: 'SK매직 초슬림 직수 정수기 WPS-290AR',
+      drawback: '온수 기능이 없는 냉·정수 모델입니다.',
+      notFor: '분유·차를 자주 만들어 온수가 필요한 집'
     },
     /* ── 5. 스마트 홈·대형 엔터테인먼트 가전 ────────────────────── */
     {
@@ -896,7 +944,9 @@
       pair: ['samsung-theframe-65', 'samsung-q990f'],
       image: 'images/lg-oled-g5-65.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmxnzheRoa',
-      searchQuery: 'LG 올레드 evo G5 65인치 OLED65G5'
+      searchQuery: 'LG 올레드 evo G5 65인치 OLED65G5',
+      drawback: '벽걸이 일체형이라 벽 보강이 필요하고, 스탠드는 별매입니다.',
+      notFor: '벽걸이가 불가능한 집, 시청 거리 2m 안쪽'
     },
     {
       id: 'samsung-theframe-65',
@@ -931,7 +981,9 @@
       pair: ['lg-oled-g5-65', 'samsung-q990f'],
       image: 'images/samsung-theframe-65.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmxruuOYLc',
-      searchQuery: '삼성 더 프레임 65인치 KQ65LS03F'
+      searchQuery: '삼성 더 프레임 65인치 KQ65LS03F',
+      drawback: '슬림핏 벽걸이가 별매(15만원 안팎)이고, 아트 모드도 전기를 씁니다.',
+      notFor: 'HDR 영화의 밝기를 중시하는 분'
     },
     {
       id: 'samsung-q990f',
@@ -966,7 +1018,9 @@
       pair: ['lg-oled-g5-65', 'sonos-arc-ultra'],
       image: 'images/samsung-q990f.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmxsFAUxfE',
-      searchQuery: '삼성 사운드바 HW-Q990F'
+      searchQuery: '삼성 사운드바 HW-Q990F',
+      drawback: '리어 스피커마다 전원 콘센트가 필요하고, 서브우퍼 저음이 이웃 소음의 원인이 됩니다.',
+      notFor: '소파 뒤에 콘센트가 없는 거실, LG·소니 TV와 쓰려는 분'
     },
     {
       id: 'sonos-arc-ultra',
@@ -1001,7 +1055,9 @@
       pair: ['samsung-q990f', 'lg-oled-g5-65'],
       image: 'images/sonos-arc-ultra.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmxtSh9LLU',
-      searchQuery: '소노스 아크 울트라 사운드바'
+      searchQuery: '소노스 아크 울트라 사운드바',
+      drawback: '서브우퍼가 별매(60만원대)라 저음을 더하면 총액이 더 커집니다.',
+      notFor: '사운드바 하나로 저음까지 끝내려는 분'
     },
     {
       id: 'lg-standbyme2',
@@ -1036,7 +1092,9 @@
       pair: ['lg-cinebeam-qube', 'samsung-theframe-65'],
       image: 'images/lg-standbyme2.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmxvKWVAWW',
-      searchQuery: 'LG 스탠바이미 2 27LX5QKNA'
+      searchQuery: 'LG 스탠바이미 2 27LX5QKNA',
+      drawback: '배터리 3시간은 밝기를 낮춘 기준이고, 27인치 QHD는 소파에서 보기에는 작습니다.',
+      notFor: '거실 메인 TV로 쓰려는 분'
     },
     {
       id: 'lg-cinebeam-qube',
@@ -1071,7 +1129,9 @@
       pair: ['lg-standbyme2', 'samsung-theframe-65'],
       image: 'images/lg-cinebeam-qube.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmxx5wdJDg',
-      searchQuery: 'LG 시네빔 Qube HU710PB'
+      searchQuery: 'LG 시네빔 Qube HU710PB',
+      drawback: '500루멘은 암실 전제라 낮에는 화면이 흐릿하고, 배터리는 약 2.5시간입니다.',
+      notFor: '밝은 거실에서 낮에 쓰려는 분'
     }
   ];
 })();

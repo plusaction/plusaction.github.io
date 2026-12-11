@@ -51,7 +51,9 @@
       pair: ['fellow-ode-gen2', 'fellow-carter-move'],
       image: 'images/breville-bes876.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmArbgCkfc',
-      searchQuery: '브레빌 바리스타 익스프레스 임프레스 BES876'
+      searchQuery: '브레빌 바리스타 익스프레스 임프레스 BES876',
+      drawback: '싱글 보일러라 라떼를 연달아 만들면 추출과 스팀을 번갈아 기다려야 합니다.',
+      notFor: '하루에 라떼 여러 잔을 연속으로 만드는 분'
     },
     {
       id: 'breville-bes870',
@@ -86,7 +88,9 @@
       pair: ['comandante-c40-mk4', 'acaia-pearl-s'],
       image: 'images/breville-bes870.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmAtc2IZbM',
-      searchQuery: '브레빌 바리스타 익스프레스 BES870'
+      searchQuery: '브레빌 바리스타 익스프레스 BES870',
+      drawback: '그라인더가 16단이라 원두를 자주 바꾸면 미세 조정 폭이 좁고, 도징도 수동입니다.',
+      notFor: '원두를 자주 바꾸며 세밀하게 조정하려는 분'
     },
     {
       id: 'breville-bes920',
@@ -120,7 +124,9 @@
       pair: ['baratza-sette-270', 'fellow-atlas-server'],
       image: 'images/breville-bes920.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmAvyxn8WO',
-      searchQuery: '브레빌 듀얼 보일러 BES920'
+      searchQuery: '브레빌 듀얼 보일러 BES920',
+      drawback: '58mm 규격이라 기존 54mm 액세서리를 다 못 쓰고, 예열에 20분가량 걸립니다.',
+      notFor: '아침에 5분 안에 한 잔을 뽑고 싶은 분'
     },
     {
       id: 'delonghi-magnifica-evo',
@@ -155,7 +161,9 @@
       pair: ['fellow-carter-move', 'philips-hd9860'],
       image: 'images/delonghi-magnifica-evo.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmAwZdd59E',
-      searchQuery: '드롱기 마그니피카 에보'
+      searchQuery: '드롱기 마그니피카 에보',
+      drawback: '우유 거품이 수동 스팀봉이라 원터치 라떼는 안 되고, 내부 청소용 정제값이 매달 듭니다.',
+      notFor: '원터치 라떼를 원하는 분, 청소를 최소화하려는 분'
     },
     {
       id: 'delonghi-primadonna-elleta',
@@ -189,7 +197,9 @@
       pair: ['fellow-ode-gen2', 'brita-steel-slim'],
       image: 'images/delonghi-primadonna-elleta.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmAy34rZq8',
-      searchQuery: '드롱기 엘레타 카푸치노'
+      searchQuery: '드롱기 엘레타 카푸치노',
+      drawback: '우유병을 매일 세척해야 하고, 높이 47cm라 상부장 아래 간격을 실측해야 합니다.',
+      notFor: '설거지를 줄이려는 분, 상판 위 수납이 낮은 주방'
     },
     {
       id: 'nespresso-vertuo-next',
@@ -224,7 +234,9 @@
       pair: ['fellow-carter-move', 'brita-steel-slim'],
       image: 'images/nespresso-vertuo-next.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmAAtFMLZY',
-      searchQuery: '네스프레소 버츄오 업 MD1-WH'
+      searchQuery: '네스프레소 버츄오 업 MD1-WH',
+      drawback: '캡슐 단가가 잔당 700~1,200원이라 하루 2잔이면 월 4만~7만원입니다.',
+      notFor: '원두를 직접 골라 내리는 재미를 원하는 분, 월 커피값을 2만원 이하로 잡으려는 분'
     },
 
     /* ── 그라인더·브루잉·케틀 ─────────────────────────────────── */
@@ -261,7 +273,9 @@
       pair: ['fellow-stagg-ekg-pro', 'hario-v60-set'],
       image: 'images/fellow-ode-gen2.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmACp6IJWK',
-      searchQuery: '펠로우 오드 브루 그라인더 2세대'
+      searchQuery: '펠로우 오드 브루 그라인더 2세대',
+      drawback: '에스프레소용이 아니고 싱글 도징 설계라 한 번에 30g 안팎만 분쇄합니다.',
+      notFor: '반자동 머신과 함께 쓰려는 분, 대량 분쇄가 필요한 분'
     },
     {
       id: 'baratza-sette-270',
@@ -295,7 +309,9 @@
       pair: ['breville-bes920', 'acaia-pearl-s'],
       image: 'images/baratza-sette-270.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmADLnZJ8u',
-      searchQuery: '바라짜 세테 270 그라인더'
+      searchQuery: '바라짜 세테 270 그라인더',
+      drawback: '작동음이 크고 호퍼가 높아 상부장 아래에 들어가지 않을 수 있습니다.',
+      notFor: '이른 아침 아파트에서 쓰는 분, 드립용으로도 쓰려는 분'
     },
     {
       id: 'baratza-encore-esp',
@@ -329,7 +345,9 @@
       pair: ['hario-v60-set', 'fellow-stagg-ekg-pro'],
       image: 'images/baratza-encore-esp.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmAEY54h9o',
-      searchQuery: '바라짜 엔코어 ESP 그라인더'
+      searchQuery: '바라짜 엔코어 ESP 그라인더',
+      drawback: '에스프레소 미세 조정이 무단 그라인더보다 거칠고, 하우징이 플라스틱입니다.',
+      notFor: '매일 원두를 바꾸며 세팅을 맞추는 분'
     },
     {
       id: 'comandante-c40-mk4',
@@ -364,7 +382,9 @@
       pair: ['hario-v60-set', 'fellow-atlas-server'],
       image: 'images/comandante-c40-mk4.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmAGedXkWq',
-      searchQuery: '코만단테 C40 MK4 핸드 그라인더'
+      searchQuery: '코만단테 C40 MK4 핸드 그라인더',
+      drawback: '한 잔에 30초~1분 손이 가고, 정품과 병행 가격 차가 큽니다.',
+      notFor: '하루 여러 잔을 내리는 분, 손목에 무리가 있는 분'
     },
     {
       id: 'fellow-stagg-ekg-pro',
@@ -398,7 +418,9 @@
       pair: ['fellow-ode-gen2', 'timemore-black-mirror-2'],
       image: 'images/fellow-stagg-ekg-pro.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmAHtdNavs',
-      searchQuery: '펠로우 스태그 EKG 프로 전기 케틀'
+      searchQuery: '펠로우 스태그 EKG 프로 전기 케틀',
+      drawback: '0.9L라 두 잔 이상 연속 드립에는 물을 다시 끓여야 하고, 예약은 전원이 연결돼 있어야 동작합니다.',
+      notFor: '한 번에 1L 이상을 끓여 쓰는 분'
     },
     {
       id: 'hario-v60-set',
@@ -432,7 +454,9 @@
       pair: ['baratza-encore-esp', 'timemore-black-mirror-2'],
       image: 'images/hario-v60-set.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmAIHih1Ns',
-      searchQuery: '하리오 V60 드리퍼 세트 02 서버 600'
+      searchQuery: '하리오 V60 드리퍼 세트 02 서버 600',
+      drawback: '필터가 별도이고 서버가 유리라 급격한 온도 차에 약합니다.',
+      notFor: '필터·케틀까지 한 번에 갖추려는 분(추가 구매 필요)'
     },
 
     /* ── 오븐·에어프라이어·토스터 ─────────────────────────────── */
@@ -469,7 +493,9 @@
       pair: ['fellow-ode-gen2', 'fellow-carter-move'],
       image: 'images/balmuda-toaster-pro.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmAJ0KuIs8',
-      searchQuery: '발뮤다 더 토스터 프로'
+      searchQuery: '발뮤다 더 토스터 프로',
+      drawback: '식빵 2장까지이고 매번 물을 넣어야 해 3~4인 가정 아침에는 부족합니다.',
+      notFor: '네 식구 아침을 한 번에 굽는 분, 오븐 대용을 찾는 분'
     },
     {
       id: 'balmuda-range',
@@ -503,7 +529,9 @@
       pair: ['balmuda-toaster-pro', 'philips-hd9860'],
       image: 'images/balmuda-range.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmALjeCS9k',
-      searchQuery: '발뮤다 더 레인지'
+      searchQuery: '발뮤다 더 레인지',
+      drawback: '내부 용량이 작아 4인분 오븐 요리는 어렵고, 예열이 일반 오븐보다 깁니다.',
+      notFor: '오븐 요리를 자주 하는 분'
     },
     {
       id: 'breville-bov860',
@@ -537,7 +565,9 @@
       pair: ['breville-bes876', 'philips-hd9860'],
       image: 'images/breville-bov860.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmAMQYQAcm',
-      searchQuery: '브레빌 스마트 오븐 에어 BOV860'
+      searchQuery: '브레빌 스마트 오븐 에어 BOV860',
+      drawback: '폭 47cm로 상판을 많이 차지하고, 에어프라이어보다 예열이 10분 안팎 걸립니다.',
+      notFor: '상판 폭이 좁은 주방, 빠른 에어프라이어를 원하는 분'
     },
     {
       id: 'breville-bta845',
@@ -571,7 +601,9 @@
       pair: ['balmuda-toaster-pro', 'fellow-carter-move'],
       image: 'images/breville-bta845.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmAOxgrGZU',
-      searchQuery: '브레빌 커브 4구 토스터 VTT911'
+      searchQuery: '브레빌 커브 4구 토스터 VTT911',
+      drawback: '4슬롯 폭 40cm에 크럼 트레이가 작아 부스러기를 자주 비워야 합니다.',
+      notFor: '상판이 좁은 주방, 두꺼운 수제 식빵을 자주 굽는 분'
     },
     {
       id: 'smeg-tsf03',
@@ -605,7 +637,9 @@
       pair: ['delonghi-magnifica-evo', 'fellow-carter-move'],
       image: 'images/smeg-tsf03.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmAPSDYlSS',
-      searchQuery: '스메그 4슬라이스 토스터 TSF03'
+      searchQuery: '스메그 4슬라이스 토스터 TSF03',
+      drawback: '스틸 바디라 뜨겁고 무거우며, 굽기 단계가 6단으로 세밀하지 않습니다.',
+      notFor: '얇은 식빵의 굽기를 세밀하게 맞추려는 분'
     },
     {
       id: 'philips-hd9860',
@@ -640,7 +674,9 @@
       pair: ['instant-pot-duo-crisp', 'breville-bov860'],
       image: 'images/philips-hd9860.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmAReAd2n6',
-      searchQuery: '필립스 3000 시리즈 에어프라이어 7.2L'
+      searchQuery: '필립스 3000 시리즈 에어프라이어 7.2L',
+      drawback: '7.2L는 상판에서 부피가 크고, 오븐 베이킹과는 결과가 다릅니다.',
+      notFor: '빵·그라탕 같은 오븐 요리가 주 목적인 분'
     },
 
     /* ── 블렌더·밥솥·인덕션 ───────────────────────────────────── */
@@ -676,7 +712,9 @@
       pair: ['ninja-professional-blender', 'yeti-rambler-20'],
       image: 'images/vitamix-a3500.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmASwSkB1o',
-      searchQuery: '바이타믹스 아센트 A3500'
+      searchQuery: '바이타믹스 아센트 A3500',
+      drawback: '소음이 크고 용기가 커 1~2인 가정에는 0.6L 용기가 따로 필요합니다.',
+      notFor: '이른 아침 아파트에서 매일 쓰는 분'
     },
     {
       id: 'ninja-professional-blender',
@@ -711,7 +749,9 @@
       pair: ['vitamix-a3500', 'yeti-rambler-20'],
       image: 'images/ninja-professional-blender.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmATUibfCS',
-      searchQuery: '닌자 BL610 프로페셔널 블렌더'
+      searchQuery: '닌자 BL610 프로페셔널 블렌더',
+      drawback: '뜨거운 재료는 식힌 뒤 갈아야 하고, 연속 사용 시 모터 보호로 10분가량 쉬어야 합니다.',
+      notFor: '수프를 뜨거운 채로 갈려는 분'
     },
     {
       id: 'cuckoo-twin-master',
@@ -745,7 +785,9 @@
       pair: ['cuchen-brain-ih', 'lg-dios-induction-3'],
       image: 'images/cuckoo-twin-master.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmAVh4xGp2',
-      searchQuery: '쿠쿠 트윈프레셔 마스터셰프 6인용 IH'
+      searchQuery: '쿠쿠 트윈프레셔 마스터셰프 6인용 IH',
+      drawback: '6인용은 2인 가정에 크고, 내솥 코팅이 벗겨지면 10만원 안팎 교체비가 듭니다.',
+      notFor: '1~2인 가구, 압력 해제 시간을 기다리기 싫은 분'
     },
     {
       id: 'cuchen-brain-ih',
@@ -780,7 +822,9 @@
       pair: ['cuckoo-twin-master', 'lg-dios-induction-3'],
       image: 'images/cuchen-brain-ih.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmAWsXnLqK',
-      searchQuery: '쿠첸 브레인 IH 압력밥솥 6인용'
+      searchQuery: '쿠첸 브레인 IH 압력밥솥 6인용',
+      drawback: '같은 이름에 6인용·10인용이 섞여 있어 모델명을 확인해야 하고, 내솥 코팅이 소모품입니다.',
+      notFor: '빠른 취사를 원하는 분(압력 밥솥은 시간이 걸립니다)'
     },
     {
       id: 'lg-dios-induction-3',
@@ -815,7 +859,9 @@
       pair: ['cuckoo-twin-master', 'philips-hd9860'],
       image: 'images/lg-dios-induction-3.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmAXAIrivY',
-      searchQuery: 'LG 디오스 인덕션 3구'
+      searchQuery: 'LG 디오스 인덕션 3구',
+      drawback: '인덕션 전용 냄비만 되고 16A 이상 배선이 필요해 기존 가스레인지 자리에 그대로 못 넣을 수 있습니다.',
+      notFor: '알루미늄·유리 냄비를 그대로 쓰려는 분, 전기 공사가 어려운 집'
     },
     {
       id: 'instant-pot-duo-crisp',
@@ -850,7 +896,9 @@
       pair: ['philips-hd9860', 'cuckoo-twin-master'],
       image: 'images/instant-pot-duo-crisp.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmAYXtpHoa',
-      searchQuery: '인스턴트팟 듀오 크리스프 8L'
+      searchQuery: '인스턴트팟 듀오 크리스프 8L',
+      drawback: '8L는 1~2인 가정에 크고, 압력 조리 후 자연 감압에 10~15분 걸립니다.',
+      notFor: '빠른 조리를 원하는 분, 수납 공간이 좁은 주방'
     },
 
     /* ── 텀블러·보관·소품 ───────────────────────────────────── */
@@ -886,7 +934,9 @@
       pair: ['fellow-stagg-ekg-pro', 'hario-v60-set'],
       image: 'images/acaia-pearl-s.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmBbzJ0W16',
-      searchQuery: '아카이아 펄 S 커피 저울'
+      searchQuery: '아카이아 펄 S 커피 저울',
+      drawback: '43만원대 가격에 앱 연동은 참고용이라 기록 습관이 없으면 차이를 느끼기 어렵습니다.',
+      notFor: '처음 쓰는 입문 저울, 예산 10만원 이하'
     },
     {
       id: 'timemore-black-mirror-2',
@@ -920,7 +970,9 @@
       pair: ['hario-v60-set', 'baratza-encore-esp'],
       image: 'images/timemore-black-mirror-2.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmA1tGKOBw',
-      searchQuery: '타임모어 블랙 미러 베이직 3 저울'
+      searchQuery: '타임모어 블랙 미러 베이직 3 저울',
+      drawback: '상판이 ABS라 뜨거운 서버를 바로 올리면 변형될 수 있고 방수 등급이 높지 않습니다.',
+      notFor: '뜨거운 용기를 자주 올리는 분'
     },
     {
       id: 'fellow-carter-move',
@@ -954,7 +1006,9 @@
       pair: ['delonghi-magnifica-evo', 'yeti-rambler-20'],
       image: 'images/fellow-carter-move.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmA2R6K7Rk',
-      searchQuery: '펠로우 카터 무브먼트 머그 16oz'
+      searchQuery: '펠로우 카터 무브먼트 머그 16oz',
+      drawback: '손세척 권장이고 473ml라 커피 두 잔 분량을 한 번에 담습니다.',
+      notFor: '식기세척기에 넣고 쓰려는 분, 1L 이상 보온병을 찾는 분'
     },
     {
       id: 'yeti-rambler-20',
@@ -989,7 +1043,9 @@
       pair: ['fellow-carter-move', 'brita-steel-slim'],
       image: 'images/yeti-rambler-20.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmA31lqxAi',
-      searchQuery: '예티 램블러 20oz'
+      searchQuery: '예티 램블러 20oz',
+      drawback: '무게가 500g 안팎이고 입구가 좁아 병솔이 따로 필요합니다.',
+      notFor: '가방에 넣고 가볍게 다니려는 분, 전자레인지 사용이 필요한 분'
     },
     {
       id: 'brita-steel-slim',
@@ -1024,7 +1080,9 @@
       pair: ['delonghi-magnifica-evo', 'nespresso-vertuo-next'],
       image: 'images/brita-steel-slim.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmA5h7LmXk',
-      searchQuery: '브리타 플로우 8.2L 정수기'
+      searchQuery: '브리타 플로우 8.2L 정수기',
+      drawback: '필터를 4주마다 갈아야 해 연 3만~4만원이 들고, 정수된 물은 바로 마시면 미지근합니다.',
+      notFor: '필터 교체 없이 오래 쓰려는 분'
     },
     {
       id: 'fellow-atlas-server',
@@ -1058,7 +1116,9 @@
       pair: ['hario-v60-set', 'timemore-black-mirror-2'],
       image: 'images/fellow-atlas-server.jpg',
       coupangUrl: 'https://link.coupang.com/a/jmA74f9Jbo',
-      searchQuery: '아벤시 웨이브 드립서버'
+      searchQuery: '아벤시 웨이브 드립서버',
+      drawback: '550ml라 1~2잔용이고 손세척 권장이라 식기세척기 고온에 약합니다.',
+      notFor: '4잔 이상을 한 번에 받으려는 분'
     }
   ];
 })();

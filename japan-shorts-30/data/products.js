@@ -1,4 +1,4 @@
-/* 쇼츠 대란 일본 주방·홈 30선 — 상품 데이터
+/* 쇼츠 화제 일본 주방·홈 30선 — 상품 데이터
  * 기준일 2026-12-10. 가격은 쿠팡 파트너스에서 확인한 실제 판매가입니다.
  * · affiliateUrl : 쿠팡 파트너스 개별 상품 단축 링크(link.coupang.com/a/…) — 30개 전부 발급됨
  * · linkType     : 'affiliate'(상품 단축 링크, 30개) | 'search'(상품명 검색 + lptag 추적, 현재 0개)
@@ -16,8 +16,8 @@
 
   window.BADGES = {
     shorts:  { label: '쇼츠 화제',  tone: 'shorts' },
-    solo:    { label: '자취 꿀템',  tone: 'solo' },
-    house:   { label: '주부 꿀템',  tone: 'house' },
+    solo:    { label: '자취 인기',  tone: 'solo' },
+    house:   { label: '주방 인기',  tone: 'house' },
     value:   { label: '가성비',     tone: 'value' },
     gift:    { label: '선물 추천',  tone: 'gift' }
   };
@@ -34,7 +34,7 @@
     { id: 'set-sink',  name: '싱크대 정리 3종', tag: '좁은 주방',
       why: '식기건조대·수세미거치대·냉장고 트레이로 싱크대 주변 동선을 한 번에 정리합니다.',
       items: ['yamazaki-tower-dish-rack', 'yamazaki-faucet-rack', 'yamazaki-fridge-tray'] },
-    { id: 'set-spice', name: '주방 수납 확장 3종', tag: '주부 꿀템',
+    { id: 'set-spice', name: '주방 수납 확장 3종', tag: '주방 인기',
       why: '냉장고 옆면 자석 선반, 음식물 봉투 꽂이, 청소도구 수납함으로 조리대 위를 비웁니다.',
       items: ['yamazaki-magnet-spice-rack', 'yamazaki-garbage-holder', 'yamazaki-cleaner-organizer'] },
     { id: 'set-cook',  name: '첫 자취 조리 3종', tag: '자취 시작',
@@ -61,14 +61,17 @@
       short: '야마자키 슬림2단 식기건조대', summary: '싱크대 옆 좁은 틈에 접시 12장',
       price: 114000, listPrice: 165500, priceSource: '쿠팡 판매가 · 2026-12-10 확인',
       checkedAt: '2026-12-10', shipping: '로켓직구', badge: 'shorts', hot: 1,
-      hotNote: '이번 주 쇼츠 반복 노출 1위', keywords: ['식기건조대', '싱크대수납', '야마자키'],
+      hotNote: '이번 주 쇼츠 반복 노출 상위', keywords: ['식기건조대', '싱크대수납', '야마자키'],
       specs: [['재질', '스틸 + ABS'], ['크기', '슬림 2단'], ['수용', '접시 12장'], ['물받이', '분리 세척']],
       reasons: '깊이가 좁아 싱크대 옆 틈에 들어가고, 2단이라 접시를 세워 말립니다. 물받이가 통째로 빠져 물 버리기가 한 번에 끝납니다.',
       checkpoints: ['싱크대 옆 틈이 25cm 이상인지 먼저 재세요.', '색상·단수 구성이 따로 올라옵니다.', '스틸 봉은 분해 세척만 하세요.'],
       pair: ['yamazaki-faucet-rack', 'yamazaki-fridge-tray'], sets: ['set-sink'],
       searchQuery: '야마자키 tower 슬림 2단 식기건조대',
       affiliateUrl: 'https://link.coupang.com/a/jmCtFMJwku', linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/yamazaki-tower-dish-rack.jpg', imageReady: true },
+      image: 'images/products/yamazaki-tower-dish-rack.jpg', imageReady: true,
+        drawback: '싱크대 옆 틈이 25cm 이상 있어야 하고, 스틸 봉은 분해 세척만 됩니다.',
+        notFor: '싱크대 옆에 틈이 없는 주방'
+      },
 
     { id: 'yamazaki-magnet-spice-rack', cat: 'storage', rank: 2, icon: 'i-shelf',
       brand: '야마자키', name: '야마자키 부착식 자석형 조미료통 타워 L (4개)',
@@ -82,7 +85,10 @@
       pair: ['yamazaki-garbage-holder', 'yamazaki-fridge-tray'], sets: ['set-spice'],
       searchQuery: '야마자키 부착식 자석형 조미료통 타워',
       affiliateUrl: 'https://link.coupang.com/a/jmCv6IdWjk', linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/yamazaki-magnet-spice-rack.jpg', imageReady: true },
+      image: 'images/products/yamazaki-magnet-spice-rack.jpg', imageReady: true,
+        drawback: '냉장고 옆면이 자석이 붙는 철제여야 하고, 무거운 통은 아래 단에만 둘 수 있습니다.',
+        notFor: '냉장고 옆면이 자석이 붙지 않는 마감인 집'
+      },
 
     { id: 'yamazaki-faucet-rack', cat: 'storage', rank: 3, icon: 'i-shelf',
       brand: '수전결합 거치대', name: '수전결합 수세미거치대 (실버)',
@@ -96,7 +102,10 @@
       pair: ['yamazaki-tower-dish-rack', 'diatomite-tray'], sets: ['set-sink'],
       searchQuery: '수전결합 수세미거치대',
       affiliateUrl: 'https://link.coupang.com/a/jmCyAuP3sr', linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/yamazaki-faucet-rack.jpg', imageReady: true },
+      image: 'images/products/yamazaki-faucet-rack.jpg', imageReady: true,
+        drawback: '수도꼭지 목 지름에 맞아야 하고, 일체형 와이드 수전에는 걸리지 않습니다.',
+        notFor: '와이드 일체형 수전을 쓰는 집'
+      },
 
     { id: 'yamazaki-fridge-tray', cat: 'storage', rank: 4, icon: 'i-shelf',
       brand: '야마자키', name: '야마자키 타워 냉장고 회전식 트레이 사각 20cm',
@@ -110,7 +119,10 @@
       pair: ['yamazaki-magnet-spice-rack', 'iwaki-7set'], sets: ['set-sink'],
       searchQuery: '야마자키 타워 냉장고 회전식 트레이',
       affiliateUrl: 'https://link.coupang.com/a/jmCLO4gyiG', linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/yamazaki-fridge-tray.jpg', imageReady: true },
+      image: 'images/products/yamazaki-fridge-tray.jpg', imageReady: true,
+        drawback: '선반 높이 9cm 이상이 필요하고, 회전축에 물기가 차면 잘 돌지 않습니다.',
+        notFor: '냉장고 선반 높이가 낮은 집'
+      },
 
     { id: 'yamazaki-garbage-holder', cat: 'storage', rank: 5, icon: 'i-shelf',
       brand: '야마자키', name: '야마자키 접이식 음식물 봉투 꽂이 타워 6787',
@@ -125,7 +137,10 @@
       searchQuery: '야마자키실업 접이식 음식물 봉투 꽂이 타워 6787',
       affiliateUrl: 'https://link.coupang.com/a/jmD7eNw3cO',
       linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/yamazaki-garbage-holder.jpg', imageReady: true },
+      image: 'images/products/yamazaki-garbage-holder.jpg', imageReady: true,
+        drawback: '봉투 손잡이 두께가 맞아야 하고, 접이식이라 물기 있는 자리에는 두기 어렵습니다.',
+        notFor: '음식물 봉투를 바닥에 두는 습관인 집'
+      },
 
     { id: 'yamazaki-cleaner-organizer', cat: 'storage', rank: 6, icon: 'i-shelf',
       brand: '야마자키', name: '야마자키 클리너 툴 오거나이저 (청소도구 수납)',
@@ -140,7 +155,10 @@
       searchQuery: '야마자키 클리너 툴 오거나이저 5516',
       affiliateUrl: 'https://link.coupang.com/a/jmEDC76DyC',
       linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/yamazaki-cleaner-organizer.jpg', imageReady: true },
+      image: 'images/products/yamazaki-cleaner-organizer.jpg', imageReady: true,
+        drawback: '51,800원으로 대체품 대비 가격이 높고, 물기 있는 도구는 물을 털고 넣어야 합니다.',
+        notFor: '청소도구가 몇 개 안 되는 집'
+      },
 
     /* ── 조리도구·칼·도마 ───────────────────────────────── */
     { id: 'yoshikawa-stainless-pot', cat: 'tools', rank: 7, icon: 'i-knife',
@@ -155,7 +173,10 @@
       pair: ['yoshikawa-tempura-pot', 'shimomura-slicer'], sets: ['set-cook'],
       searchQuery: '요시카와 쿡 이지 편수냄비 18cm',
       affiliateUrl: 'https://link.coupang.com/a/jmCPFMwKfQ', linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/yoshikawa-stainless-pot.jpg', imageReady: true },
+      image: 'images/products/yoshikawa-stainless-pot.jpg', imageReady: true,
+        drawback: '뚜껑이 포함되지 않은 단품이고, 18cm라 2인분 이상 국에는 작습니다.',
+        notFor: '뚜껑까지 한 번에 사려는 분'
+      },
 
     { id: 'yoshikawa-tempura-pot', cat: 'tools', rank: 8, icon: 'i-knife',
       brand: '요시카와', name: '요시카와 온도계 튀김냄비 20cm',
@@ -169,7 +190,10 @@
       pair: ['yoshikawa-stainless-pot', 'hasegawa-cutting-board'], sets: [],
       searchQuery: '요시카와 온도계 튀김냄비 20cm',
       affiliateUrl: 'https://link.coupang.com/a/jmCQ9q5ama', linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/yoshikawa-tempura-pot.jpg', imageReady: true },
+      image: 'images/products/yoshikawa-tempura-pot.jpg', imageReady: true,
+        drawback: '기름을 3분의 1 이상 채워야 하고, 온도계 포함 여부를 확인해야 합니다.',
+        notFor: '튀김을 거의 하지 않는 집'
+      },
 
     { id: 'shimomura-slicer', cat: 'tools', rank: 9, icon: 'i-knife',
       brand: '시모무라', name: '시모무라 야채공방 채칼 4종 + 케이스 + 안전홀더 세트',
@@ -183,7 +207,10 @@
       pair: ['shimomura-mujin-knife', 'hasegawa-cutting-board'], sets: ['set-cook'],
       searchQuery: '시모무라 야채공방 채칼 세트',
       affiliateUrl: 'https://link.coupang.com/a/jmCUnYtZ00', linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/shimomura-slicer.jpg', imageReady: true },
+      image: 'images/products/shimomura-slicer.jpg', imageReady: true,
+        drawback: '안전 홀더가 재료가 작아지면 헐거워지고, 식세기는 날이 상할 수 있습니다.',
+        notFor: '식기세척기에 넣고 쓰려는 분'
+      },
 
     { id: 'hasegawa-cutting-board', cat: 'tools', rank: 10, icon: 'i-knife',
       brand: '하세가와', name: '하세가와 위생 항균 고무 소프트 도마 (베이지)',
@@ -197,7 +224,10 @@
       pair: ['shimomura-slicer', 'yoshikawa-stainless-pot'], sets: [],
       searchQuery: '하세가와 위생 항균 소프트 도마',
       affiliateUrl: 'https://link.coupang.com/a/jmCZqXNijA', linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/hasegawa-cutting-board.jpg', imageReady: true },
+      image: 'images/products/hasegawa-cutting-board.jpg', imageReady: true,
+        drawback: '85,900원으로 도마 중에서는 가격이 높고, 표백 후 완전 건조가 필요합니다.',
+        notFor: '가볍게 쓰고 자주 바꾸는 걸 선호하는 분'
+      },
 
     { id: 'shimomura-mujin-knife', cat: 'tools', rank: 11, icon: 'i-knife',
       brand: '시모무라', name: '시모무라 무채칼 VSV-02 (화이트)',
@@ -212,7 +242,10 @@
       searchQuery: '시모무라 무채칼 VSV-02',
       affiliateUrl: 'https://link.coupang.com/a/jmEoqgkfQW',
       linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/shimomura-mujin-knife.jpg', imageReady: true },
+      image: 'images/products/shimomura-mujin-knife.jpg', imageReady: true,
+        drawback: '무·당근 채썰기 전용이라 다른 재료에는 쓰기 어렵습니다.',
+        notFor: '한 도구로 여러 채소를 손질하려는 분'
+      },
 
     { id: 'shimomura-cabbage-slicer', cat: 'tools', rank: 12, icon: 'i-knife',
       brand: '시모무라', name: '시모무라 편리한 양배추 슬라이서 (그린)',
@@ -227,7 +260,10 @@
       searchQuery: '시모무라 편리한 양배추 슬라이서',
       affiliateUrl: 'https://link.coupang.com/a/jmEpknd11E',
       linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/shimomura-cabbage-slicer.jpg', imageReady: true },
+      image: 'images/products/shimomura-cabbage-slicer.jpg', imageReady: true,
+        drawback: '양배추·채소 전용이고, 두께 조절 여부를 확인해야 합니다.',
+        notFor: '두께를 자주 바꿔 썰려는 분'
+      },
 
     /* ── 식기·밀폐·보관 ─────────────────────────────────── */
     { id: 'iwaki-7set', cat: 'table', rank: 13, icon: 'i-bowl',
@@ -243,7 +279,10 @@
       searchQuery: '이와키 내열유리 반찬통 7개 세트 PSC-PRN',
       affiliateUrl: 'https://link.coupang.com/a/jmEqfiDVv2',
       linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/iwaki-7set.jpg', imageReady: true },
+      image: 'images/products/iwaki-7set.jpg', imageReady: true,
+        drawback: '뚜껑이 유리가 아니라 전자레인지 사용 전 확인이 필요하고, 패킹은 소모품입니다.',
+        notFor: '뚜껑까지 유리인 제품을 찾는 분'
+      },
 
     { id: 'iwaki-3p', cat: 'table', rank: 14, icon: 'i-bowl',
       brand: '이와키', name: '이와키 전자레인지용 내열유리 반찬통 3P 세트 (쿨그레이)',
@@ -258,7 +297,10 @@
       searchQuery: '이와키 내열유리 반찬통 3P 세트',
       affiliateUrl: 'https://link.coupang.com/a/jmEq7yjiHk',
       linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/iwaki-3p.jpg', imageReady: true },
+      image: 'images/products/iwaki-3p.jpg', imageReady: true,
+        drawback: '3개 구성이라 반찬 가지수가 많으면 금방 부족합니다.',
+        notFor: '한 번에 여러 반찬을 보관하려는 분'
+      },
 
     { id: 'iwaki-4p', cat: 'table', rank: 15, icon: 'i-bowl',
       brand: '이와키', name: '이와키 전자레인지용 내열유리 반찬통 4P세트 (올리브그린)',
@@ -273,7 +315,10 @@
       searchQuery: '이와키 내열유리 반찬통 4P 세트',
       affiliateUrl: 'https://link.coupang.com/a/jmErT0eR4e',
       linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/iwaki-4p.jpg', imageReady: true },
+      image: 'images/products/iwaki-4p.jpg', imageReady: true,
+        drawback: '4개 구성이고 색상별 재고 편차가 있습니다.',
+        notFor: '7개 이상 대용량 구성을 찾는 분'
+      },
 
     { id: 'iwaki-urban7', cat: 'table', rank: 16, icon: 'i-bowl',
       brand: '이와키', name: '이와키 어반 클리어팩 7개 세트 (오븐·레인지)',
@@ -288,7 +333,10 @@
       searchQuery: '이와키 어반 클리어팩 7개 세트',
       affiliateUrl: 'https://link.coupang.com/a/jmEsQmAJjw',
       linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/iwaki-urban7.jpg', imageReady: true },
+      image: 'images/products/iwaki-urban7.jpg', imageReady: true,
+        drawback: '66,230원으로 세트 중 가격이 높고, 오븐 최고 온도를 확인해야 합니다.',
+        notFor: '전자레인지 용도만 필요한 분'
+      },
 
     { id: 'iwaki-square800', cat: 'table', rank: 17, icon: 'i-bowl',
       brand: '이와키', name: '이와키 팩&레인지 내열유리 각형 M 800ml (그린)',
@@ -303,7 +351,10 @@
       searchQuery: '이와키 팩앤레인지 내열유리 800ml 그린',
       affiliateUrl: 'https://link.coupang.com/a/jmEtLDACwC',
       linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/iwaki-square800.jpg', imageReady: true },
+      image: 'images/products/iwaki-square800.jpg', imageReady: true,
+        drawback: '단품이라 뚜껑 포함 여부를 확인해야 하고, 800ml는 1~2인 반찬용입니다.',
+        notFor: '여러 개를 한 번에 맞추려는 분'
+      },
 
     { id: 'iwaki-pack3', cat: 'table', rank: 18, icon: 'i-bowl',
       brand: '이와키', name: '이와키 팩&레인지 시스템 3종 밀폐용기 세트 (쿨그레이)',
@@ -318,7 +369,10 @@
       searchQuery: '이와키 팩앤레인지 3종 밀폐용기 세트',
       affiliateUrl: 'https://link.coupang.com/a/jmEuH4phC0',
       linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/iwaki-pack3.jpg', imageReady: true },
+      image: 'images/products/iwaki-pack3.jpg', imageReady: true,
+        drawback: '1.2L는 냉동실 공간을 많이 차지합니다.',
+        notFor: '냉동실이 좁은 집'
+      },
 
     /* ── 청소·세탁·욕실 ─────────────────────────────────── */
     { id: 'yamazaki-detergent-case', cat: 'clean', rank: 19, icon: 'i-brush',
@@ -333,7 +387,10 @@
       pair: ['magnet-toothbrush-holder', 'kokubo-laundry-net'], sets: ['set-bath'],
       searchQuery: '야마자키 자석형 세탁 세제 캡슐 보관함',
       affiliateUrl: 'https://link.coupang.com/a/jmCIBZuNlk', linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/yamazaki-detergent-case.jpg', imageReady: true },
+      image: 'images/products/yamazaki-detergent-case.jpg', imageReady: true,
+        drawback: '붙일 면이 철제여야 하고, 큰 세제통은 자석 하중을 확인해야 합니다.',
+        notFor: '세탁기 옆면이 철제가 아닌 집'
+      },
 
     { id: 'mameita-kitchen-brush', cat: 'clean', rank: 20, icon: 'i-brush',
       brand: '마메이타', name: '마메이타 회전형 세척브러쉬 (설거지·야채)',
@@ -348,7 +405,10 @@
       searchQuery: '마메이타 회전형 세척브러쉬',
       affiliateUrl: 'https://link.coupang.com/a/jmEvuuZTyu',
       linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/mameita-kitchen-brush.jpg', imageReady: true },
+      image: 'images/products/mameita-kitchen-brush.jpg', imageReady: true,
+        drawback: '코팅 팬에는 부드러운 모를 따로 써야 하고, 사용 후 물기를 털어 말려야 합니다.',
+        notFor: '코팅 팬을 세게 닦는 습관인 분'
+      },
 
     { id: 'azuma-bath-brush', cat: 'clean', rank: 21, icon: 'i-brush',
       brand: '아즈마', name: '아즈마 스마트 욕실 배수구 집게·브러시 (자석 수납)',
@@ -363,7 +423,10 @@
       searchQuery: '아즈마 욕실 배수구 브러시',
       affiliateUrl: 'https://link.coupang.com/a/jmEwlmEkuq',
       linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/azuma-bath-brush.jpg', imageReady: true },
+      image: 'images/products/azuma-bath-brush.jpg', imageReady: true,
+        drawback: '배수구 형태에 따라 집게가 안 맞고, 자석 보관은 철제 면에서만 됩니다.',
+        notFor: '배수구가 원형 트랩인 집'
+      },
 
     { id: 'diatomite-tray', cat: 'clean', rank: 22, icon: 'i-brush',
       brand: 'MOASO', name: 'MOASO 규조토 식기건조 매트 트레이 (화이트)',
@@ -378,7 +441,10 @@
       searchQuery: '규조토 식기건조 매트 트레이',
       affiliateUrl: 'https://link.coupang.com/a/jmExdDqCyq',
       linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/diatomite-tray.jpg', imageReady: true },
+      image: 'images/products/diatomite-tray.jpg', imageReady: true,
+        drawback: '충격에 약해 떨어뜨리면 깨지고, 기름진 수세미는 따로 둬야 합니다.',
+        notFor: '아이·반려동물이 싱크대 위를 건드리는 집'
+      },
 
     { id: 'kokubo-laundry-net', cat: 'clean', rank: 23, icon: 'i-brush',
       brand: '클릭키아', name: '클릭키아 무형광 3중 세탁망 3종 세트 (아이보리)',
@@ -393,7 +459,10 @@
       searchQuery: '무형광 3중 세탁망 3종 세트',
       affiliateUrl: 'https://link.coupang.com/a/jmEyiUEwOi',
       linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/kokubo-laundry-net.jpg', imageReady: true },
+      image: 'images/products/kokubo-laundry-net.jpg', imageReady: true,
+        drawback: '건조기 사용 가능 표기를 확인해야 하고, 지퍼 커버가 없는 구성도 있습니다.',
+        notFor: '건조기에 넣고 쓰려는 분'
+      },
 
     { id: 'magnet-toothbrush-holder', cat: 'clean', rank: 24, icon: 'i-brush',
       brand: '야마자키', name: '야마자키 자석식 칫솔 홀더 5구 타워 (블랙)',
@@ -408,7 +477,10 @@
       searchQuery: '야마자키 자석 칫솔 홀더 5구',
       affiliateUrl: 'https://link.coupang.com/a/jmEzfOqhbg',
       linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/magnet-toothbrush-holder.jpg', imageReady: true },
+      image: 'images/products/magnet-toothbrush-holder.jpg', imageReady: true,
+        drawback: '철제 벽면이어야 하고, 전동칫솔은 무게 때문에 떨어질 수 있습니다.',
+        notFor: '타일 벽에 붙이려는 분'
+      },
 
     /* ── 홈데코·생활 편의 ───────────────────────────────── */
     { id: 'yamazaki-cable-box', cat: 'home', rank: 25, icon: 'i-lamp',
@@ -424,7 +496,10 @@
       searchQuery: '야마자키 케이블 박스 2707',
       affiliateUrl: 'https://link.coupang.com/a/jmEz58QD5U',
       linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/yamazaki-cable-box.jpg', imageReady: true },
+      image: 'images/products/yamazaki-cable-box.jpg', imageReady: true,
+        drawback: '멀티탭 길이에 맞아야 하고, 열이 나는 어댑터를 완전히 밀폐하면 안 됩니다.',
+        notFor: '큰 어댑터·충전기를 여러 개 넣으려는 분'
+      },
 
     { id: 'yamazaki-remote-holder', cat: 'home', rank: 26, icon: 'i-lamp',
       brand: '야마자키', name: '야마자키 타워 펜·리모컨 랙 11189 (블랙)',
@@ -439,7 +514,10 @@
       searchQuery: '야마자키 타워 리모컨 랙 11189',
       affiliateUrl: 'https://link.coupang.com/a/jmEAY6dvum',
       linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/yamazaki-remote-holder.jpg', imageReady: true },
+      image: 'images/products/yamazaki-remote-holder.jpg', imageReady: true,
+        drawback: '리모컨 폭이 맞아야 하고, 39,030원으로 대체품 대비 가격이 있습니다.',
+        notFor: '리모컨이 두꺼운 TV를 쓰는 분'
+      },
 
     { id: 'yamazaki-umbrella-stand', cat: 'home', rank: 27, icon: 'i-lamp',
       brand: '야마자키', name: '야마자키 마그넷 우산꽂이 4구 (블랙)',
@@ -454,7 +532,10 @@
       searchQuery: '야마자키 마그넷 우산꽂이 4구',
       affiliateUrl: 'https://link.coupang.com/a/jmEB2ElBu2',
       linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/yamazaki-umbrella-stand.jpg', imageReady: true },
+      image: 'images/products/yamazaki-umbrella-stand.jpg', imageReady: true,
+        drawback: '현관문이 철제여야 하고, 두꺼운 방화문은 자석이 약합니다.',
+        notFor: '방화문·알루미늄 도어인 집'
+      },
 
     { id: 'yamazaki-tissue-case', cat: 'home', rank: 28, icon: 'i-lamp',
       brand: '야마자키', name: '야마자키 tower 세로형 티슈케이스 1440 (화이트)',
@@ -469,7 +550,10 @@
       searchQuery: '야마자키 타워 세로형 티슈케이스 1440',
       affiliateUrl: 'https://link.coupang.com/a/jmECPP8rng',
       linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/yamazaki-tissue-case.jpg', imageReady: true },
+      image: 'images/products/yamazaki-tissue-case.jpg', imageReady: true,
+        drawback: '각티슈 전용이고 40,900원으로 가격대가 있습니다.',
+        notFor: '미용티슈를 쓰는 집'
+      },
 
     { id: 'nitori-silent-clock', cat: 'home', rank: 29, icon: 'i-lamp',
       brand: '니토리', name: '니토리 무소음 초침 시계 8172746 (26cm, 내추럴)',
@@ -484,7 +568,10 @@
       searchQuery: '니토리 무소음 초침 시계 26cm',
       affiliateUrl: 'https://link.coupang.com/a/jmEEu0Gtb2',
       linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/nitori-silent-clock.jpg', imageReady: true },
+      image: 'images/products/nitori-silent-clock.jpg', imageReady: true,
+        drawback: '건전지가 별매이고 벽에서 5cm 정도 떨어집니다.',
+        notFor: '초침 소리를 신경 쓰지 않아 저가 시계로 충분한 분'
+      },
 
     { id: 'nitori-wood-tray', cat: 'home', rank: 30, icon: 'i-lamp',
       brand: '무인양품', name: '무인양품 목제 각형 트레이 35×26cm (내추럴)',
@@ -499,6 +586,9 @@
       searchQuery: '무인양품 목제 각형 트레이',
       affiliateUrl: 'https://link.coupang.com/a/jmEFqG1dlY',
       linkType: 'affiliate', affiliateReady: true,
-      image: 'images/products/nitori-wood-tray.jpg', imageReady: true }
+      image: 'images/products/nitori-wood-tray.jpg', imageReady: true,
+        drawback: '물에 젖으면 얼룩이 남고 식기세척기 사용이 불가합니다.',
+        notFor: '물기 많은 주방에서 상시 쓰려는 분'
+      }
   ];
 })();

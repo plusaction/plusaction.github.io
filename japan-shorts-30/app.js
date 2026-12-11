@@ -62,6 +62,7 @@
       '<div class="body">' +
       '<a class="name" href="#p=' + p.id + '">' + esc(p.short) + '</a>' +
       '<span class="sum">' + esc(p.summary) + '</span>' +
+      (p.drawback ? '<span class="caution"><b>아쉬운 점</b> ' + esc(p.drawback) + '</span>' : '') +
       '<span class="pricerow"><span class="price">' + won(p.price) + '</span>' +
       (p.listPrice && p.listPrice > p.price ? '<span class="was">' + won(p.listPrice) + '</span>' : '') + '</span>' +
       '<a class="cta" href="' + buyHref(p) + '" target="_blank" rel="noopener noreferrer"' +
@@ -148,11 +149,16 @@
       '<img class="m-img" src="' + (p.image || ('images/fallback/' + p.cat + '.svg')) + '" alt="' + esc(p.short) + '" width="492" height="492">' +
       '<div class="m-price"><b>' + won(p.price) + '</b>' + (p.listPrice && p.listPrice > p.price ? '<s>' + won(p.listPrice) + '</s>' : '') + '</div>' +
       '<p class="m-src">' + esc(p.priceSource) + ' · ' + esc(p.shipping) + ' · 3% 기준 약 ' + won(Math.round(p.price * AFF.rate)) + '</p>' +
+      '<p class="m-price-note">' + esc(p.checkedAt || (window.AFFILIATE && window.AFFILIATE.checkedAt) || '2026-12-11') + ' 확인 판매가 · 시점·판매처별 변동 가능</p>' +
       '<a class="m-cta" href="' + buyHref(p) + '" target="_blank" rel="noopener noreferrer"' +
       ' data-item-id="' + p.id + '" data-item-name="' + esc(p.short) + '" data-category="' + esc(catName(p.cat)) + '"' +
       ' data-link-type="' + buyType(p) + '">' + ctaText(p) + '</a>';
     if (badge) h += '<div class="m-tags"><span class="m-tag">' + esc(badge.label) + '</span></div>';
     h += '<div class="m-sec"><h4>선택 이유</h4><p>' + esc(p.reasons) + '</p></div>';
+    if (p.drawback) {
+      h += '<div class="m-sec m-caution"><h4>아쉬운 점</h4><p>' + esc(p.drawback) + '</p>' +
+        (p.notFor ? '<p class="pm-notfor"><b>이런 분께는 비추천</b> ' + esc(p.notFor) + '</p>' : '') + '</div>';
+    }
     h += '<div class="m-sec"><h4>구매 전 체크포인트</h4><ul>' + p.checkpoints.map(function (c) { return '<li>' + esc(c) + '</li>'; }).join('') + '</ul></div>';
     h += '<div class="m-sec"><h4>주요 스펙</h4><table class="m-specs">' + p.specs.map(function (s) {
       return '<tr><th>' + esc(s[0]) + '</th><td>' + esc(s[1]) + '</td></tr>';
@@ -266,6 +272,24 @@
     if (t.closest('.modal-x') || t.id === 'modal') { closeModal(); return; }
     if (t.id === 'cmOpen') { openCompare(); return; }
   });
+
+  /* 첫 화면 비교표·질문 카드에서 분류로 이동 + GA4 이벤트 */
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-jump]');
+    if (!b) return;
+    e.preventDefault();
+    state.cat = b.getAttribute('data-jump');
+    state.hot = false;
+    state.price = 'all';
+    state.q = '';
+    var s = $('search');
+    if (s) s.value = '';
+    render();
+    gotoGrid();
+    if (window.trackEvent) {
+      window.trackEvent('guide_pick', { target_cat: state.cat, source: b.getAttribute('data-from') || 'front' });
+    }
+  }, true);
 
   function gotoGrid() { var g = $('grid'); if (g && g.scrollIntoView) g.scrollIntoView({ block: 'start' }); }
 

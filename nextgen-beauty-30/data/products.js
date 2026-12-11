@@ -52,7 +52,9 @@
       pair: ['racidem-nad-ampoule', 'aestura-ceramide'],
       image: 'images/products/anua-pdrn-serum.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmJKYBf2MS',
-      searchQuery: '아누아 PDRN 히알루론산 캡슐 100 세럼'
+      searchQuery: '아누아 PDRN 히알루론산 캡슐 100 세럼',
+      drawback: 'PDRN은 도포 기준 공개 임상이 적어 기대치를 낮춰야 하고, 캡슐 세럼은 보습이 부족해 크림이 필요합니다.',
+      notFor: '함량·유래 표기가 있는 제품만 비교하려는 분'
     },
     {
       id: 'libihill-exosome',
@@ -87,7 +89,9 @@
       pair: ['qurolab-exosome', 'cellimax-retinal'],
       image: 'images/products/libihill-exosome.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmJM4N2rTw',
-      searchQuery: '리비힐 엑소좀 앰플'
+      searchQuery: '리비힐 엑소좀 앰플',
+      drawback: '엑소좀 원료 공급사와 함량 표기가 없어 다른 제품과 비교할 기준이 약합니다.',
+      notFor: '원료사·농도를 확인하고 고르려는 분'
     },
     {
       id: 'ohui-pdrn-ampoule',
@@ -122,7 +126,9 @@
       pair: ['anua-pdrn-serum', 'thewhoo-nad-ampoule'],
       image: 'images/products/ohui-pdrn-ampoule.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmJPldUJr2',
-      searchQuery: '오휘 프라임 어드밴서 PDRN 앰플'
+      searchQuery: '오휘 프라임 어드밴서 PDRN 앰플',
+      drawback: '30ml에 104,000원으로 1ml당 3,400원이고, 브랜드 자체 시험 중심이라 외부 임상 근거는 제한적입니다.',
+      notFor: '1ml당 1,000원대 앰플과 같은 목적으로 비교하려는 분'
     },
     {
       id: 'qurolab-exosome',
@@ -157,7 +163,9 @@
       pair: ['libihill-exosome', 'drrejuall-ghkcu'],
       image: 'images/products/qurolab-exosome.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmJRA9tML6',
-      searchQuery: '큐로랩 루미실 엑소좀 PDRN 앰플'
+      searchQuery: '큐로랩 루미실 엑소좀 PDRN 앰플',
+      drawback: '스피큘 제형이라 바른 직후 따끔함이 있고, 성분을 많이 표방해 개별 근거를 분리하기 어렵습니다.',
+      notFor: '민감성 피부로 따끔함이 부담인 분'
     },
     {
       id: 'makultdam-plant-pdrn',
@@ -192,7 +200,9 @@
       pair: ['mistetic-plant-pdrn', 'anua-pdrn-serum'],
       image: 'images/products/makultdam-plant-pdrn.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmJTQoYmaa',
-      searchQuery: '맑을담 식물성 PDRN'
+      searchQuery: '맑을담 식물성 PDRN',
+      drawback: '10ml 원액은 3~4주 분량이고, 식물성 PDRN은 동물 유래와 분자 구조가 달라 같은 효능을 뜻하지 않습니다.',
+      notFor: '동물 유래 PDRN과 같은 효과를 기대하는 분'
     },
     {
       id: 'mistetic-plant-pdrn',
@@ -227,7 +237,9 @@
       pair: ['makultdam-plant-pdrn', 'aestura-ceramide'],
       image: 'images/products/mistetic-plant-pdrn.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmJVI9FrdQ',
-      searchQuery: '미스테틱 시카 식물성 PDRN 세럼'
+      searchQuery: '미스테틱 시카 식물성 PDRN 세럼',
+      drawback: '스피큘·시카·콜라겐이 겹친 제형이라 자극이 누적될 수 있고, “33만샷”은 성분 함량 단위가 아닙니다.',
+      notFor: '매일 여러 앰플을 겹쳐 쓰는 분'
     },
 
     /* ── 2. NAD+·NMN·차세대 ────────────────────────────────── */
@@ -264,7 +276,9 @@
       pair: ['acryl-nmn-nad', 'medicube-egf-nad'],
       image: 'images/products/racidem-nad-ampoule.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmJXBF0kHQ',
-      searchQuery: '라시뎀 하이드로 NAD+ 앰플'
+      searchQuery: '라시뎀 하이드로 NAD+ 앰플',
+      drawback: 'NAD+는 도포 흡수 근거가 제한적이고, 30ml는 하루 2회 기준 한 달 분량입니다.',
+      notFor: '경구 NMN·NR과 같은 효과를 기대하는 분'
     },
     {
       id: 'thewhoo-nad-ampoule',
@@ -299,7 +313,9 @@
       pair: ['racidem-nad-ampoule', 'ohui-pdrn-ampoule'],
       image: 'images/products/thewhoo-nad-ampoule.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmJY43ZTVs',
-      searchQuery: '더후 비첩 자생 NAD 파워 앰풀'
+      searchQuery: '더후 비첩 자생 NAD 파워 앰풀',
+      drawback: '30ml에 96,900원으로 1ml당 3,200원이고, 한방 향이 강해 호불호가 갈립니다.',
+      notFor: '무향 제품이나 가성비 앰플을 찾는 분'
     },
     {
       id: 'medicube-egf-nad',
@@ -334,7 +350,9 @@
       pair: ['easydew-egf', 'racidem-nad-ampoule'],
       image: 'images/products/medicube-egf-nad.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmJ0zALYU8',
-      searchQuery: '메디큐브 이지에프엔에이디 탄력 앰플'
+      searchQuery: '메디큐브 이지에프엔에이디 탄력 앰플',
+      drawback: 'EGF는 화장품 배합 한도가 정해져 있어 “고함량” 표방은 근거를 확인해야 하고, 점도가 낮아 크림이 필요합니다.',
+      notFor: '앰플 하나로 보습까지 끝내려는 분'
     },
     {
       id: 'acryl-nmn-nad',
@@ -369,7 +387,9 @@
       pair: ['racidem-nad-ampoule', 'anua-pdrn-serum'],
       image: 'images/products/acryl-nmn-nad.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmJ2fhDXIy',
-      searchQuery: '아세리엘 NMN 앰플 리포좀 NAD+'
+      searchQuery: '아세리엘 NMN 앰플 리포좀 NAD+',
+      drawback: 'NMN·NAD+는 경구·세포 연구 중심이라 도포 효능 근거가 약하고, 50ml 대용량은 개봉 후 산화가 걱정됩니다.',
+      notFor: '도포 제품의 임상 근거를 확인하고 고르려는 분'
     },
     {
       id: 'justglow-spermidine',
@@ -404,7 +424,9 @@
       pair: ['racidem-nad-ampoule', 'medicube-egf-nad'],
       image: 'images/products/justglow-spermidine.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmJ3NpT2Mm',
-      searchQuery: '저스트글로우 스페르미딘 10mg'
+      searchQuery: '저스트글로우 스페르미딘 10mg',
+      drawback: '화장품이 아닌 섭취형이라 피부 도포 효과를 기대할 수 없고, 국내에서 피부 목적 기능성 원료로 인정된 성분이 아닙니다.',
+      notFor: '바르는 제품으로 피부 변화를 기대하는 분'
     },
     {
       id: 'missha-pdrn-nad',
@@ -439,7 +461,9 @@
       pair: ['anua-pdrn-serum', 'racidem-nad-ampoule'],
       image: 'images/products/missha-pdrn-nad.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmJ5rAD4Ca',
-      searchQuery: '미샤 PDRN NAD 리뉴 필 샷'
+      searchQuery: '미샤 PDRN NAD 리뉴 필 샷',
+      drawback: '15ml는 하루 2회 기준 2~3주 분량이고, PDRN·NAD 모두 도포 임상 근거가 제한적입니다.',
+      notFor: '한 병으로 두 달 쓰려는 분'
     },
     /* ── 3. 레티날·GHK-Cu·EGF·펩타이드 ────────────────────── */
     {
@@ -475,7 +499,9 @@
       pair: ['theralogic-retina', 'aestura-ceramide'],
       image: 'images/products/cellimax-retinal.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmJ63bV5IO',
-      searchQuery: '셀리맥스 더 비타 A 레티날 샷'
+      searchQuery: '셀리맥스 더 비타 A 레티날 샷',
+      drawback: '레티날은 주 2회부터 적응이 필요하고, 낮 자외선 차단을 함께 하지 않으면 자극이 남습니다.',
+      notFor: '임신·수유 중인 분, 각질 제거 제품을 함께 쓰는 분'
     },
     {
       id: 'theralogic-retina',
@@ -510,7 +536,9 @@
       pair: ['cellimax-retinal', 'yulif-retinal'],
       image: 'images/products/theralogic-retina.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmJ8u1wUWi',
-      searchQuery: '테라로직 레틴A 안티 링클 3D 앰플'
+      searchQuery: '테라로직 레틴A 안티 링클 3D 앰플',
+      drawback: '레티놀·레티날 복합이라 총 농도가 표기되지 않아 자극 정도를 가늠하기 어렵습니다.',
+      notFor: '레티노이드를 처음 쓰는 민감성 피부'
     },
     {
       id: 'yulif-retinal',
@@ -545,7 +573,9 @@
       pair: ['cellimax-retinal', 'aestura-ceramide'],
       image: 'images/products/yulif-retinal.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmJ9Z9PpW9',
-      searchQuery: '유리프 시카 레티날 앰플'
+      searchQuery: '유리프 시카 레티날 앰플',
+      drawback: '시카가 들어 있어도 레티날 자극은 남아 첫 2주는 각질이 늘 수 있습니다.',
+      notFor: '레티날을 매일 바르고 싶은 분'
     },
     {
       id: 'drrejuall-ghkcu',
@@ -580,7 +610,9 @@
       pair: ['qurolab-exosome', 'onesing-peptide-retinal'],
       image: 'images/products/drrejuall-ghkcu.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmKbz4R5W0',
-      searchQuery: '닥터리쥬올 코퍼 펩타이드 세럼'
+      searchQuery: '닥터리쥬올 코퍼 펩타이드 세럼',
+      drawback: 'GHK-Cu는 비타민C·산성 성분과 섞으면 불안정해져 시간을 나눠 발라야 합니다.',
+      notFor: '비타민C 세럼을 같은 시간에 바르는 분'
     },
     {
       id: 'easydew-egf',
@@ -615,7 +647,9 @@
       pair: ['medicube-egf-nad', 'onesing-peptide-retinal'],
       image: 'images/products/easydew-egf.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmKc6qv8km',
-      searchQuery: '이지듀 리프트 EGF 10코어 앰플'
+      searchQuery: '이지듀 리프트 EGF 10코어 앰플',
+      drawback: '15ml는 하루 2회 기준 2~3주 분량이고, “10코어”는 성분 수를 뜻해 농도와 다릅니다.',
+      notFor: 'EGF 농도(%)를 확인하고 고르려는 분'
     },
     {
       id: 'onesing-peptide-retinal',
@@ -650,7 +684,9 @@
       pair: ['cellimax-retinal', 'theralogic-retina'],
       image: 'images/products/onesing-peptide-retinal.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmKex8OA1I',
-      searchQuery: '원씽 펩타이드 레티날 세럼'
+      searchQuery: '원씽 펩타이드 레티날 세럼',
+      drawback: '50ml에 18,900원이라 레티날 배합 농도가 낮을 가능성이 큽니다.',
+      notFor: '레티날 농도를 확인하고 고르려는 분'
     },
 
     /* ── 4. 엑토인·포스트바이오틱스 ────────────────────────── */
@@ -687,7 +723,9 @@
       pair: ['aestura-ceramide', 'biome-activate-egpd'],
       image: 'images/products/dmck-ectoin.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmJETt1lyC',
-      searchQuery: 'DMCK 엑토인 더마 부스터 앰플'
+      searchQuery: 'DMCK 엑토인 더마 부스터 앰플',
+      drawback: '워터리 부스터라 단독 보습력이 약해 위에 크림을 덮어야 하고, 엑토인 함량 표기가 없습니다.',
+      notFor: '한 제품으로 보습을 끝내려는 분'
     },
     {
       id: 'avitolab-lacto',
@@ -722,7 +760,9 @@
       pair: ['uique-biome', 'gbtlab-bifida'],
       image: 'images/products/avitolab-lacto.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmKgrcrAWa',
-      searchQuery: '아비토랩 유산균 앰플 플러스'
+      searchQuery: '아비토랩 유산균 앰플 플러스',
+      drawback: '살아 있는 유산균이 아니라 발효물·배양액인 경우가 많고, 제품별 임상 근거는 제한적입니다.',
+      notFor: '프로바이오틱스 균 자체를 기대하는 분'
     },
     {
       id: 'uique-biome',
@@ -757,7 +797,9 @@
       pair: ['avitolab-lacto', 'aestura-ceramide'],
       image: 'images/products/uique-biome.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmKh24BXgG',
-      searchQuery: '유이크 바이옴 레미디 캡슐 앰플'
+      searchQuery: '유이크 바이옴 레미디 캡슐 앰플',
+      drawback: '바이옴 화장품은 연구가 초기 단계라 제품별 근거 차이가 크고, 진정 효과도 즉각적이지 않습니다.',
+      notFor: '트러블을 빠르게 가라앉히려는 분'
     },
     {
       id: 'gbtlab-bifida',
@@ -792,7 +834,9 @@
       pair: ['avitolab-lacto', 'uique-biome'],
       image: 'images/products/gbtlab-bifida.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmKjNkFVa8',
-      searchQuery: '지비티랩 비피다 90% 앰플'
+      searchQuery: '지비티랩 비피다 90% 앰플',
+      drawback: '500ml 대용량이라 개봉 후 위생 관리가 필요하고, “90%”는 원료 배합 비율입니다.',
+      notFor: '소량씩 신선하게 쓰려는 분'
     },
     {
       id: 'biome-activate-egpd',
@@ -827,7 +871,9 @@
       pair: ['dmck-ectoin', 'anua-pdrn-serum'],
       image: 'images/products/biome-activate-egpd.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmKliIOACW',
-      searchQuery: '바이옴 액티베이트 EGPD 앰플'
+      searchQuery: '바이옴 액티베이트 EGPD 앰플',
+      drawback: '함량을 숫자로 공개했지만 도포 임상은 제한적이고, 17% PDRN은 원료 용액 기준일 수 있습니다.',
+      notFor: '순수 성분 기준 함량을 확인하려는 분'
     },
     {
       id: 'aestura-ceramide',
@@ -862,7 +908,9 @@
       pair: ['dmck-ectoin', 'cellimax-retinal'],
       image: 'images/products/aestura-ceramide.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmKmRfETMy',
-      searchQuery: '에스트라 아토베리어365 세라히알 수분 앰플'
+      searchQuery: '에스트라 아토베리어365 세라히알 수분 앰플',
+      drawback: '세라마이드 앰플은 크림과 겹치면 겉돌 수 있고, 정가에서 내려간 가격이라 변동될 수 있습니다.',
+      notFor: '앰플 하나로 장벽 케어를 끝내려는 분'
     },
     /* ── 5. 트라넥삼산(TXA)·글루타치온 ─────────────────────── */
     {
@@ -898,7 +946,9 @@
       pair: ['dominas-txa', 'numbuzin-glutathione'],
       image: 'images/products/wizard-txa.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmKowTBczY',
-      searchQuery: '위자드조선 트라넥삼산 앰플'
+      searchQuery: '위자드조선 트라넥삼산 앰플',
+      drawback: '스피큘 함유라 바른 직후 따끔하고, TXA는 국내 미백 기능성 고시 원료가 아닙니다.',
+      notFor: '미백 기능성 표기가 있는 제품만 찾는 분'
     },
     {
       id: 'dominas-txa',
@@ -933,7 +983,9 @@
       pair: ['wizard-txa', 'yulif-txa'],
       image: 'images/products/dominas-txa.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmKpZT1Aaq',
-      searchQuery: '도미나스 앳클리닉 트라넥사믹애씨드 스팟 샷'
+      searchQuery: '도미나스 앳클리닉 트라넥사믹애씨드 스팟 샷',
+      drawback: '스팟용이라 얼굴 전체에 쓰면 소모가 빠르고, 할인가라 행사 종료 후 가격이 변동될 수 있습니다.',
+      notFor: '얼굴 전체 톤 케어를 한 병으로 하려는 분'
     },
     {
       id: 'sidmool-txa',
@@ -943,7 +995,7 @@
       brand: '시드물',
       name: '시드물 스킨소스 트라넥사믹 10 앰플, 12ml, 1개',
       short: '시드물 스킨소스 트라넥사믹 10 앰플 12ml',
-      summary: 'TXA 10% 원액, 5,800원 최저가',
+      summary: 'TXA 10% 원액, 5,800원대',
       price: 5800,
       listPrice: null,
       priceSource: '쿠팡',
@@ -954,7 +1006,7 @@
         ['용량', '12ml 1개'],
         ['제형', '수용성 원액'],
         ['사용 단계', '토너·세럼에 섞어 사용'],
-        ['특징', '이 사이트 최저가 상품']
+        ['특징', '이 사이트에서 가장 낮은 가격']
       ],
       reasons: '이 사이트에서 가장 저렴한 5,800원입니다. 10% 원액 타입이라 기존 루틴에 섞어 농도를 조절할 수 있고, 처음 톤 관리 제품을 시도할 때 실패 비용이 가장 작습니다.',
       checkpoints: [
@@ -963,12 +1015,14 @@
         '원액 제품은 피부 자극 테스트가 특히 중요합니다. 팔 안쪽에 먼저 발라 보세요.',
         'TXA 원액은 물에 잘 녹지만 다른 산성 성분과 섞으면 자극이 커질 수 있습니다.'
       ],
-      commissionNote: '5,800원 · 3% 기준 약 174원. 최저가 진입 상품으로 검색 유입용입니다.',
-      tags: ['트라넥삼산', '원액', '가성비', '시드물', '최저가'],
+      commissionNote: '5,800원 · 3% 기준 약 174원. 낮은 가격대 진입 상품으로 검색 유입용입니다.',
+      tags: ['트라넥삼산', '원액', '가성비', '시드물', '저가'],
       pair: ['yulif-txa', 'dominas-txa'],
       image: 'images/products/sidmool-txa.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmKrP8qyMm',
-      searchQuery: '시드물 스킨소스 트라넥사믹 10 앰플'
+      searchQuery: '시드물 스킨소스 트라넥사믹 10 앰플',
+      drawback: '10% 원액은 단독 사용 시 따갑고 12ml는 2~3주 분량입니다.',
+      notFor: '민감성 피부, 처음 톤 케어를 시작하는 분'
     },
     {
       id: 'yulif-txa',
@@ -1003,7 +1057,9 @@
       pair: ['sidmool-txa', 'numbuzin-glutathione'],
       image: 'images/products/yulif-txa.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmKtyHvgpE',
-      searchQuery: '유리프 트라넥삼산 5% 세럼'
+      searchQuery: '유리프 트라넥삼산 5% 세럼',
+      drawback: '5%라도 매일 쓰면 자극이 누적될 수 있어 주 5회부터 시작해야 합니다.',
+      notFor: '레티날 앰플을 같은 날 함께 쓰려는 분'
     },
     {
       id: 'numbuzin-glutathione',
@@ -1038,7 +1094,9 @@
       pair: ['medicube-glutathione', 'yulif-txa'],
       image: 'images/products/numbuzin-glutathione.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmKu1HmrJY',
-      searchQuery: '넘버즈인 5번 글루타치온C 앰플'
+      searchQuery: '넘버즈인 5번 글루타치온C 앰플',
+      drawback: '글루타치온은 도포 안정성이 낮아 색이 변하기 쉽고, 국내 미백 기능성 고시 원료가 아닙니다.',
+      notFor: '미백 기능성 표기를 먼저 확인하는 분'
     },
     {
       id: 'medicube-glutathione',
@@ -1073,7 +1131,9 @@
       pair: ['numbuzin-glutathione', 'dominas-txa'],
       image: 'images/products/medicube-glutathione.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jmKwsLTedo',
-      searchQuery: '메디큐브 글루타치온 글로우 앰플'
+      searchQuery: '메디큐브 글루타치온 글로우 앰플',
+      drawback: '50ml 2개는 한 번에 100ml를 사는 구성이라 개봉 전 병의 보관 자리가 필요합니다.',
+      notFor: '한 병씩 사서 쓰려는 분'
     }
   ];
 })();

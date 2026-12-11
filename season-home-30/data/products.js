@@ -72,7 +72,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmvA71StP2",
       affiliateType: "partners",
       searchQuery: "LG 퓨리케어 360 공기청정기 AS186HWWL",
-      season: 'winter'
+      season: 'winter',
+      drawback: '필터 3종을 1년에 한 번 갈아야 하고, 1세트 12만~15만원이 듭니다.',
+      notFor: '연 유지비를 10만원 이하로 잡으려는 분'
     },
     {
       id: 'samsung-ax60r5080wd',
@@ -111,7 +113,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmuPjn9dGS",
       affiliateType: "partners",
       searchQuery: "삼성 블루스카이 5500 AP70F06103RTD",
-      season: 'winter'
+      season: 'winter',
+      drawback: '표기 60㎡는 30분 연속 운전 기준이라 실제 만족도는 40㎡ 안쪽에서 높습니다.',
+      notFor: '거실과 주방을 함께 맡기려는 분'
     },
     {
       id: 'dyson-hp09',
@@ -150,7 +154,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmuRMsR6QK",
       affiliateType: "partners",
       searchQuery: "다이슨 핫앤쿨 HP2",
-      season: 'winter'
+      season: 'winter',
+      drawback: '청정 적용면적이 27㎡로 좁고, 정품 필터가 10만원대입니다.',
+      notFor: '거실 전체 공기청정을 기대하는 분, 주 난방으로 쓰려는 분'
     },
     {
       id: 'dyson-am10',
@@ -177,7 +183,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmuVBgAzBI",
       affiliateType: "partners",
       searchQuery: "다이슨 휴미디파이 PH2",
-      season: 'winter'
+      season: 'winter',
+      drawback: '가습은 방 하나(20~30㎡) 기준이고, 물통 세척을 주 1회 해야 합니다.',
+      notFor: '거실 전체 가습을 원하는 분, 세척을 자주 못 하는 분'
     },
     {
       id: 'winix-wju350',
@@ -204,7 +212,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmuXb3lZyS",
       affiliateType: "partners",
       searchQuery: "위닉스 올바른 가습기 7.5L",
-      season: 'winter'
+      season: 'winter',
+      drawback: '복합식이라 초음파 단독보다 전기를 더 쓰고, 만수 시 7kg이 넘습니다.',
+      notFor: '야간 소비전력을 최소화하려는 분, 물통을 자주 드는 분'
     },
     {
       id: 'balmuda-ern1100',
@@ -231,7 +241,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmuYyZoKvA",
       affiliateType: "partners",
       searchQuery: "발뮤다 레인 가습기 AHM01JP",
-      season: 'winter'
+      season: 'winter',
+      drawback: '기화식이라 가습량이 적고, 필터를 1~2개월마다 갈아야 합니다.',
+      notFor: '넓은 방을 빠르게 가습하려는 분'
     }
     /* ── 난방기·전기요 ──────────────────────────────────────── */,
     {
@@ -259,7 +271,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmuZ0tzO4O",
       affiliateType: "partners",
       searchQuery: "신일 프리미엄 컨벡터 SEH-PA4001WS",
-      season: 'winter'
+      season: 'winter',
+      drawback: '데우는 데 20~30분 걸리고, 본체 표면이 뜨거워 아이·반려동물이 있으면 가드가 필요합니다.',
+      notFor: '켜자마자 따뜻해지길 원하는 분, 아이가 있는 거실'
     },
     {
       id: 'xiaomi-heater',
@@ -286,7 +300,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmu2zAS6AS",
       affiliateType: "partners",
       searchQuery: "샤오미 미지아 그래핀 온풍기 Pro",
-      season: 'winter'
+      season: 'winter',
+      drawback: '해외직구가 많아 국내 전압·플러그와 AS 창구를 확인해야 하고, 2.4GHz 와이파이만 됩니다.',
+      notFor: '국내 AS를 중시하는 분, 5GHz 공유기만 쓰는 집'
     },
     {
       id: 'hanil-carbon-mat',
@@ -313,7 +329,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmu3Xw0uY0",
       affiliateType: "partners",
       searchQuery: "한일의료기 탄소 전기매트 더블",
-      season: 'winter'
+      season: 'winter',
+      drawback: '접어 보관하면 단선되고, 컨트롤러를 분리한 단독 세탁만 됩니다.',
+      notFor: '매트를 접어 보관하거나 건조기에 넣으려는 분'
     },
     {
       id: 'boguk-water-mat',
@@ -340,7 +358,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmu5laxXmS",
       affiliateType: "partners",
       searchQuery: "포레몽 프리미엄 온수매트 퀸",
-      season: 'winter'
+      season: 'winter',
+      drawback: '물을 채우고 공기를 빼는 초기 작업이 필요하고, 호스·보일러 소음이 약간 있습니다.',
+      notFor: '설치·관리를 최소화하려는 분, 머리맡에 두려는 분'
     },
     {
       id: 'hanhee-ceramic',
@@ -367,7 +387,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmu6IivnWu",
       affiliateType: "partners",
       searchQuery: "한경희 PTC 온풍기 IA-FH5300",
-      season: 'winter'
+      season: 'winter',
+      drawback: '타워형이라 바닥 가까운 곳이 덜 따뜻하고, 같은 회로에 다른 난방기를 꽂으면 차단기가 내려갑니다.',
+      notFor: '발치 난방을 원하는 분, 욕실에서 쓰려는 분'
     },
     {
       id: 'paseco-fanheater',
@@ -406,7 +428,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmu7VsN9jw",
       affiliateType: "partners",
       searchQuery: "파세코 석유 팬히터 19L",
-      season: 'winter'
+      season: 'winter',
+      drawback: '창을 5cm 이상 열어야 하고 CO 경보기가 필요하며, 기름 냄새와 주유 번거로움이 따릅니다.',
+      notFor: '환기 없이 밀폐해서 쓰려는 분, 석유 난로가 금지된 아파트'
     }
     /* ── 의류건조기·스타일러 ────────────────────────────────── */,
     {
@@ -437,7 +461,7 @@
         '필터를 매번 비우고, 열교환기 청소는 3개월에 한 번입니다.',
         '배수 호스를 연결하면 물통을 비우지 않아도 됩니다. 설치 기사에게 요청하세요.'
       ],
-      commissionNote: '91만원대로 이 사이트 최고가 품목. 건당 수익이 가장 큽니다.',
+      commissionNote: '91만원대로 이 사이트에서 가장 비싼 품목. 건당 수익이 가장 큽니다.',
       tags: ['건조기', '10kg', '히트펌프', '삼성', '겨울빨래'],
       pair: ['lg-dryer-10kg', 'samsung-airdresser'],
       image: "images/products/samsung-dryer-10kg.jpg",
@@ -446,7 +470,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmu9tL1Zg4",
       affiliateType: "partners",
       searchQuery: "삼성 비스포크 그랑데 AI 슬림 건조기 DV10BB8440GH",
-      season: 'winter'
+      season: 'winter',
+      drawback: '설치 공간이 폭 70cm·깊이 90cm 필요하고, 건조에 2~3시간 걸립니다.',
+      notFor: '설치 폭이 60cm로 한정된 집'
     },
     {
       id: 'lg-dryer-10kg',
@@ -485,7 +511,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmvaF1WG6e",
       affiliateType: "partners",
       searchQuery: "LG 트롬 건조기 RH10WTA",
-      season: 'winter'
+      season: 'winter',
+      drawback: '직렬 설치 키트가 별도이고, 히트펌프 건조라 실내 온도를 2~3도 올립니다.',
+      notFor: '세탁기 위에 올려야 하는데 키트 호환을 확인하지 않은 분'
     },
     {
       id: 'samsung-airdresser',
@@ -524,7 +552,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmvb1ygU1c",
       affiliateType: "partners",
       searchQuery: "삼성 비스포크 에어드레서 DF18CB8600ER",
-      season: 'winter'
+      season: 'winter',
+      drawback: '4벌은 겨울 코트 기준이면 금방 차고, 가죽·모피는 전용 코스만 가능합니다.',
+      notFor: '겨울 코트를 여러 벌 상시 관리하려는 분'
     },
     {
       id: 'lg-styler',
@@ -563,7 +593,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmvdwgEeuO",
       affiliateType: "partners",
       searchQuery: "LG 스타일러 SC5MBR42",
-      season: 'winter'
+      season: 'winter',
+      drawback: '5벌은 셔츠 기준이고, 두꺼운 코트는 3벌이 한계입니다.',
+      notFor: '패딩·코트 위주로 관리하려는 분'
     },
     {
       id: 'hail-mini-dryer',
@@ -590,7 +622,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmveSIA1OS",
       affiliateType: "partners",
       searchQuery: "쿠쿠 미니케어 건조기 CCD-A0310AW",
-      season: 'winter'
+      season: 'winter',
+      drawback: '3kg은 셔츠 5장 정도로 이불은 안 되고, 고객 직접설치 상품입니다.',
+      notFor: '이불 건조가 필요한 집, 설치를 직접 하기 어려운 분'
     },
     {
       id: 'samsung-airdresser-compact',
@@ -617,7 +651,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmvgfBB95g",
       affiliateType: "partners",
       searchQuery: "LG 스타일러 슬림 S3BF",
-      season: 'winter'
+      season: 'winter',
+      drawback: '높이 180cm라 천장 높이와 문 통과 폭을 확인해야 하고, 건조 기능은 제한적입니다.',
+      notFor: '젖은 옷을 말리는 용도로 쓰려는 분'
     }
     /* ── 로봇·무선청소기 ────────────────────────────────────── */,
     {
@@ -657,7 +693,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmvhvsDz88",
       affiliateType: "partners",
       searchQuery: "로보락 S8 MaxV Ultra 로봇청소기",
-      season: 'winter'
+      season: 'winter',
+      drawback: '도크가 급수·배수 지점을 필요로 하고, 소모품이 연 8만~12만원 듭니다.',
+      notFor: '도크 옆에 급배수 연결이 불가능한 자리'
     },
     {
       id: 'samsung-jetbot-ai',
@@ -696,7 +734,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmviI0RcOG",
       affiliateType: "partners",
       searchQuery: "삼성 비스포크 제트 봇 AI VR50T95935B",
-      season: 'winter'
+      season: 'winter',
+      drawback: '물걸레 세척 도크는 상위 구성에만 있고, 6000Pa는 최대값(기본 운전 2000Pa 안팎)입니다.',
+      notFor: '물걸레 세척까지 원하는데 기본 구성만 보는 분'
     },
     {
       id: 'roborock-q8maxplus',
@@ -723,7 +763,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmvj0HG8B2",
       affiliateType: "partners",
       searchQuery: "드리미 L10s Ultra Gen3",
-      season: 'winter'
+      season: 'winter',
+      drawback: '도크 폭·높이를 재야 하고, 물걸레 세척 물통을 2~3일에 한 번 갈아야 합니다.',
+      notFor: '물통 관리 없이 몇 달 쓰려는 분'
     },
     {
       id: 'dyson-v15',
@@ -750,7 +792,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmvldNU4zY",
       affiliateType: "partners",
       searchQuery: "다이슨 V12 디텍트 슬림",
-      season: 'winter'
+      season: 'winter',
+      drawback: '슬림형이라 흡입력이 플래그십보다 낮고, 강모드는 몇 분이면 배터리가 끝납니다.',
+      notFor: '카펫 깊은 먼지를 매일 빼야 하는 집'
     },
     {
       id: 'lg-a9s',
@@ -789,7 +833,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmvmycYGVo",
       affiliateType: "partners",
       searchQuery: "LG 코드제로 A9S 올인원타워 AX958BWE",
-      season: 'winter'
+      season: 'winter',
+      drawback: '먼지통 0.44L가 작아 30평은 두 번 비워야 하고, 거치대가 벽면 타공을 필요로 합니다.',
+      notFor: '전세라 타공이 어려운 집(접착식 옵션 확인)'
     },
     {
       id: 'samsung-jet2',
@@ -816,7 +862,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmvn4J4EfI",
       affiliateType: "partners",
       searchQuery: "쿠쿠 파워클론 제트슬림 CVC-JNLE20W",
-      season: 'winter'
+      season: 'winter',
+      drawback: '헤드 구성과 배터리 수량에 따라 실사용이 크게 달라지고, 거치대 타공이 필요할 수 있습니다.',
+      notFor: '카펫용 헤드와 예비 배터리까지 원하는 분'
     }
     /* ── 주방 생활가전 ──────────────────────────────────────── */,
     {
@@ -856,7 +904,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmvpoot5wa",
       affiliateType: "partners",
       searchQuery: "삼성 비스포크 AI 식기세척기 DW80F71Y1UEWS",
-      season: 'winter'
+      season: 'winter',
+      drawback: '폭 60cm·높이 85cm 설치 공간이 필요하고, 1회 1.2kWh로 전기를 더 씁니다.',
+      notFor: '직수 연결이 어려운 집, 설치 폭 60cm 미만'
     },
     {
       id: 'lg-dishwasher',
@@ -895,7 +945,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmvqG80rm0",
       affiliateType: "partners",
       searchQuery: "LG 디오스 식기세척기 DUE4BGE",
-      season: 'winter'
+      season: 'winter',
+      drawback: '문 열림 건조라 문 앞 40cm 여유가 필요하고, 끝난 뒤 문이 열려 있어 아이 손이 닿을 수 있습니다.',
+      notFor: '식탁이 바짝 붙은 주방, 어린 아이가 있는 집'
     },
     {
       id: 'bosch-dishwasher',
@@ -922,7 +974,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmvr5b5NsG",
       affiliateType: "partners",
       searchQuery: "월풀 자동문열림 식기세척기 WFO3T123PLXD",
-      season: 'winter'
+      season: 'winter',
+      drawback: '프리스탠딩형이라 상판이 노출되고, AS는 수입사 협력업체라 대기 기간이 있습니다.',
+      notFor: '빌트인 자리에 넣으려는 분'
     },
     {
       id: 'rincl-lnd02',
@@ -961,7 +1015,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmvtqZPZTM",
       affiliateType: "partners",
       searchQuery: "린클 프라임300",
-      season: 'winter'
+      season: 'winter',
+      drawback: '뼈·조개껍데기는 넣을 수 없고, 미생물·필터가 3~6개월마다 3만~5만원 드는 소모품입니다.',
+      notFor: '뼈·껍데기까지 넣고 싶은 분, 소모품비를 줄이려는 분'
     },
     {
       id: 'smartcara-400pro',
@@ -1000,7 +1056,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmvuIetF4m",
       affiliateType: "partners",
       searchQuery: "스마트카라 400 프로2",
-      season: 'winter'
+      season: 'winter',
+      drawback: '건조식이라 1회 2.5kWh·500원 안팎의 전기요금이 들고, 필터가 연 8만원입니다.',
+      notFor: '전기요금을 아끼려는 분, 밤에 돌리려는 분'
     },
     {
       id: 'ecoplanet-cleanup',
@@ -1027,7 +1085,9 @@
       affiliateUrl: "https://link.coupang.com/a/jmvvQKcvuK",
       affiliateType: "partners",
       searchQuery: "미닉스 더 플렌더 PRO MNFD-120G",
-      season: 'winter'
+      season: 'winter',
+      drawback: '4인 이상이면 하루 두 번 돌려야 할 수 있고, 건조에 3~4시간 걸립니다.',
+      notFor: '처리량이 많은 5인 이상 가구'
     }
 
   ];
