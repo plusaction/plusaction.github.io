@@ -546,10 +546,10 @@
       icon: 'i-litter',
       rank: 15,
       cat: 'litter',
-      brand: 'Litter-Robot',
-      name: '리터로봇 4 자동화장실 (해외직구)',
-      short: '리터로봇 4',
-      summary: '레이저 커튼과 무게 감지를 쓰는 해외 정평 모델',
+      brand: '틴도우',
+      name: '틴도우 초대형 자동 화장실 CLB10',
+      short: '틴도우 CLB10',
+      summary: '초대형 오픈형 자동화장실, 앱 제어·냄새 차단',
       price: 234940,
       listPrice: 349900,
       priceSource: '쿠팡 판매가 · 2026-12-11 확인',
@@ -575,8 +575,8 @@
       image: 'images/litter-robot-4.jpg',
       coupangUrl: 'https://link.coupang.com/a/joiQSGfD8S',
       searchQuery: '리터로봇 4 자동화장실',
-      drawback: '국내 A/S가 확인되지 않는 수입·병행 모델이 많고, 23만원대지만 부품을 직접 챙겨야 합니다.',
-      notFor: '고장 시 바로 수리받아야 하는 집이나 예산이 50만원 안쪽인 집'
+      drawback: '오픈형이라 모래가 밖으로 튈 수 있고, 앱 설정이 처음 한 번 번거롭습니다.',
+      notFor: '모래 튐에 민감하거나 앱 설정을 피하고 싶은 집'
     },
     {
       id: 'petkit-litter-bag-60',
@@ -649,7 +649,7 @@
       image: 'images/catlink-deodor-cartridge.jpg',
       coupangUrl: 'https://link.coupang.com/a/joiVB5vigK',
       searchQuery: '캣링크 탈취 카트리지 2개입',
-      drawback: '전용 규격이고, 5년에 40만원 가까이 드는 반복 비용입니다.',
+      drawback: '고체 탈취제라 화장실 전체 냄새를 잡지는 못하고, 교체 주기가 짧은 편입니다.',
       notFor: '다른 브랜드 자동화장실이나 냄새가 거의 없는 집'
     },
     {
@@ -1623,8 +1623,8 @@
       rank: 44,
       cat: 'food',
       brand: '로얄캐닌',
-      name: '로얄캐닌 인도어 캣 2kg',
-      short: '로얄캐닌 인도어 캣 2kg',
+      name: '로얄캐닌 인도어 캣 4kg',
+      short: '로얄캐닌 인도어 캣 4kg',
       summary: '실내묘의 털 배출과 변 냄새를 겨냥한 고양이 사료',
       price: 58810,
       listPrice: 58810,
@@ -1651,7 +1651,7 @@
       image: 'images/royal-canin-indoor-cat-2kg.jpg',
       coupangUrl: 'https://link.coupang.com/a/jojvy29xsq',
       searchQuery: '로얄캐닌 인도어 캣 2kg',
-      drawback: '2kg 소용량이라 자주 사야 하고, 활동량이 많은 고양이에는 칼로리가 모자랄 수 있습니다.',
+      drawback: '4kg 한 봉지라 개봉 후 향이 날아가기 전에 먹여야 하고, 활동량이 많은 고양이에는 칼로리가 모자랄 수 있습니다.',
       notFor: '실외 활동이 많은 고양이나 처방식이 필요한 신장 질환묘'
     },
     {
