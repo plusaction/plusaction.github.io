@@ -53,4 +53,16 @@
       send('guide_open', { guide_id: pick(g, 'data-guide'), source: 'catalog' });
     }
   }, true);
+
+  /* 질문 카드 열림 (guide_pick) — 첫 화면 재설계 */
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    if (!t || !t.closest) return;
+    var s = t.closest('details.dec > summary');
+    if (!s || typeof window.trackEvent !== 'function') return;
+    var d = s.parentNode;
+    if (d.getAttribute('data-seen')) return;
+    d.setAttribute('data-seen', '1');
+    window.trackEvent('guide_pick', { source: 'question', target_cat: '' });
+  }, true);
 })();
