@@ -65,7 +65,7 @@
       (p.drawback ? '<span class="caution"><b>아쉬운 점</b> ' + esc(p.drawback) + '</span>' : '') +
       '<span class="pricerow"><span class="price">' + won(p.price) + '</span>' +
       (p.listPrice && p.listPrice > p.price ? '<span class="was">' + won(p.listPrice) + '</span>' : '') + '</span>' +
-      '<a class="cta" href="' + buyHref(p) + '" target="_blank" rel="noopener noreferrer"' +
+      '<a class="cta" href="' + buyHref(p) + '" target="_blank" rel="sponsored noopener noreferrer"' +
       ' data-item-id="' + p.id + '" data-item-name="' + esc(p.short) + '" data-category="' + esc(catName(p.cat)) + '"' +
       ' data-link-type="' + buyType(p) + '">' + ctaText(p) + '</a>' +
       '<span class="acts"><button type="button" data-detail="' + p.id + '">상세</button>' +
@@ -148,9 +148,9 @@
     var h = '<h2 class="m-h">' + esc(p.name) + '</h2><p class="m-sum">' + esc(p.summary) + '</p>' +
       '<img class="m-img" src="' + (p.image || ('images/fallback/' + p.cat + '.svg')) + '" alt="' + esc(p.short) + '" width="492" height="492">' +
       '<div class="m-price"><b>' + won(p.price) + '</b>' + (p.listPrice && p.listPrice > p.price ? '<s>' + won(p.listPrice) + '</s>' : '') + '</div>' +
-      '<p class="m-src">' + esc(p.priceSource) + ' · ' + esc(p.shipping) + ' · 3% 기준 약 ' + won(Math.round(p.price * AFF.rate)) + '</p>' +
+      '<p class="m-src">' + esc(p.priceSource) + ' · ' + esc(p.shipping) + '</p>' +
       '<p class="m-price-note">' + esc(p.checkedAt || (window.AFFILIATE && window.AFFILIATE.checkedAt) || '2026-12-11') + ' 확인 판매가 · 시점·판매처별 변동 가능</p>' +
-      '<a class="m-cta" href="' + buyHref(p) + '" target="_blank" rel="noopener noreferrer"' +
+      '<a class="m-cta" href="' + buyHref(p) + '" target="_blank" rel="sponsored noopener noreferrer"' +
       ' data-item-id="' + p.id + '" data-item-name="' + esc(p.short) + '" data-category="' + esc(catName(p.cat)) + '"' +
       ' data-link-type="' + buyType(p) + '">' + ctaText(p) + '</a>';
     if (badge) h += '<div class="m-tags"><span class="m-tag">' + esc(badge.label) + '</span></div>';
@@ -190,7 +190,7 @@
         return '<div class="m-set" style="display:flex;gap:9px;align-items:center">' +
           '<img src="' + (p.image || ('images/fallback/' + p.cat + '.svg')) + '" alt="' + esc(p.short) + '" style="width:56px;height:56px;object-fit:cover;border-radius:8px">' +
           '<div style="flex:1"><b style="font-size:12.5px">' + esc(p.short) + '</b><div class="m-src" style="margin:2px 0 0">' + won(p.price) + '</div></div>' +
-          '<a class="go" style="text-decoration:none" href="' + buyHref(p) + '" target="_blank" rel="noopener noreferrer"' +
+          '<a class="go" style="text-decoration:none" href="' + buyHref(p) + '" target="_blank" rel="sponsored noopener noreferrer"' +
           ' data-item-id="' + p.id + '" data-item-name="' + esc(p.short) + '" data-category="' + esc(catName(p.cat)) + '"' +
           ' data-link-type="' + buyType(p) + '">보기</a></div>';
       }).join('');

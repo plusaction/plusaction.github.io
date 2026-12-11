@@ -50,7 +50,7 @@
       '<span class="pricerow"><span class="price">' + won(p.price) + '</span>' +
       (p.listPrice && p.listPrice > p.price ? '<span class="was">' + won(p.listPrice) + '</span>' : '') + '</span>' +
       '<span class="meta">리뷰 ' + p.reviews.toLocaleString() + ' · ' + esc(p.shipping) + '</span>' +
-      '<a class="cta" href="' + p.affiliateUrl + '" target="_blank" rel="noopener noreferrer"' +
+      '<a class="cta" href="' + p.affiliateUrl + '" target="_blank" rel="sponsored noopener noreferrer"' +
       ' data-item-id="' + p.id + '" data-item-name="' + esc(p.short) + '" data-category="' + esc(catName(p.cat)) + '">쿠팡에서 보기</a>' +
       '<span class="acts"><button type="button" data-detail="' + p.id + '">상세</button>' +
       '<button type="button" data-cmp="' + p.id + '" class="' + (inCm ? 'on' : '') + '">' + (inCm ? '비교 중' : '비교') + '</button></span>' +
@@ -94,9 +94,9 @@
     var h = '<h2 class="m-h">' + esc(p.name) + '</h2><p class="m-sum">' + esc(p.summary) + '</p>' +
       '<img class="m-img" src="' + p.image + '" alt="' + esc(p.short) + '" width="492" height="492">' +
       '<div class="m-price"><b>' + won(p.price) + '</b>' + (p.listPrice > p.price ? '<s>' + won(p.listPrice) + '</s>' : '') + '</div>' +
-      '<p class="m-src">' + esc(p.priceSource) + ' · ' + esc(p.shipping) + ' · 3% 기준 약 ' + won(Math.round(p.price * AFF.rate)) + '</p>' +
+      '<p class="m-src">' + esc(p.priceSource) + ' · ' + esc(p.shipping) + '</p>' +
       '<p class="m-price-note">' + (p.checkedAt || AFF.checkedAt) + ' 확인 판매가 · 시점·판매처별 변동 가능</p>' +
-      '<a class="m-cta" href="' + p.affiliateUrl + '" target="_blank" rel="noopener noreferrer"' +
+      '<a class="m-cta" href="' + p.affiliateUrl + '" target="_blank" rel="sponsored noopener noreferrer"' +
       ' data-item-id="' + p.id + '" data-item-name="' + esc(p.short) + '" data-category="' + esc(catName(p.cat)) + '">쿠팡에서 보기</a>' +
       '<div class="m-sec"><h4>선정 이유</h4><p>' + esc(p.reasons) + '</p></div>' +
       '<div class="m-sec m-caution"><h4>아쉬운 점</h4><p>' + esc(p.drawback) + '</p><p class="pm-notfor"><b>이런 분께는 비추천</b> ' + esc(p.notFor) + '</p></div>' +

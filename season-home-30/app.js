@@ -8,7 +8,6 @@
   var CATS = window.CATEGORIES || [];
   var GUIDES = window.GUIDES || [];
   var SEASONS = window.SEASONS || [];
-  var RATE = 0.03; // 쿠팡 파트너스 기본 3% 가정
   var AFFILIATE = window.AFFILIATE || { mode: 'search-placeholder' };
 
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
@@ -96,9 +95,6 @@
   function shortWon(n) {
     var man = n / 10000;
     return (man >= 100 ? Math.round(man) : Math.round(man * 10) / 10).toLocaleString('ko-KR') + '만';
-  }
-  function commission(p) {
-    return Math.round(p.price * RATE);
   }
   function offPct(p) {
     if (!p.listPrice || p.listPrice <= p.price) return 0;
@@ -277,7 +273,7 @@
             (p.listPrice ? '<span class="was"><s>' + won(p.listPrice) + '</s><span class="off">' + off + '%</span></span>' : '') +
           '</div>' +
           '<div class="card-acts">' +
-            '<a class="btn-buy" href="' + esc(p.affiliateUrl) + '" ' + itemAttrs(p) + ' target="_blank" rel="noopener noreferrer">' + ctaLabel() + '<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>' +
+            '<a class="btn-buy" href="' + esc(p.affiliateUrl) + '" ' + itemAttrs(p) + ' target="_blank" rel="sponsored noopener noreferrer">' + ctaLabel() + '<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>' +
             '<button type="button" class="btn-cmp" data-cmp="' + p.id + '" aria-pressed="' + (picked ? 'true' : 'false') + '" aria-label="' + esc(p.short) + ' 비교함에 담기"><span>' + (picked ? '담김' : '비교') + '</span></button>' +
           '</div>' +
         '</div>' +
@@ -511,8 +507,6 @@
         }).join('') +
       '</dl></div>' +
 
-      '<div class="pm-commission"><b>예상 수수료 약 ' + won(commission(p)) + '</b> · 쿠팡 파트너스 3% 가정<br>' +
-        esc(p.commissionNote) + '</div>' +
 
       (pairs.length ? '<div class="pm-sec"><h4>같이 맞추면 좋은 조합</h4><div class="pm-pair">' +
         pairs.map(function (q2) {
@@ -525,7 +519,7 @@
       '</button>' +
 
       '<div class="pm-cta">' +
-        '<a class="btn-buy" href="' + esc(p.affiliateUrl) + '" ' + itemAttrs(p) + ' target="_blank" rel="noopener noreferrer">' + ctaLabel() + '<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>' +
+        '<a class="btn-buy" href="' + esc(p.affiliateUrl) + '" ' + itemAttrs(p) + ' target="_blank" rel="sponsored noopener noreferrer">' + ctaLabel() + '<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>' +
         '<button type="button" class="btn-cmp2" data-cmp="' + p.id + '" aria-pressed="' + (picked ? 'true' : 'false') + '" aria-label="비교함에 담기">' +
           '<svg class="ic" aria-hidden="true"><use href="#i-compare"/></svg>' +
         '</button>' +
@@ -592,12 +586,9 @@
       }).join('') + '</ul></td>';
     }).join('') + '</tr>';
 
-    rows += '<tr><th class="cmp-row-h" scope="row">예상 수수료</th>' + list.map(function (p) {
-      return '<td><div class="cmp-price">' + won(commission(p)) + '</div><ul class="cmp-list"><li>3% 가정</li></ul></td>';
-    }).join('') + '</tr>';
 
     rows += '<tr><th class="cmp-row-h" scope="row">구매</th>' + list.map(function (p) {
-      return '<td><a class="cmp-buy" href="' + esc(p.affiliateUrl) + '" ' + itemAttrs(p) + ' target="_blank" rel="noopener noreferrer">' + ctaLabel() + '<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></td>';
+      return '<td><a class="cmp-buy" href="' + esc(p.affiliateUrl) + '" ' + itemAttrs(p) + ' target="_blank" rel="sponsored noopener noreferrer">' + ctaLabel() + '<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></td>';
     }).join('') + '</tr>';
 
     return '<div class="cmp-head"><h3 id="modalTitle">나란히 비교</h3>' +

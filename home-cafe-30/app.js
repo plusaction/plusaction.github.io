@@ -10,7 +10,6 @@
   var PRODUCTS = window.PRODUCTS || [];
   var CATS = window.CATEGORIES || [];
   var GUIDES = window.GUIDES || [];
-  var RATE = 0.03; // 쿠팡 파트너스 기본 3% 가정
 
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
@@ -69,9 +68,6 @@
   }
   function won(n) {
     return String(Math.round(Number(n))).replace(/\B(?=(\d{3})+(?!\d))/g, ',') + '원';
-  }
-  function commission(p) {
-    return Math.round(p.price * RATE);
   }
   function offPct(p) {
     if (!p.listPrice || p.listPrice <= p.price) return 0;
@@ -383,8 +379,6 @@
         }).join('') +
       '</dl></div>' +
 
-      '<div class="pm-commission"><b>예상 수수료 약 ' + won(commission(p)) + '</b> · 쿠팡 파트너스 3% 가정<br>' +
-        esc(p.commissionNote) + '</div>' +
 
       (pairs.length ? '<div class="pm-sec"><h4>같이 맞추면 좋은 조합</h4><div class="pm-pair">' +
         pairs.map(function (q2) {
@@ -463,9 +457,6 @@
       }).join('') + '</ul></td>';
     }).join('') + '</tr>';
 
-    rows += '<tr><th class="cmp-row-h" scope="row">예상 수수료</th>' + list.map(function (p) {
-      return '<td><div class="cmp-price">' + won(commission(p)) + '</div><ul class="cmp-list"><li>3% 가정</li></ul></td>';
-    }).join('') + '</tr>';
 
     rows += '<tr><th class="cmp-row-h" scope="row">구매</th>' + list.map(function (p) {
       return '<td><a class="cmp-buy" href="' + esc(buyHref(p)) + '" ' + itemAttrs(p) + ' target="_blank" rel="noopener noreferrer sponsored">쿠팡에서 보기<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></td>';

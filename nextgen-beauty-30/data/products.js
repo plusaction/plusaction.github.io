@@ -47,7 +47,6 @@
         '캡슐이 눌려 나오는 제형은 첫 사용 시 펌프를 여러 번 눌러야 합니다. 개봉 후 3개월 안에 쓰는 편이 좋습니다.',
         '세럼 단독으로는 보습이 부족할 수 있습니다. 크림을 함께 쓰는 것을 전제로 판단하세요.'
       ],
-      commissionNote: '28,240원 · 3% 기준 약 850원. PDRN 카테고리에서 가장 클릭이 많이 나오는 가격대입니다.',
       tags: ['PDRN', '히알루론산', '세럼', '수분', '아누아'],
       pair: ['racidem-nad-ampoule', 'aestura-ceramide'],
       image: 'images/products/anua-pdrn-serum.jpg',
@@ -84,7 +83,6 @@
         '앰플 점도가 있어 지성 피부는 여름에 무거울 수 있습니다. 소량부터 써 보세요.',
         '피부 시술 직후 사용 가능 여부는 제품 설명에 명시된 경우가 드물기 때문에, 시술 후에는 전문가 안내를 따르세요.'
       ],
-      commissionNote: '22,080원 · 3% 기준 약 662원. 가격이 낮아 클릭 대비 수수료는 작습니다.',
       tags: ['엑소좀', '앰플', '모공', '탄력', '리비힐'],
       pair: ['qurolab-exosome', 'cellimax-retinal'],
       image: 'images/products/libihill-exosome.jpg',
@@ -121,7 +119,6 @@
         '고가 제품일수록 소용량·샘플로 먼저 써 보는 편이 안전합니다.',
         '리필·기획 구성이 따로 있는지 확인하면 같은 예산으로 더 오래 쓸 수 있습니다.'
       ],
-      commissionNote: '104,000원 · 3% 기준 약 3,120원. 이 사이트에서 건당 수수료가 가장 큽니다.',
       tags: ['PDRN', '앰플', '탄력', '오휘', '프리미엄'],
       pair: ['anua-pdrn-serum', 'thewhoo-nad-ampoule'],
       image: 'images/products/ohui-pdrn-ampoule.jpg',
@@ -158,7 +155,6 @@
         '성분을 많이 표방한 제품일수록 전성분표에서 실제 함량 순서를 확인하는 편이 좋습니다.',
         '정가 대비 할인율이 큰 상품은 행사 종료 후 가격이 오를 수 있습니다.'
       ],
-      commissionNote: '34,800원 · 3% 기준 약 1,044원.',
       tags: ['엑소좀', 'PDRN', '스피큘', '리프팅', '큐로랩'],
       pair: ['libihill-exosome', 'drrejuall-ghkcu'],
       image: 'images/products/qurolab-exosome.jpg',
@@ -195,7 +191,6 @@
         '“식물성 PDRN”은 원료 유래를 뜻하며, 동물 유래 PDRN과 같은 효능을 의미하지 않습니다.',
         '개봉 후 냉장 보관 여부를 제품 설명에서 확인하세요.'
       ],
-      commissionNote: '7,000원 · 3% 기준 약 210원. 진입 상품이라 수수료는 작지만 검색 유입이 많습니다.',
       tags: ['식물성 PDRN', '비건', '원액', '맑을담', '가성비'],
       pair: ['mistetic-plant-pdrn', 'anua-pdrn-serum'],
       image: 'images/products/makultdam-plant-pdrn.jpg',
@@ -232,7 +227,6 @@
         '시카 함량이 높으면 메이크업 전 밀림이 생길 수 있습니다. 저녁 사용이 무난합니다.',
         '같은 브랜드의 마스크·필오프 제품과 중복 사용하지 마세요. 자극이 겹칩니다.'
       ],
-      commissionNote: '31,900원 · 3% 기준 약 957원.',
       tags: ['식물성 PDRN', '시카', '스피큘', '콜라겐', '미스테틱'],
       pair: ['makultdam-plant-pdrn', 'aestura-ceramide'],
       image: 'images/products/mistetic-plant-pdrn.jpg',
@@ -271,7 +265,6 @@
         '30ml는 하루 2회 사용 시 약 한 달 분량입니다.',
         '앰플 용량 대비 가격(1ml당 약 1,170원)을 다른 후보와 비교해 보세요.'
       ],
-      commissionNote: '35,000원 · 3% 기준 약 1,050원.',
       tags: ['NAD+', '앰플', '안티에이징', '수분', '라시뎀'],
       pair: ['acryl-nmn-nad', 'medicube-egf-nad'],
       image: 'images/products/racidem-nad-ampoule.jpg',
@@ -308,7 +301,6 @@
         '30ml에 9만원대는 1ml당 약 3,230원입니다. 하루 2회면 한 달이 채 되지 않습니다.',
         '기획세트·리필이 있는지 확인하면 실사용 단가가 달라집니다.'
       ],
-      commissionNote: '96,900원 · 3% 기준 약 2,907원. 고가 라인이라 건당 수수료가 큽니다.',
       tags: ['NAD', '앰풀', '더후', '프리미엄', '안티에이징'],
       pair: ['racidem-nad-ampoule', 'ohui-pdrn-ampoule'],
       image: 'images/products/thewhoo-nad-ampoule.jpg',
@@ -345,7 +337,6 @@
         '브랜드 기기(부스터 등)와 함께 쓸 때는 기기 설명의 사용 가능 제품인지 확인하세요.',
         '2만원대라 대량 구매 유혹이 있지만, 개봉 후 6개월 안에 쓰는 양만 사는 편이 좋습니다.'
       ],
-      commissionNote: '26,900원 · 3% 기준 약 807원.',
       tags: ['EGF', 'NAD', '메디큐브', '탄력', '앰플'],
       pair: ['easydew-egf', 'racidem-nad-ampoule'],
       image: 'images/products/medicube-egf-nad.jpg',
@@ -382,7 +373,6 @@
         '50ml 대용량은 개봉 후 산화 우려가 있으니 서늘한 곳에 보관하세요.',
         'PDRN까지 겹쳐 표기한 제품은 전성분표에서 각 성분의 위치를 확인하는 편이 좋습니다.'
       ],
-      commissionNote: '58,000원 · 3% 기준 약 1,740원.',
       tags: ['NMN', 'NAD+', '리포좀', 'PDRN', '아세리엘'],
       pair: ['racidem-nad-ampoule', 'anua-pdrn-serum'],
       image: 'images/products/acryl-nmn-nad.jpg',
@@ -419,7 +409,6 @@
         '복용 중인 약이나 질환이 있으면 먼저 전문가에게 확인하세요.',
         '해외 직구 제품은 성분 함량 표기가 국내 기준과 다를 수 있습니다.'
       ],
-      commissionNote: '27,800원 · 3% 기준 약 834원. 카테고리 특성상 반복 구매가 많습니다.',
       tags: ['스페르미딘', '이너뷰티', '섭취형', '저스트글로우', '자가포식'],
       pair: ['racidem-nad-ampoule', 'medicube-egf-nad'],
       image: 'images/products/justglow-spermidine.jpg',
@@ -456,7 +445,6 @@
         '소용량 앰플은 스포이드 끝이 피부에 닿지 않게 사용하세요.',
         '두 성분을 함께 표방하는 제품은 전성분표에서 각 성분의 위치를 확인하는 편이 정확합니다.'
       ],
-      commissionNote: '15,610원 · 3% 기준 약 468원. 진입 가격대라 전환율이 높습니다.',
       tags: ['PDRN', 'NAD', '미샤', '앰플', '가성비'],
       pair: ['anua-pdrn-serum', 'racidem-nad-ampoule'],
       image: 'images/products/missha-pdrn-nad.jpg',
@@ -494,7 +482,6 @@
         '낮에는 자외선 차단제를 반드시 바르세요. 레티노이드 사용 중 자외선은 흔적을 남기기 쉽습니다.',
         '임신·수유 중에는 레티노이드 사용을 피하고 전문가와 상담하세요.'
       ],
-      commissionNote: '15,850원 · 3% 기준 약 475원. 레티날 검색 유입의 대표 진입 상품입니다.',
       tags: ['레티날', '레티노이드', '탄력', '셀리맥스', '입문'],
       pair: ['theralogic-retina', 'aestura-ceramide'],
       image: 'images/products/cellimax-retinal.jpg',
@@ -531,7 +518,6 @@
         '사용 첫 2주는 각질이 늘 수 있습니다. 이때 각질 제거 제품을 추가하지 마세요.',
         '개봉 후 빛·공기에 약합니다. 뚜껑을 바로 닫고 서늘한 곳에 두세요.'
       ],
-      commissionNote: '38,500원 · 3% 기준 약 1,155원.',
       tags: ['레티놀', '레티날', '주름', '테라로직', '앰플'],
       pair: ['cellimax-retinal', 'yulif-retinal'],
       image: 'images/products/theralogic-retina.jpg',
@@ -568,7 +554,6 @@
         '레티날 제품은 아침 사용을 피하고, 사용 다음 날 자외선 차단을 특히 신경 쓰세요.',
         '같은 라인의 토너·크림과 함께 사면 단가가 내려가는 경우가 있습니다.'
       ],
-      commissionNote: '29,360원 · 3% 기준 약 881원.',
       tags: ['레티날', '시카', '유리프', '진정', '앰플'],
       pair: ['cellimax-retinal', 'aestura-ceramide'],
       image: 'images/products/yulif-retinal.jpg',
@@ -605,7 +590,6 @@
         '“코퍼 펩타이드”와 “구리 펩타이드”는 같은 표기입니다. 함량(%)을 확인하세요.',
         '고가 원료 제품은 소분·샘플 판매 여부를 먼저 확인하면 실패 비용을 줄일 수 있습니다.'
       ],
-      commissionNote: '54,800원 · 3% 기준 약 1,644원. GHK-Cu 검색의 대표 상품입니다.',
       tags: ['GHK-Cu', '구리펩타이드', 'PDRN', '탄력', '닥터리쥬올'],
       pair: ['qurolab-exosome', 'onesing-peptide-retinal'],
       image: 'images/products/drrejuall-ghkcu.jpg',
@@ -642,7 +626,6 @@
         '정가 대비 할인율이 큰 상품은 행사 종료 후 가격이 오릅니다.',
         '제약사 브랜드라도 화장품은 일반 화장품과 동일한 책임 범위입니다. 효능 단정 문구는 걸러 보세요.'
       ],
-      commissionNote: '35,880원 · 3% 기준 약 1,076원.',
       tags: ['EGF', '이지듀', '대웅제약', '앰플', '탄력'],
       pair: ['medicube-egf-nad', 'onesing-peptide-retinal'],
       image: 'images/products/easydew-egf.jpg',
@@ -679,7 +662,6 @@
         '목·팔에 쓸 때는 자외선 노출 부위라 차단제를 함께 쓰세요.',
         '레티날 제품을 여러 개 동시에 쓰지 마세요. 자극이 누적됩니다.'
       ],
-      commissionNote: '18,900원 · 3% 기준 약 567원. 대용량 가성비로 재구매가 많은 상품입니다.',
       tags: ['펩타이드', '레티날', '원씽', '대용량', '가성비'],
       pair: ['cellimax-retinal', 'theralogic-retina'],
       image: 'images/products/onesing-peptide-retinal.jpg',
@@ -718,7 +700,6 @@
         '엑토인은 극한 환경 미생물 유래 성분으로 알려져 있지만, 알레르기 이력이 있으면 패치 테스트를 하세요.',
         '50ml는 하루 2회 사용 시 약 두 달 분량입니다.'
       ],
-      commissionNote: '24,350원 · 3% 기준 약 730원.',
       tags: ['엑토인', '장벽', '보습', 'DMCK', '부스터'],
       pair: ['aestura-ceramide', 'biome-activate-egpd'],
       image: 'images/products/dmck-ectoin.jpg',
@@ -755,7 +736,6 @@
         '정가 대비 할인율이 큰 상품은 상시 할인 여부를 확인하면 판단에 도움이 됩니다.',
         '개봉 후 냉장 보관이 필요한 제품인지 확인하세요.'
       ],
-      commissionNote: '33,010원 · 3% 기준 약 990원.',
       tags: ['유산균', '포스트바이오틱스', '장벽', '아비토랩', '트러블'],
       pair: ['uique-biome', 'gbtlab-bifida'],
       image: 'images/products/avitolab-lacto.jpg',
@@ -792,7 +772,6 @@
         '진정 제품은 효과가 즉각적이지 않습니다. 2~3주는 같은 제품으로 유지하세요.',
         '향료 포함 여부를 확인하세요. 민감성 피부는 무향 제품이 안전합니다.'
       ],
-      commissionNote: '22,950원 · 3% 기준 약 689원.',
       tags: ['바이옴', '진정', '수분', '유이크', '앰플'],
       pair: ['avitolab-lacto', 'aestura-ceramide'],
       image: 'images/products/uique-biome.jpg',
@@ -829,7 +808,6 @@
         '피부가 예민할 때는 소분해 냉장 보관하며 쓰세요.',
         '가격이 매우 낮은 대용량은 원료 등급 차이가 있을 수 있습니다.'
       ],
-      commissionNote: '15,900원 · 3% 기준 약 477원. 객단가는 낮지만 재구매 주기가 짧습니다.',
       tags: ['비피다', '발효', '대용량', '가성비', '보습'],
       pair: ['avitolab-lacto', 'uique-biome'],
       image: 'images/products/gbtlab-bifida.jpg',
@@ -866,7 +844,6 @@
         'EGF·PDRN을 함께 담은 제품은 자극 반응이 겹칠 수 있어 처음엔 하루 1회부터 시작하세요.',
         '할인가가 적용 중인지, 정가로 사는 조건인지 결제 화면에서 확인하세요.'
       ],
-      commissionNote: '24,900원 · 3% 기준 약 747원.',
       tags: ['EGF', 'PDRN', '함량표기', '바이옴', '앰플'],
       pair: ['dmck-ectoin', 'anua-pdrn-serum'],
       image: 'images/products/biome-activate-egpd.jpg',
@@ -903,7 +880,6 @@
         '민감성 피부는 향료 포함 여부를 확인하세요.',
         '정가 3만 3천원에서 내려간 가격이라 행사 종료 후 변동될 수 있습니다.'
       ],
-      commissionNote: '19,800원 · 3% 기준 약 594원. 장벽 카테고리에서 전환율이 높은 상품입니다.',
       tags: ['세라마이드', '장벽', '보습', '에스트라', '민감성'],
       pair: ['dmck-ectoin', 'cellimax-retinal'],
       image: 'images/products/aestura-ceramide.jpg',
@@ -941,7 +917,6 @@
         '54ml 대용량은 개봉 후 6개월 안에 쓰는 편이 좋습니다.',
         '자외선 차단을 함께 하지 않으면 톤 관리 제품의 의미가 줄어듭니다.'
       ],
-      commissionNote: '28,000원 · 3% 기준 약 840원. TXA 검색 유입의 대표 상품입니다.',
       tags: ['트라넥삼산', 'TXA', '스피큘', '잡티', '위자드조선'],
       pair: ['dominas-txa', 'numbuzin-glutathione'],
       image: 'images/products/wizard-txa.jpg',
@@ -978,7 +953,6 @@
         '정가 5만 3천원에서 할인된 가격이라 행사 종료 후 인상될 수 있습니다.',
         '같은 라인의 토너·크림과 중복 사용하면 자극이 커질 수 있습니다.'
       ],
-      commissionNote: '23,310원 · 3% 기준 약 699원.',
       tags: ['트라넥삼산', '도미나스', '스팟', '잡티', '앰플'],
       pair: ['wizard-txa', 'yulif-txa'],
       image: 'images/products/dominas-txa.jpg',
@@ -1015,7 +989,6 @@
         '원액 제품은 피부 자극 테스트가 특히 중요합니다. 팔 안쪽에 먼저 발라 보세요.',
         'TXA 원액은 물에 잘 녹지만 다른 산성 성분과 섞으면 자극이 커질 수 있습니다.'
       ],
-      commissionNote: '5,800원 · 3% 기준 약 174원. 낮은 가격대 진입 상품으로 검색 유입용입니다.',
       tags: ['트라넥삼산', '원액', '가성비', '시드물', '저가'],
       pair: ['yulif-txa', 'dominas-txa'],
       image: 'images/products/sidmool-txa.jpg',
@@ -1052,7 +1025,6 @@
         '세럼 제형은 점도가 낮아 다음 단계 크림이 필요합니다.',
         '같은 브랜드의 레티날 앰플과 같은 날 쓰지 마세요. 자극이 겹칩니다.'
       ],
-      commissionNote: '16,090원 · 3% 기준 약 483원.',
       tags: ['트라넥삼산', '5%', '세럼', '유리프', '톤관리'],
       pair: ['sidmool-txa', 'numbuzin-glutathione'],
       image: 'images/products/yulif-txa.jpg',
@@ -1089,7 +1061,6 @@
         '레티날·TXA 제품과 같은 날 겹쳐 쓰지 마세요.',
         '“흔적” 같은 표현은 마케팅 문구입니다. 기능성 표기 여부를 확인하세요.'
       ],
-      commissionNote: '17,700원 · 3% 기준 약 531원. 브랜드 검색 유입이 많습니다.',
       tags: ['글루타치온', '비타민C', '넘버즈인', '톤관리', '앰플'],
       pair: ['medicube-glutathione', 'yulif-txa'],
       image: 'images/products/numbuzin-glutathione.jpg',
@@ -1126,7 +1097,6 @@
         '미백 기능성 표기가 있는 제품인지 판매 페이지에서 확인하세요.',
         '고농도 나이아신아마이드는 첫 사용 시 따끔함이 있을 수 있습니다.'
       ],
-      commissionNote: '38,880원 · 3% 기준 약 1,166원. 2개 구성이라 재구매 주기가 깁니다.',
       tags: ['글루타치온', '나이아신아마이드', '메디큐브', '2개', '톤관리'],
       pair: ['numbuzin-glutathione', 'dominas-txa'],
       image: 'images/products/medicube-glutathione.jpg',
@@ -1158,7 +1128,6 @@
       ],
       reasons: '리쥬란은 PDRN을 앞세운 브랜드 중 인지도가 가장 높은 축입니다. 시술 라인과 별개로 나온 홈케어 앰플이라, PDRN을 처음 써 보려는 사람이 가장 먼저 검색하는 제품입니다. 30ml에 4만 6천원대로 PDRN 앰플 중 중간 가격대입니다.',
       checkpoints: ['PDRN 함량(%)이 표기돼 있는지 확인하세요. 브랜드만 앞세우고 함량을 숨긴 제품은 비교가 어렵습니다.', '연어 유래 성분입니다. 생선 알레르기가 있으면 먼저 확인하세요.', '시술 후 사용 가능 시점은 판매 페이지·브랜드 안내를 따르세요. 자극이 남아 있으면 미루는 편이 안전합니다.', '앰플 단독으로는 보습이 부족할 수 있어 크림을 함께 쓰는 전제로 판단하세요.'],
-      commissionNote: '46,530원 · 3% 기준 약 1,400원. 리쥬란 라인이 함께 팔립니다.',
       tags: ['PDRN', '리쥬란', '앰플', '홈케어', '수분'],
       pair: ['ng-medicube-pdrn-peptide', 'ng-sungbuneditor-pdrn'],
       image: 'images/products/ng-riju-turnover-ampoule.jpg',
@@ -1190,7 +1159,6 @@
       ],
       reasons: '메디큐브는 국내에서 가장 빨리 팔리는 앰플 라인을 가진 브랜드입니다. PDRN에 펩타이드를 더한 구성이고, 1+1 기획이라 60ml를 3만 1천원대에 쓰는 계산이 됩니다. PDRN을 부담 없이 오래 써 보고 싶을 때 현실적인 선택입니다.',
       checkpoints: ['1+1 기획은 실제 구성(30ml 2개인지, 60ml 1개인지)을 확인하세요.', 'PDRN 함량보다 펩타이드·나이아신아마이드 같은 부성분이 앞에 있는 제품이 많습니다. 전성분 순서를 보세요.', '핑크색은 색소 첨가일 수 있습니다. 민감한 피부는 소량 테스트를 먼저 하세요.', '앰플은 개봉 후 3개월 안에 쓰는 편이 좋습니다.'],
-      commissionNote: '31,670원 · 3% 기준 약 950원. 메디큐브 앰플 라인이 함께 팔립니다.',
       tags: ['PDRN', '메디큐브', '펩타이드', '1+1', '가성비'],
       pair: ['ng-riju-turnover-ampoule', 'ng-tangle-peptaciol'],
       image: 'images/products/ng-medicube-pdrn-peptide.jpg',
@@ -1222,7 +1190,6 @@
       ],
       reasons: '정가 5만 8천원이 1만 9천원대로 내려온 구성입니다. “녹는실(스피큘)” 콘셉트를 표방하지만 자극이 강한 스피큘 제품과 달리 앰플 형태라 처음 쓰기 부담이 적습니다. 40ml라 얼굴·목까지 쓰기 좋습니다.',
       checkpoints: ['스피큘(미세 바늘) 제품이 아닌 앰플입니다. 이름의 “녹는실”에 끌려 강한 자극을 기대하면 다릅니다.', '비타민C 유도체가 들어 있어 아침 사용 시 자외선 차단을 함께 하세요.', '1만 9천원대는 할인가입니다. 정가 복귀 시 단가가 크게 달라집니다.', '향·색소가 들어 있을 수 있습니다. 민감하면 소량 테스트를 먼저 하세요.'],
-      commissionNote: '19,500원 · 3% 기준 약 580원. 성분에디터 앰플 라인이 함께 팔립니다.',
       tags: ['PDRN', '성분에디터', '물광', '비타민', '가성비'],
       pair: ['ng-riju-turnover-ampoule', 'ng-zenabel-pdrn'],
       image: 'images/products/ng-sungbuneditor-pdrn.jpg',
@@ -1254,7 +1221,6 @@
       ],
       reasons: '대용량을 찾는 사람에게 맞습니다. 70ml 두 병이면 얼굴·목·팔까지 넉넉히 쓰고, 1ml당 가격이 PDRN 앰플 중 낮은 편입니다. 캡슐이 터지며 섞이는 제형이라 쓰는 재미가 있고, 선물 세트로도 무난합니다.',
       checkpoints: ['2개 묶음이 실제 70ml×2인지, 70ml 1개+리필인지 확인하세요.', '대용량은 개봉 후 오래 두면 산화됩니다. 3개월 안에 쓰기 어려우면 소용량이 낫습니다.', '캡슐 제형은 첫 사용 시 펌프를 여러 번 눌러야 합니다.', '연어 유래 성분입니다. 생선 알레르기를 확인하세요.'],
-      commissionNote: '65,800원 · 3% 기준 약 1,970원. 제나벨 라인이 함께 팔립니다.',
       tags: ['PDRN', '제나벨', '대용량', '연어', '캡슐'],
       pair: ['ng-sungbuneditor-pdrn', 'ng-newricle-biome-exosome'],
       image: 'images/products/ng-zenabel-pdrn.jpg',
@@ -1286,7 +1252,6 @@
       ],
       reasons: 'NMN을 표기한 세럼 중 50ml에 2만 7천원대로 용량 대비 가격이 낮습니다. 스킨부스터 타입이라 토너 다음 단계에 두세 방울 쓰기 좋고, NMN을 처음 접하는 사람이 부담 없이 시작할 수 있는 가격대입니다.',
       checkpoints: ['NMN 함량(mg·%)이 표기돼 있는지 확인하세요. 표기가 없으면 비교가 어렵습니다.', 'NMN은 도포보다 섭취 제품 연구가 많습니다. 기대치를 낮춰 잡는 편이 정확합니다.', '스킨부스터라는 이름은 제형 표현일 뿐 시술 제품이 아닙니다.', '나이아신아마이드가 들어 있으면 홍조가 있는 피부는 소량부터 시작하세요.'],
-      commissionNote: '27,720원 · 3% 기준 약 830원. 스킨부스터 라인이 함께 팔립니다.',
       tags: ['NMN', '스타라이크', '스킨부스터', '세럼', '가성비'],
       pair: ['ng-nutricore-nmn', 'ng-lamucell-nmn'],
       image: 'images/products/ng-starike-nmn.jpg',
@@ -1318,7 +1283,6 @@
       ],
       reasons: '1회용 6ml 앰플 14개 구성입니다. 개봉할 때마다 새로 쓰는 방식이라 산화 걱정이 적고, 여행·출장에 들고 가기 좋습니다. 8만원대는 NMN 앰플 중 높은 편이지만 2주 단위로 끊어 쓰는 구조입니다.',
       checkpoints: ['8만원대는 14일 분량입니다. 한 달 쓰려면 두 박스가 필요해 월 비용이 커집니다.', '1회용 앰플은 개봉 후 바로 쓰세요. 남기면 산화됩니다.', 'NMN 함량 표기와 원료(효소법·발효법)를 확인하세요.', '뉴트리코어는 건강기능식품 브랜드입니다. 화장품과 섭취 제품을 혼동하지 마세요.'],
-      commissionNote: '81,500원 · 3% 기준 약 2,450원. NMN 라인이 함께 팔립니다.',
       tags: ['NMN', '뉴트리코어', '1회용', '앰플', '프리미엄'],
       pair: ['ng-starike-nmn', 'ng-keorne-nmn'],
       image: 'images/products/ng-nutricore-nmn.jpg',
@@ -1350,7 +1314,6 @@
       ],
       reasons: '약국 채널에서 판매되는 NMN 앰플 중 가격이 낮은 편입니다. 15ml에 2만원대라 한 달 쓰기엔 부족하지만, NMN·올레우로페인 조합을 짧게 시험해 보기에 맞습니다. “저속노화” 표기는 마케팅 문구라는 점을 감안하세요.',
       checkpoints: ['15ml는 하루 2회 쓰면 3주 분량입니다. 오래 쓰려면 여러 개가 필요합니다.', '“저속노화”는 기능성 인증 문구가 아닙니다. 판매 페이지의 기능성 표기를 확인하세요.', '약국정품 표기는 판매처 기준입니다. 제조사·유통사를 확인하세요.', '올레우로페인은 올리브 잎 유래 성분입니다. 알레르기 이력을 확인하세요.'],
-      commissionNote: '20,900원 · 3% 기준 약 630원. 약국 채널 앰플이 함께 팔립니다.',
       tags: ['NMN', '라뮤셀', '올레우로페인', '약국', '소용량'],
       pair: ['ng-keorne-nmn', 'ng-starike-nmn'],
       image: 'images/products/ng-lamucell-nmn.jpg',
@@ -1382,7 +1345,6 @@
       ],
       reasons: '50ml에 1만 7천원대로 NMN 앰플 중 1ml당 가격이 가장 낮은 축입니다. NMN을 오래 써 보며 피부 반응을 보고 싶을 때 부담이 적고, 같은 라인의 15ml 제품보다 용량 대비 단가가 낮습니다.',
       checkpoints: ['1만 7천원대는 할인가입니다. 정가(2만 2천원대)로 돌아가면 단가가 달라집니다.', 'NMN 함량 표기가 없으면 다른 제품과 비교가 어렵습니다.', '대용량은 개봉 후 3개월 안에 쓰는 편이 좋습니다.', '향·색소 첨가 여부를 전성분에서 확인하세요.'],
-      commissionNote: '17,010원 · 3% 기준 약 510원. 크오르네 라인이 함께 팔립니다.',
       tags: ['NMN', '크오르네', '대용량', '가성비', '앰플'],
       pair: ['ng-lamucell-nmn', 'ng-starike-nmn'],
       image: 'images/products/ng-keorne-nmn.jpg',
@@ -1414,7 +1376,6 @@
       ],
       reasons: '레티놀을 50ml 대용량으로 1만 7천원대에 쓰는 구성입니다. 레티놀은 처음 쓰면 자극이 있어 소량씩 오래 쓰는 편이 좋은데, 대용량이라 양 조절이 쉽습니다. 스네일 뮤신이 함께 들어 있어 건조함이 덜합니다.',
       checkpoints: ['레티놀 농도가 표기돼 있는지 확인하세요. 처음이면 저농도부터 주 2회 시작하세요.', '낮에는 자외선 차단이 필수입니다. 아침 사용은 피하는 편이 안전합니다.', '스네일 뮤신은 달팽이 점액 유래입니다. 성분에 거부감이 있으면 다른 제품을 보세요.', '기획 마스크팩은 1매입니다. 상시 구성인지 확인하세요.'],
-      commissionNote: '17,870원 · 3% 기준 약 540원. 닥터지 라인이 함께 팔립니다.',
       tags: ['레티놀', '닥터지', '스네일', '대용량', '가성비'],
       pair: ['ng-cosdebaha-l3-retinol', 'ng-cosdebaha-tt-txa'],
       image: 'images/products/ng-drg-black-snail-retinol.jpg',
@@ -1446,7 +1407,6 @@
       ],
       reasons: '레티놀과 바쿠치올을 함께 담았습니다. 바쿠치올은 레티놀보다 자극이 덜하다고 알려진 대체 성분이라, 레티놀이 부담스러운 사람이 시작하기 좋습니다. 이름에 L3을 붙인 라인으로 30ml에 1만 9천원대입니다.',
       checkpoints: ['“L3”가 농도 단계 표기인지 마케팅 명칭인지 판매 페이지에서 확인하세요.', '바쿠치올은 레티놀과 같은 성분이 아닙니다. 효능을 동일하게 기대하면 안 됩니다.', '레티놀이 포함돼 있어 임신·수유 중에는 사용하지 마세요.', '처음에는 주 2~3회, 밤에만 사용하세요.'],
-      commissionNote: '19,750원 · 3% 기준 약 590원. 코스드바하 라인이 함께 팔립니다.',
       tags: ['레티놀', '바쿠치올', '코스드바하', '세럼', '탄력'],
       pair: ['ng-drg-black-snail-retinol', 'ng-tangle-peptaciol'],
       image: 'images/products/ng-cosdebaha-l3-retinol.jpg',
@@ -1478,7 +1438,6 @@
       ],
       reasons: '정가 7만 5천원이 1만 7천원대로 내려온 대용량 펩타이드 앰플입니다. 60ml면 얼굴·목에 두 달 이상 쓰고, 2ml 미니가 함께 와서 여행용으로 쓰기 좋습니다. 펩타이드 제품 중 용량 대비 가격이 낮은 편입니다.',
       checkpoints: ['할인 폭이 큰 상품입니다. 정가 복귀 시 단가가 크게 올라갑니다.', '펩타이드 종류(실크·GHK-Cu 등)와 함량 표기를 확인하세요.', '리프팅이라는 이름은 즉각적인 시술 효과를 뜻하지 않습니다.', '60ml는 개봉 후 3개월 안에 쓰는 편이 좋습니다.'],
-      commissionNote: '17,300원 · 3% 기준 약 520원. 성분에디터 라인이 함께 팔립니다.',
       tags: ['펩타이드', '성분에디터', '리프팅', '대용량', '가성비'],
       pair: ['ng-tangle-peptaciol', 'ng-medicube-pdrn-peptide'],
       image: 'images/products/ng-sungbuneditor-silk-peptide.jpg',
@@ -1510,7 +1469,6 @@
       ],
       reasons: '찹쌀 추출물에 펩타이드를 더한 국내 브랜드 앰플입니다. 30ml 두 개 구성으로 3만 8천원대이며, 끈적임 있는 제형이라 건조한 계절에 보습막을 원하는 사람에게 맞습니다. 이름과 달리 자극적인 성분은 들어 있지 않습니다.',
       checkpoints: ['찹쌀 추출물 함량과 펩타이드 종류를 확인하세요. 표기가 없으면 비교가 어렵습니다.', '점도가 높아 여름·지성 피부에는 무거울 수 있습니다.', '2개 묶음은 개봉 후 3개월 안에 다 쓰기 어려울 수 있습니다.', '향이 있는 제형입니다. 향에 민감하면 확인하세요.'],
-      commissionNote: '38,900원 · 3% 기준 약 1,170원. 탱글공장 라인이 함께 팔립니다.',
       tags: ['펩타이드', '탱글공장', '찹쌀', '보습', '2개'],
       pair: ['ng-sungbuneditor-silk-peptide', 'ng-drg-black-snail-retinol'],
       image: 'images/products/ng-tangle-peptaciol.jpg',
@@ -1542,7 +1500,6 @@
       ],
       reasons: '장벽 케어 성분만 모은 크림입니다. 엑토인·판테놀·알란토인·베타인이 모두 진정·보습 쪽 성분이라, 레티놀·산 성분과 함께 쓰는 “받쳐주는 크림”으로 맞습니다. 50g에 1만 3천원대로 부담이 적습니다.',
       checkpoints: ['정가 4만원에서 1만 3천원대로 내려온 상태입니다. 정가 복귀 시 단가가 3배가 됩니다.', '일반 화장품입니다. 미백·주름 같은 기능성 인증은 없습니다.', '진정 크림이라 유분감이 있습니다. 지성 피부는 소량부터 쓰세요.', '향료·색소 첨가 여부를 전성분에서 확인하세요.'],
-      commissionNote: '13,500원 · 3% 기준 약 400원. 장벽 크림·앰플이 함께 팔립니다.',
       tags: ['엑토인', '장벽', '엘릭서랩', '크림', '진정'],
       pair: ['ng-layerlab-ectoin-cream', 'ng-cosdebaha-l3-retinol'],
       image: 'images/products/ng-elixirlab-ectoin-cream.jpg',
@@ -1574,7 +1531,6 @@
       ],
       reasons: '60ml 수분 크림에 엑토인을 넣은 구성입니다. 크림이 무겁지 않아 아침·여름에도 쓰기 좋고, 3만 2천원대는 수분 크림 중 중간 가격대입니다. 레티놀·산 성분을 쓰는 사람이 낮에 받쳐 쓰는 크림으로 맞습니다.',
       checkpoints: ['수분 크림이라 한겨울에는 유분 크림을 덧발라야 할 수 있습니다.', '엑토인 함량 표기가 없으면 다른 제품과 비교가 어렵습니다.', '블루 컬러는 색소일 수 있습니다. 민감하면 확인하세요.', '60ml는 개봉 후 6개월 안에 쓰는 편이 좋습니다.'],
-      commissionNote: '32,000원 · 3% 기준 약 960원. 레이어랩 라인이 함께 팔립니다.',
       tags: ['엑토인', '레이어랩', '수분크림', '진정', '60ml'],
       pair: ['ng-elixirlab-ectoin-cream', 'ng-newricle-biome-exosome'],
       image: 'images/products/ng-layerlab-ectoin-cream.jpg',
@@ -1606,7 +1562,6 @@
       ],
       reasons: '마이크로바이옴·엑소좀을 표기한 앰플 중 30ml 2만 2천원대로 가격이 낮습니다. 액상 타입이라 레이어링이 쉽고, 장벽 케어 라인에서 유산균 유래 성분을 시험해 보기에 맞습니다. 정가 4만 5천원에서 절반 이하로 내려온 상태입니다.',
       checkpoints: ['엑소좀은 원료 공급사·농도에 따라 차이가 큽니다. 표기를 확인하세요.', '유산균 유래 성분이라도 알레르기 반응이 있을 수 있습니다. 소량 테스트를 먼저 하세요.', '액상 앰플은 흘러내리기 쉬워 손바닥에 덜어 쓰세요.', '할인가 상품입니다. 정가 복귀 여부를 확인하세요.'],
-      commissionNote: '22,500원 · 3% 기준 약 680원. 뉴리클 라인이 함께 팔립니다.',
       tags: ['엑소좀', '마이크로바이옴', '뉴리클', '장벽', '앰플'],
       pair: ['ng-medioxyl-postbiotic', 'ng-layerlab-ectoin-cream'],
       image: 'images/products/ng-newricle-biome-exosome.jpg',
@@ -1638,7 +1593,6 @@
       ],
       reasons: '50ml에 1만 9천원대로 용량 대비 가격이 낮은 프로바이오틱스 세럼입니다. 짜면 거품이 생기는 버블 제형이라 흡수가 빠르고, 레드스팟(붉은 자국) 케어를 표방합니다. 장벽·톤 케어를 함께 원할 때 시도해 볼 만합니다.',
       checkpoints: ['“8.2%”가 어떤 성분의 함량인지 판매 페이지에서 확인하세요.', '버블 제형은 알코올·계면 성분이 들어 있을 수 있습니다. 건성·민감 피부는 소량부터 쓰세요.', '거품이 생기는 제형은 용기 안 압력으로 내용물이 남을 수 있습니다.', '붉은 자국 케어는 개인차가 큽니다. 단기 변화를 기대하지 마세요.'],
-      commissionNote: '19,060원 · 3% 기준 약 570원. 메디옥실 라인이 함께 팔립니다.',
       tags: ['프로바이오틱스', '메디옥실', '버블세럼', '장벽', '가성비'],
       pair: ['ng-newricle-biome-exosome', 'ng-bringgreen-glutathione'],
       image: 'images/products/ng-medioxyl-postbiotic.jpg',
@@ -1670,7 +1624,6 @@
       ],
       reasons: '함량을 숫자로 내건 제품입니다. 트라넥삼산 10%를 표기해 다른 제품과 비교가 되고, 30ml 세 개 묶음이라 3개월 이상 쓸 수 있습니다. 기미·잡티 케어 제품 중 함량 표기가 명확한 축입니다.',
       checkpoints: ['트라넥삼산 10%는 함량이 높은 편입니다. 처음에는 하루 1회부터 시작하세요.', '3개 묶음은 개봉 전 보관이 중요합니다. 서늘한 곳에 두세요.', '미백 기능성 인증 여부를 판매 페이지에서 확인하세요.', '자외선 차단을 함께 하지 않으면 톤 케어 효과를 보기 어렵습니다.'],
-      commissionNote: '30,610원 · 3% 기준 약 920원. 코스드바하 라인이 함께 팔립니다.',
       tags: ['트라넥삼산', 'TXA', '코스드바하', '잡티', '10%'],
       pair: ['ng-medicube-txa', 'ng-abib-glutathione'],
       image: 'images/products/ng-cosdebaha-tt-txa.jpg',
@@ -1702,7 +1655,6 @@
       ],
       reasons: '메디큐브 라인에서 트라넥삼산을 내건 톤 케어 세럼입니다. 나이아신아마이드가 함께 들어 있어 미백 기능성 원료 기준을 충족하는지 확인할 수 있고, 30ml에 2만 1천원대입니다. 녹차 기름종이가 함께 오는 기획입니다.',
       checkpoints: ['기름종이는 기획 구성입니다. 상시 포함인지 확인하세요.', '트라넥삼산 함량 표기가 있는지 확인하세요. 브랜드만으로는 비교가 어렵습니다.', '나이아신아마이드가 들어 있어 홍조 피부는 소량부터 시작하세요.', '낮 사용 시 자외선 차단을 함께 하세요.'],
-      commissionNote: '21,900원 · 3% 기준 약 660원. 메디큐브 톤케어 라인이 함께 팔립니다.',
       tags: ['트라넥삼산', '메디큐브', '톤케어', '나이아신아마이드', '세럼'],
       pair: ['ng-cosdebaha-tt-txa', 'ng-abib-glutathione'],
       image: 'images/products/ng-medicube-txa.jpg',
@@ -1734,7 +1686,6 @@
       ],
       reasons: '글루타치온을 리포좀으로 감쌌다는 표기를 내건 50ml 세럼입니다. 2만원대에 대용량이라 얼굴·목에 쓰기 좋고, 비타민C 유도체가 함께 들어 있습니다. 톤 케어를 처음 시작할 때 가격 부담이 적습니다.',
       checkpoints: ['글루타치온은 도포 시 안정성이 낮아 제형 기술이 중요합니다. 리포좀 표기 근거를 확인하세요.', '비타민C 유도체가 들어 있어 아침 사용 시 자외선 차단을 함께 하세요.', '글루타치온 특유의 냄새가 있을 수 있습니다.', '미백 기능성 인증 여부를 판매 페이지에서 확인하세요.'],
-      commissionNote: '20,900원 · 3% 기준 약 630원. 아비브 라인이 함께 팔립니다.',
       tags: ['글루타치온', '아비브', '리포좀', '잡티', '50ml'],
       pair: ['ng-bringgreen-glutathione', 'ng-medicube-txa'],
       image: 'images/products/ng-abib-glutathione.jpg',
@@ -1766,7 +1717,6 @@
       ],
       reasons: '1만 4천원대로 50ml 톤 케어 세럼을 쓰는 구성입니다. 레몬 추출물과 글루타치온을 함께 표기했고, 톤 조정을 내세운 제품 중 가격이 낮은 편입니다. 처음 톤 케어를 시작할 때 실패 부담이 적습니다.',
       checkpoints: ['레몬·비타민C 성분은 자극이 있을 수 있습니다. 민감 피부는 소량부터 쓰세요.', '향(레몬)이 강할 수 있습니다. 향에 민감하면 확인하세요.', '1만 4천원대는 할인가입니다. 정가 복귀 시 단가가 오릅니다.', '낮 사용 시 자외선 차단을 함께 하세요.'],
-      commissionNote: '14,410원 · 3% 기준 약 430원. 브링그린 라인이 함께 팔립니다.',
       tags: ['글루타치온', '브링그린', '레몬', '톤케어', '가성비'],
       pair: ['ng-abib-glutathione', 'ng-medicube-txa'],
       image: 'images/products/ng-bringgreen-glutathione.jpg',

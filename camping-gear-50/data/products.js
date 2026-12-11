@@ -1,7 +1,7 @@
 /* 캠핑·차박·아웃도어 기어 50 — 상품 데이터
  * 기준일: 2026-12-11 (국내 판매가 참고값)
  *
- * coupangUrl : 다음 단계에서 쿠팡 파트너스 수익 링크(link.coupang.com/a/…)로 교체합니다.
+ * coupangUrl : 다음 단계에서 쿠팡 파트너스 제휴 링크(link.coupang.com/a/…)로 교체합니다.
  *              지금은 'PENDING' 이고, app.js 가 searchQuery 로 쿠팡 검색 URL을 만들어 씁니다.
  * image      : 상품 실사진을 내려받기 전까지 쓰는 분류별 로컬 SVG 폴백입니다.
  *              다음 단계에서 images/{id}.jpg 로 바꾸면 카드·상세·가이드가 그대로 따라옵니다.
@@ -48,7 +48,6 @@
         '영하 10℃ 이하에서는 충전이 제한됩니다. 겨울 노지에서는 충전하지 말고 실내에서 충전해 가져가세요.',
         '해외 구매 제품은 보증 창구가 다릅니다. 국내 정품 보증 기간을 판매 페이지에서 확인하세요.'
       ],
-      commissionNote: '판매가 2,969,000원 3%% 기준 약 89,070원. 확장 배터리·태양광 패널이 함께 팔립니다.',
       tags: ['파워뱅크', '에코플로우', '델타 프로 3', '4kWh', 'LFP', '인덕션'],
       pair: ['ecoflow-400w-solar', 'ecoflow-smart-generator'],
       image: 'images/ecoflow-delta-pro-3.jpg',
@@ -85,7 +84,6 @@
         '영하 환경에서는 용량이 10~20% 줄어듭니다. 겨울에는 20% 여유를 두고 계산하세요.',
         'LFP와 NMC 모델이 이름이 비슷하게 팔립니다. 배터리 종류를 판매 페이지에서 확인하세요.'
       ],
-      commissionNote: '판매가 1,615,000원 3%% 기준 약 48,450원. 전용 가방·패널이 함께 팔립니다.',
       tags: ['파워뱅크', '잭커리', '2000 프로', '2kWh', 'LFP'],
       pair: ['bluetti-pv200', 'alpicool-fr35'],
       image: 'images/jackery-2000-pro.jpg',
@@ -122,7 +120,6 @@
         '영하 0℃ 이하 충전은 피하세요. 차량 안에 두고 충전하면 배터리 보호 회로가 작동합니다.',
         '확장 배터리는 같은 브랜드 전용입니다. 나중에 늘릴 계획이면 호환 모델을 확인하세요.'
       ],
-      commissionNote: '판매가 600,000원 3%% 기준 약 18,000원. 전용 케이스·패널이 함께 팔립니다.',
       tags: ['파워뱅크', '에코플로우', '리버 3 플러스', '768Wh', '1박'],
       pair: ['jackery-solar-saga-100', 'coleman-soft-cooler-28'],
       image: 'images/ecoflow-river-3-plus.jpg',
@@ -159,7 +156,6 @@
         '충전 중에는 통풍이 필요합니다. 텐트 안 밀폐된 곳에서 충전하지 마세요.',
         '구형 1000(리튬이온)과 v2(LFP)가 함께 유통됩니다. 배터리 종류를 확인하세요.'
       ],
-      commissionNote: '판매가 990,000원 3%% 기준 약 29,700원. 전용 가방이 함께 팔립니다.',
       tags: ['파워뱅크', '잭커리', '1000 v2', '1kWh', '전기밥솥'],
       pair: ['jackery-solar-saga-100', 'kovea-alpine-cookware'],
       image: 'images/jackery-1000-v2.jpg',
@@ -193,7 +189,6 @@
         '무게가 10kg를 넘습니다. 차량 적재 동선을 먼저 정하세요.' ,
         '겨울 영하에서는 충전이 제한됩니다. 실내에서 충전해 가져가세요.'
       ],
-      commissionNote: '판매가 1,037,900원 3%% 기준 약 31,137원.',
       tags: ['파워뱅크', '블루티', 'Elite 100 V2', '1kWh', 'LFP'],
       pair: ['bluetti-pv200', 'lumena-m5'],
       image: 'images/bluetti-eb70.jpg',
@@ -227,7 +222,6 @@
         'UPS 기능은 AC 콘센트에 꽂아 둘 때만 동작합니다.' ,
         '영하에서는 충전이 제한되니 실내에서 충전하세요.'
       ],
-      commissionNote: '판매가 349,000원 3%% 기준 약 10,470원.',
       tags: ['파워뱅크', '에코플로우', '리버 3', '소형', 'LFP'],
       pair: ['lumena-m5', 'snowpeak-mini-hozuki'],
       image: 'images/ecoflow-river-2.jpg',
@@ -261,7 +255,6 @@
         '패널 각도와 방향을 30분마다 맞춰야 출력이 나옵니다.' ,
         '파워뱅크의 솔라 입력 한도를 넘는 패널은 컨트롤러가 잘라냅니다.'
       ],
-      commissionNote: '판매가 296,670원 3%% 기준 약 8,900원.',
       tags: ['태양광', '패널', '블루티', 'PV120', '접이식'],
       pair: ['jackery-1000-v2', 'bluetti-eb70'],
       image: 'images/bluetti-pv200.jpg',
@@ -295,7 +288,6 @@
         '패널을 세워 각도를 맞출 수 있는지, 바람에 넘어지지 않는지 확인하세요.' ,
         '파워뱅크 솔라 입력 한도를 넘으면 컨트롤러가 잘라냅니다.'
       ],
-      commissionNote: '판매가 406,260원 3%% 기준 약 12,188원.',
       tags: ['태양광', '패널', '에코플로우', '160W', '접이식'],
       pair: ['ecoflow-delta-pro-3', 'ecoflow-smart-generator'],
       image: 'images/ecoflow-400w-solar.jpg',
@@ -332,7 +324,6 @@
         '패널 각도를 자주 조정해야 출력이 유지됩니다. 고정 설치용이 아닙니다.',
         'USB 직접 충전은 충전 중 패널이 가려지면 끊깁니다. 그늘을 피해 두세요.'
       ],
-      commissionNote: '판매가 358,240원 3%% 기준 약 10,747원.',
       tags: ['태양광', '잭커리', '솔라사가', '100W', '경량'],
       pair: ['ecoflow-river-3-plus', 'jackery-1000-v2'],
       image: 'images/jackery-solar-saga-100.jpg',
@@ -366,7 +357,6 @@
         '텐트 안·차 안에서 절대 사용하지 마세요.' ,
         'LPG 용기·호스 연결부는 비눗물로 누설을 확인하세요.'
       ],
-      commissionNote: '판매가 1,390,000원 3%% 기준 약 41,700원.',
       tags: ['발전기', '에코플로우', '이중연료', 'LPG', '비상전원'],
       pair: ['ecoflow-delta-pro-3', 'ecoflow-400w-solar'],
       image: 'images/ecoflow-smart-generator.jpg',
@@ -402,7 +392,6 @@
         '설치 인원이 2명 이상 필요합니다.' ,
         '비가 오면 타프와 텐트 사이로 물이 들어오지 않게 경사를 잡으세요.'
       ],
-      commissionNote: '판매가 456,900원 3%% 기준 약 13,707원.',
       tags: ['텐트', '스노우피크', '랜드네스트', '셸터', '타프'],
       pair: ['snowpeak-igt-frame', 'snowpeak-takibi'],
       image: 'images/snowpeak-landlock-m.jpg',
@@ -436,7 +425,6 @@
         '바닥이 없는 모델이라 우천 시 물이 들어옵니다.' ,
         '폴대를 먼저 세우고 마지막에 팩을 박으세요.'
       ],
-      commissionNote: '판매가 89,510원 3%% 기준 약 2,685원.',
       tags: ['쉘터', '콜맨', '스크린', '그늘막', '4인'],
       pair: ['coleman-shield-tarp', 'coleman-outdoor-chair'],
       image: 'images/coleman-tough-screen-4p.jpg',
@@ -473,7 +461,6 @@
         '겨울에는 단열이 거의 없습니다. 동계용으로는 매트와 침낭 사양을 올려야 합니다.',
         '해외 직구 구성이 많아 폴대·펙 그램 누락을 받는 경우가 있습니다. 개봉 후 구성품을 확인하세요.'
       ],
-      commissionNote: '판매가 88,900원 3%% 기준 약 2,667원.',
       tags: ['텐트', '네이처하이크', '클라우드 업', '백패킹', '경량'],
       pair: ['icamping-air-mat', 'coleman-brentwood-sleeping-bag'],
       image: 'images/naturehike-cloud-up-2.jpg',
@@ -507,7 +494,6 @@
         '바람이 강한 날은 가이 로프를 모두 치세요.' ,
         '여름에는 내부 온도가 크게 올라갑니다. 그늘막·환기를 함께 준비하세요.'
       ],
-      commissionNote: '판매가 509,900원 3%% 기준 약 15,297원.',
       tags: ['에어텐트', '마운틴하이커', '13.6', '가족텐트', '원터치'],
       pair: ['camp365-cot', 'claymore-3-lantern'],
       image: 'images/naturehike-village-13.jpg',
@@ -541,7 +527,6 @@
         '바닥면과 지면 사이에 물이 고이지 않게 배수 경사를 잡으세요.' ,
         '전동 펌프를 쓰면 혼자서도 10분 안에 세울 수 있습니다.'
       ],
-      commissionNote: '판매가 699,000원 3%% 기준 약 20,970원.',
       tags: ['에어텐트', '로티캠프', '힐하우스', '3인', '4인'],
       pair: ['naturehike-village-13', 'alpicool-fr35'],
       image: 'images/roticamper-air-6.jpg',
@@ -575,7 +560,6 @@
         '도킹 부분은 고무·벨크로로 틈을 막아야 벌레가 들어오지 않습니다.' ,
         '원터치라도 팩과 가이 로프는 반드시 치세요.'
       ],
-      commissionNote: '판매가 649,000원 3%% 기준 약 19,470원.',
       tags: ['차박', '도킹텐트', '아이두젠', '반타곤', '쉘터'],
       pair: ['icamping-dc-heat-mat', 'alpicool-fr35'],
       image: 'images/icamping-sportage-docking.jpg',
@@ -609,7 +593,6 @@
         '차량 배기가 텐트 안으로 들어오지 않게 시동은 끄세요.' ,
         '도킹 면의 벨크로·자석 상태를 사용 전에 점검하세요.'
       ],
-      commissionNote: '판매가 517,000원 3%% 기준 약 15,510원.',
       tags: ['차박', '도킹텐트', '아케인워리어', '4인', '사이드'],
       pair: ['camp365-ptc-heater', 'alpicool-fr35'],
       image: 'images/camp365-carnival-docking.jpg',
@@ -643,7 +626,6 @@
         '바람이 부는 날은 가이 로프를 2개 이상 추가하세요.' ,
         '장마철에는 타프 위에 물이 고이지 않게 한쪽을 낮게 치세요.'
       ],
-      commissionNote: '판매가 229,960원 3%% 기준 약 6,899원.',
       tags: ['타프', '콜맨', '헥사', '그늘막', 'MDX'],
       pair: ['coleman-tough-screen-4p', 'camp365-roll-table'],
       image: 'images/coleman-shield-tarp.jpg',
@@ -677,7 +659,6 @@
         '폴대·팩 구성 여부를 확인하세요.' ,
         '강풍에서는 타프를 낮게 치고 로프를 늘리세요.'
       ],
-      commissionNote: '판매가 196,000원 3%% 기준 약 5,880원.',
       tags: ['타프', '카즈미', '헥사', '와일드필드', '그늘막'],
       pair: ['coleman-shield-tarp', 'camp365-ptc-heater'],
       image: 'images/kazmi-hexa-tarp.jpg',
@@ -711,7 +692,6 @@
         '바닥의 날카로운 돌·가지에 펑크가 납니다. 그라운드시트를 까세요.' ,
         '여름에는 과충전하면 터질 수 있으니 8~9부만 넣으세요.'
       ],
-      commissionNote: '판매가 188,000원 3%% 기준 약 5,640원.',
       tags: ['에어매트', '폴라리스캠프', '펌피10', '자충', '2인'],
       pair: ['icamping-sportage-docking', 'alpaca-camping-blanket'],
       image: 'images/icamping-air-mat.jpg',
@@ -750,7 +730,6 @@
         '경량 모델은 등받이가 짧아 장시간 앉아 있으면 허리가 불편합니다.',
         '프레임 조인트에 모래가 들어가면 뻑뻑해집니다. 사용 후 털어서 보관하세요.'
       ],
-      commissionNote: '판매가 87,990원 3%% 기준 약 2,640원.',
       tags: ['체어', '헬리녹스', '체어원', '경량', '백패킹'],
       pair: ['helinox-table-one', 'naturehike-cloud-up-2'],
       image: 'images/helinox-chair-one.jpg',
@@ -784,7 +763,6 @@
         '등받이 각도를 세우면 무게 중심이 뒤로 갑니다. 평지에 두세요.' ,
         '경량이라 100kg 이상 체중은 권장하지 않습니다.'
       ],
-      commissionNote: '판매가 26,530원 3%% 기준 약 796원.',
       tags: ['체어', 'VELORA', '접이식', '등받이조절', '2개'],
       pair: ['karma-multi-table', 'camp365-cot'],
       image: 'images/mobiltech-zero-chair.jpg',
@@ -818,7 +796,6 @@
         '스틸 프레임이라 가볍지만 녹이 슬 수 있습니다. 사용 후 말리세요.' ,
         '모래·자갈 위에서는 다리가 파고듭니다.'
       ],
-      commissionNote: '판매가 29,900원 3%% 기준 약 897원.',
       tags: ['체어', '로우체어', '원스위크라이프', '백패킹', '경량'],
       pair: ['snowpeak-takibi', 'snowpeak-igt-frame'],
       image: 'images/snowpeak-low-chair.jpg',
@@ -852,7 +829,6 @@
         '접이식 특성상 오래 쓰면 힌지가 헐거워집니다.' ,
         '체중 한도를 확인하고 무리하게 앉지 마세요.'
       ],
-      commissionNote: '판매가 46,680원 3%% 기준 약 1,400원. 여러 개가 함께 팔리는 구성이 많습니다.',
       tags: ['체어', '콜맨', '힐링아시아', '접이식', '올리브'],
       pair: ['coleman-shield-tarp', 'camp365-roll-table'],
       image: 'images/coleman-outdoor-chair.jpg',
@@ -886,7 +862,6 @@
         '다리에 잠금 장치가 있는지 확인하고 반드시 잠그세요.' ,
         '경사진 바닥에서는 흔들립니다.'
       ],
-      commissionNote: '판매가 159,000원 3%% 기준 약 4,770원.',
       tags: ['테이블', '어반콘크리트', '찹테이블', '경량', '접이식'],
       pair: ['helinox-chair-one', 'snowpeak-gigapower-stove'],
       image: 'images/helinox-table-one.jpg',
@@ -920,7 +895,6 @@
         '버너를 얹으면 상판이 뜨거워집니다. 방열 매트를 쓰세요.' ,
         '다리 높이를 맞춰 수평을 잡으세요.'
       ],
-      commissionNote: '판매가 189,900원 3%% 기준 약 5,697원. 유닛·버너가 함께 팔리면 수익이 커집니다.',
       tags: ['테이블', 'IGT', '원스위크라이프', '접이식', '조리대'],
       pair: ['snowpeak-gigapower-stove', 'snowpeak-landlock-m'],
       image: 'images/snowpeak-igt-frame.jpg',
@@ -954,7 +928,6 @@
         '다리를 높이면 흔들림이 커집니다. 무거운 것은 낮게 쓸 때 올리세요.' ,
         '조립 순서를 지키지 않으면 상판이 걸립니다.'
       ],
-      commissionNote: '판매가 41,790원 3%% 기준 약 1,254원.',
       tags: ['테이블', '캠프365', '롤테이블', '2단', '접이식'],
       pair: ['coleman-outdoor-chair', 'coleman-shield-tarp'],
       image: 'images/camp365-roll-table.jpg',
@@ -988,7 +961,6 @@
         '우드 상판은 물에 젖으면 변형됩니다. 젖으면 바로 닦으세요.' ,
         '뜨거운 그릴을 바로 올리지 마세요.'
       ],
-      commissionNote: '판매가 34,800원 3%% 기준 약 1,044원.',
       tags: ['테이블', '캠핑힐스', '높이조절', '우드', '접이식'],
       pair: ['mobiltech-zero-chair', 'coleman-soft-cooler-28'],
       image: 'images/karma-multi-table.jpg',
@@ -1022,7 +994,6 @@
         '바닥이 고르지 않으면 다리가 뜹니다.' ,
         '오래 쓰면 천이 늘어납니다. 여분 천이 있는지 확인하세요.'
       ],
-      commissionNote: '판매가 86,000원 3%% 기준 약 2,580원.',
       tags: ['야전침대', 'UNIFIRE', '접이식', '1인', '경량'],
       pair: ['naturehike-village-13', 'alpaca-camping-blanket'],
       image: 'images/camp365-cot.jpg',
@@ -1056,7 +1027,6 @@
         '다리 잠금이 풀리지 않았는지 매번 확인하세요.' ,
         '차 안에 깔 때는 시트 높이와 간섭을 확인하세요.'
       ],
-      commissionNote: '판매가 78,900원 3%% 기준 약 2,367원.',
       tags: ['야전침대', '루체르', '접이식', '차박', '1인'],
       pair: ['icamping-air-mat', 'camp365-ptc-heater'],
       image: 'images/gps-cocoon-cot.jpg',
@@ -1092,7 +1062,6 @@
         '받침대 아래에 불연 매트를 깔아 지면 손상을 막으세요.' ,
         '사용 후 완전히 식은 뒤 재를 버리세요.'
       ],
-      commissionNote: '판매가 299,000원 3%% 기준 약 8,970원. 그릴·재받이가 함께 팔립니다.',
       tags: ['화로대', '카나모', '장작', '숯불', '쿠킹'],
       pair: ['snowpeak-low-chair', 'snowpeak-igt-frame'],
       image: 'images/snowpeak-takibi.jpg',
@@ -1126,7 +1095,6 @@
         '화로대 아래에 불연 매트를 깔아 잔디·데크 손상을 막으세요.' ,
         '사용 후 재가 완전히 식었는지 확인하고 버리세요.'
       ],
-      commissionNote: '판매가 200,000원 3%% 기준 약 6,000원.',
       tags: ['화로대', '콜맨', '스틸', '장작', '바비큐'],
       pair: ['coleman-outdoor-chair', 'igloo-latitude-52'],
       image: 'images/coleman-steel-firepit.jpg',
@@ -1160,7 +1128,6 @@
         '바람막이 없이 쓰면 화력이 절반으로 떨어집니다.' ,
         '사용 후 카트리지를 분리해 보관하세요.'
       ],
-      commissionNote: '판매가 75,240원 3%% 기준 약 2,257원.',
       tags: ['버너', '스노우피크', '컴팩트', '싱글', '가스'],
       pair: ['helinox-table-one', 'kovea-alpine-cookware'],
       image: 'images/snowpeak-gigapower-stove.jpg',
@@ -1194,7 +1161,6 @@
         '실외에서만 사용하고, 텐트 안에서는 절대 켜지 마세요.' ,
         '호스 연결부는 비눗물로 누설을 확인하세요.'
       ],
-      commissionNote: '판매가 331,400원 3%% 기준 약 9,942원. 가스 용기·호스가 함께 팔립니다.',
       tags: ['버너', '콜맨', '프로판', '2버너', '스토브'],
       pair: ['coleman-steel-firepit', 'kovea-alpine-cookware'],
       image: 'images/coleman-propane-2burner.jpg',
@@ -1228,7 +1194,6 @@
         '바람이 부는 날은 바람막이를 세우세요.' ,
         '사용 후 버너 헤드의 그을음을 닦으세요.'
       ],
-      commissionNote: '판매가 77,510원 3%% 기준 약 2,325원.',
       tags: ['버너', '코베아', '알파인포트', '싱글', '가스'],
       pair: ['kovea-alpine-cookware', 'karma-multi-table'],
       image: 'images/kovea-stainless-burner.jpg',
@@ -1262,7 +1227,6 @@
         '배수구를 잠그지 않으면 물이 샙니다.' ,
         '차량 적재 시 뚜껑이 열리지 않게 고정하세요.'
       ],
-      commissionNote: '판매가 220,310원 3%% 기준 약 6,609원.',
       tags: ['쿨러', '이글루', '레거시', '51L', '하드쿨러'],
       pair: ['coleman-steel-firepit', 'camp365-roll-table'],
       image: 'images/igloo-latitude-52.jpg',
@@ -1296,7 +1260,6 @@
         '바퀴에 흙이 끼면 잘 굴러가지 않습니다.' ,
         '뚜껑 지퍼에 물이 고이면 냄새가 납니다. 사용 후 말리세요.'
       ],
-      commissionNote: '판매가 57,720원 3%% 기준 약 1,732원.',
       tags: ['쿨러', '콜맨', '소프트쿨러', '바퀴', '42캔'],
       pair: ['karma-multi-table', 'coleman-outdoor-chair'],
       image: 'images/coleman-soft-cooler-28.jpg',
@@ -1330,7 +1293,6 @@
         '환기 자리를 비워두지 않으면 과열로 꺼집니다.' ,
         '차량 시동을 끄면 12V 배터리가 방전될 수 있습니다.'
       ],
-      commissionNote: '판매가 289,660원 3%% 기준 약 8,690원.',
       tags: ['냉장고', '알피쿨', 'Xpro35', '컴프레서', '차박'],
       pair: ['jackery-2000-pro', 'icamping-sportage-docking'],
       image: 'images/alpicool-fr35.jpg',
@@ -1364,7 +1326,6 @@
         '가스 버너에 올릴 때 손잡이가 뜨거워집니다. 장갑을 쓰세요.' ,
         '세트 구성(뚜껑·프라이팬)을 확인하세요.'
       ],
-      commissionNote: '판매가 45,500원 3%% 기준 약 1,365원.',
       tags: ['코펠', '코베아', '쿡웨어', '2인', '3인'],
       pair: ['kovea-stainless-burner', 'snowpeak-gigapower-stove'],
       image: 'images/kovea-alpine-cookware.jpg',
@@ -1398,7 +1359,6 @@
         '기름받이가 제대로 끼워졌는지 확인하세요.' ,
         '사용 후 상판 코팅을 긁지 않게 부드러운 수세미로 닦으세요.'
       ],
-      commissionNote: '판매가 148,000원 3%% 기준 약 4,440원.',
       tags: ['그릴', '코베아', '부루스타', '구이바다', '가스'],
       pair: ['coleman-propane-2burner', 'karma-multi-table'],
       image: 'images/gps-multi-grill.jpg',
@@ -1435,7 +1395,6 @@
         '충전식이라 장박에서는 보조배터리로 충전하세요.' ,
         '습기 찬 텐트 안에서 충전하지 마세요.'
       ],
-      commissionNote: '판매가 100,490원 3%% 기준 약 3,015원.',
       tags: ['랜턴', '크레모아', '네오10', '3페이스', '충전식'],
       pair: ['lumena-m5', 'snowpeak-mini-hozuki'],
       image: 'images/claymore-3-lantern.jpg',
@@ -1469,7 +1428,6 @@
         '충전 단자가 방수되지 않으니 습기에 주의하세요.' ,
         '색온도 모드는 제품별로 다릅니다.'
       ],
-      commissionNote: '판매가 68,500원 3%% 기준 약 2,055원.',
       tags: ['랜턴', '크레모아', '셀레네', '무드', '충전식'],
       pair: ['claymore-3-lantern', 'ecoflow-river-2'],
       image: 'images/lumena-m5.jpg',
@@ -1503,7 +1461,6 @@
         '배터리를 장기 보관하면 누액될 수 있습니다.' ,
         '물에 젖으면 유리에 물이 고입니다.'
       ],
-      commissionNote: '판매가 26,100원 3%% 기준 약 783원.',
       tags: ['랜턴', '스노우피크', '호즈키', '앰비언트', '소형'],
       pair: ['snowpeak-low-chair', 'snowpeak-takibi'],
       image: 'images/snowpeak-mini-hozuki.jpg',
@@ -1537,7 +1494,6 @@
         '일산화탄소 경보기를 함께 두세요.' ,
         '카트리지가 뜨거워지므로 교체 시 식힌 뒤 하세요.'
       ],
-      commissionNote: '판매가 75,000원 3%% 기준 약 2,250원. 카트리지가 함께 팔립니다.',
       tags: ['난로', '코베아', '큐빅히터', '가스', '캠핑난방'],
       pair: ['camp365-ptc-heater', 'alpaca-camping-blanket'],
       image: 'images/kovea-gas-heater.jpg',
@@ -1571,7 +1527,6 @@
         '가연물과 50cm 이상 거리를 두세요.' ,
         '장시간 켜 두면 실내가 건조해집니다.'
       ],
-      commissionNote: '판매가 74,000원 3%% 기준 약 2,220원.',
       tags: ['온풍기', '루메나', 'PTC', '전기난방', '캠핑'],
       pair: ['camp365-carnival-docking', 'icamping-dc-heat-mat'],
       image: 'images/camp365-ptc-heater.jpg',
@@ -1605,7 +1560,6 @@
         '세탁은 드라이클리닝이나 전용 세제로 하세요.' ,
         '보관은 압축하지 말고 통풍되는 곳에 두세요.'
       ],
-      commissionNote: '판매가 89,000원 3%% 기준 약 2,670원.',
       tags: ['이불', '돌핀', '구스', '사각', '침낭겸용'],
       pair: ['icamping-dc-heat-mat', 'coleman-brentwood-sleeping-bag'],
       image: 'images/alpaca-camping-blanket.jpg',
@@ -1639,7 +1593,6 @@
         '거위털은 습기에 약합니다. 텐트 결로를 피하세요.' ,
         '보관은 압축하지 말고 큰 봉투에 넣으세요.'
       ],
-      commissionNote: '판매가 89,000원 3%% 기준 약 2,670원.',
       tags: ['침낭', '윤사장', '구스', '사각', '국내생산'],
       pair: ['alpaca-camping-blanket', 'camp365-cot'],
       image: 'images/coleman-brentwood-sleeping-bag.jpg',
@@ -1673,7 +1626,6 @@
         '접어서 보관할 때 발열선이 꺾이지 않게 하세요.' ,
         '과열 방지 타이머가 있는지 확인하세요.'
       ],
-      commissionNote: '판매가 91,810원 3%% 기준 약 2,754원.',
       tags: ['전기매트', '차박', '12V', '2인', '온열'],
       pair: ['ecoflow-river-3-plus', 'icamping-sportage-docking'],
       image: 'images/icamping-dc-heat-mat.jpg',
@@ -1707,7 +1659,6 @@
         '상판 위에 뜨거운 것을 바로 올리지 마세요.' ,
         '접이식 힌지에 흙이 끼면 접히지 않습니다.'
       ],
-      commissionNote: '판매가 49,000원 3%% 기준 약 1,470원.',
       tags: ['수납', '폴딩박스', '50L', '우드상판', '접이식'],
       pair: ['karma-wagon', 'camp365-roll-table'],
       image: 'images/karma-folding-box.jpg',
@@ -1741,7 +1692,6 @@
         '경사에 세워 둘 때 반드시 브레이크를 잠그세요.' ,
         '바퀴에 흙이 끼면 분리해 씻으세요.'
       ],
-      commissionNote: '판매가 117,650원 3%% 기준 약 3,530원.',
       tags: ['웨건', '안델센', 'V3울트라', '광폭', '접이식'],
       pair: ['karma-folding-box', 'igloo-latitude-52'],
       image: 'images/karma-wagon.jpg',

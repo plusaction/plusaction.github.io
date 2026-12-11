@@ -1,4 +1,14 @@
 User-agent: *
-Allow: /
+Allow:
 
+Sitemap: https://plusaction.github.io/sitemap.xml
 Sitemap: https://plusaction.github.io/desk-setup-30/sitemap.xml
+Sitemap: https://plusaction.github.io/beauty-health-30/sitemap.xml
+Sitemap: https://plusaction.github.io/season-home-30/sitemap.xml
+Sitemap: https://plusaction.github.io/living-appliance-30/sitemap.xml
+Sitemap: https://plusaction.github.io/home-cafe-30/sitemap.xml
+Sitemap: https://plusaction.github.io/japan-shorts-30/sitemap.xml
+Sitemap: https://plusaction.github.io/nextgen-beauty-30/sitemap.xml
+Sitemap: https://plusaction.github.io/car-gear-50/sitemap.xml
+Sitemap: https://plusaction.github.io/pet-premium-50/sitemap.xml
+Sitemap: https://plusaction.github.io/camping-gear-50/sitemap.xml

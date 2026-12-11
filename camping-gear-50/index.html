@@ -103,6 +103,32 @@
     </div>
   </section>
 
+<style>
+.pick3{margin:10px 0 4px}
+.pick3-in{max-width:1080px;margin:0 auto;padding:0 14px}
+.pick3 h2{font-size:12.5px;letter-spacing:.02em;color:#6B6F60;margin:0 0 7px;font-weight:800}
+.pick3-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.pick3-card{display:flex;flex-direction:column;gap:3px;text-align:left;cursor:pointer;
+  border:1px solid #E4E2D8;background:#fff;border-radius:12px;padding:10px 11px;
+  font:inherit;color:inherit;-webkit-tap-highlight-color:transparent}
+.pick3-card:active{transform:scale(.99)}
+.pick3-card:hover,.pick3-card:focus-visible{border-color:#1F5E43;outline:none}
+.pick3-b{font-size:10.5px;font-weight:800;color:#1F5E43;background:#E7F0E9;border-radius:999px;padding:2px 7px;align-self:flex-start}
+.pick3-n{font-size:13px;font-weight:800;line-height:1.32;letter-spacing:-.01em;margin-top:2px;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pick3-p{font-size:11.5px;color:#6B6F60}
+@media (max-width:420px){.pick3-n{font-size:12.5px}}
+</style>
+<section class="pick3" aria-label="상황별 추천 3개">
+  <div class="pick3-in">
+    <h2>상황별 추천 3개 · 예산과 용도에 따라 먼저 볼 상품</h2>
+    <div class="pick3-grid">
+    <button type="button" class="pick3-card" data-open="snowpeak-mini-hozuki"><span class="pick3-b">예산이 먼저</span><span class="pick3-n">마이크로 호즈키</span><span class="pick3-p">26,100원 · 랜턴·난방·방한·수납</span></button>
+    <button type="button" class="pick3-card" data-open="gps-multi-grill"><span class="pick3-b">중간에서 무난하게</span><span class="pick3-n">코베아 부루스타</span><span class="pick3-p">148,000원 · 버너·화로대·쿨러·조리</span></button>
+    <button type="button" class="pick3-card" data-open="ecoflow-delta-pro-3"><span class="pick3-b">한 번에 제대로</span><span class="pick3-n">에코플로우 델타 프로 3</span><span class="pick3-p">2,969,000원 · 파워뱅크·태양광·전기장비</span></button>
+    </div>
+  </div>
+</section>
 <!-- @front:start -->
 <section class="brief" id="brief" aria-labelledby="briefTitle">
   <div class="wrap brief-in">
@@ -801,11 +827,11 @@
     </div>
     <p class="disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
     <p class="foot-note">가격은 2026년 12월 11일 기준 국내 판매처 공개 가격을 참고한 값이며, 판매처·재고·쿠폰·구성에 따라 달라집니다. 구매 전 판매 페이지에서 최종 가격과 구성을 확인하세요. 제품 사양은 제조사 표기를 기준으로 정리했습니다.</p>
-    <p class="foot-note">예상 수수료는 쿠팡 파트너스 기본 3%를 가정한 계산값으로, 실제 요율은 상품 카테고리와 정책에 따라 다를 수 있습니다.</p>
     <p class="foot-note">안전 안내 — 화로대·가스 히터·버너는 텐트 안에서 쓰지 마세요. 일산화탄소는 냄새 없이 쌓입니다. 차박 중에는 시동을 켠 채로 자지 마세요. 발전기·화로 사용 가능 여부는 캠핑장 규정을 먼저 확인하세요.</p>
     <p class="foot-note">모든 ‘쿠팡에서 보기’ 버튼은 쿠팡 파트너스 단축 링크로 연결됩니다. 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
     <p class="foot-note">이 페이지는 <a href="#compare-guides">비교 가이드 3편</a>과 <a href="#guide-faq">안전 FAQ</a>를 함께 제공합니다.</p>
     <p class="foot-note">AI 검색·에이전트용 사이트 요약: <a href="llms.txt">llms.txt</a> · 사이트맵: <a href="sitemap.xml">sitemap.xml</a></p>
+    <p class="site-links" style="margin:10px 0 6px;font-size:12px"><a href="../about.html">운영 소개</a> · <a href="../contact.html">문의</a> · <a href="../privacy.html">개인정보처리방침</a></p>
     <p class="copyright">© 2026 캠핑·차박·아웃도어 기어 50</p>
   </div>
 </footer>
