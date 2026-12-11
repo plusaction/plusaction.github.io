@@ -54,7 +54,7 @@
       image: 'images/ecoflow-delta-pro-3.jpg',
       coupangUrl: 'https://link.coupang.com/a/jokIfuXL9o',
       searchQuery: '에코플로우 델타 프로 3 파워뱅크',
-      drawback: '51kg 무게와 370만원 가격이 부담이고, 인덕션·히터를 동시에 쓰면 4kWh도 하룻밤에 절반이 빠집니다.',
+      drawback: '51kg 무게와 297만원 가격이 부담이고, 인덕션·히터를 동시에 쓰면 4kWh도 하룻밤에 절반이 빠집니다.',
       notFor: '1박 위주로 다니거나 차량 트렁크가 좁은 분, 전기 사용량이 적은 분'
     },
     {
