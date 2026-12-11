@@ -82,6 +82,8 @@
   </div>
 </section>
 
+<script>/* 상황별 추천 카드 → 상품 상세 */(function(){document.addEventListener("click",function(e){var el=e.target&&e.target.closest?e.target.closest(".pick3-card"):null;if(!el)return;var id=el.getAttribute("data-open")||el.getAttribute("data-detail");if(!id)return;e.preventDefault();location.hash="#p="+encodeURIComponent(id);},true);})();</script>
+
   <section class="brief" id="brief">
     <div class="wrap">
       <p class="brief-who">내 차에 바로 쓰는 차량용품만 골라 비교하는 페이지 (생활가전·캠핑·튜닝 제외)</p>
