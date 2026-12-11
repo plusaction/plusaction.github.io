@@ -42,7 +42,7 @@
     return '<article class="card" data-card="' + p.id + '">' +
       '<div class="ph"><a href="#p=' + p.id + '" aria-label="' + esc(p.short) + '">' +
       '<img src="' + p.image + '" alt="' + esc(p.short) + '" loading="lazy" width="492" height="492"></a>' +
-      '<span class="badge">' + esc(catName(p.cat).split('·')[0]) + '</span></div>' +
+      '<span class="badge">' + esc((p.keywords && p.keywords[0]) || catName(p.cat)) + '</span></div>' +
       '<div class="body">' +
       '<a class="name" href="#p=' + p.id + '">' + esc(p.short) + '</a>' +
       '<span class="sum">' + esc(p.summary) + '</span>' +
