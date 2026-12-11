@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="유모차·이동 일러스트">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#eef2f2"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".2" cy="0" r=".85">
+      <stop offset="0" stop-color="rgba(63,95,138,.13)"/>
+      <stop offset="1" stop-color="rgba(63,95,138,.13)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <rect width="400" height="300" fill="url(#glow)"/>
+  <circle cx="336" cy="246" r="96" fill="rgba(63,95,138,.13)"/>
+  <circle cx="56" cy="54" r="34" fill="rgba(63,95,138,.13)" opacity=".55"/>
+  <g transform="translate(200 146) scale(7.2) translate(-12 -12)" fill="none" stroke="#3f5f8a" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" opacity=".92">
+    <path d="M3 5.2h2.6l2.6 9h8.2 M9 5.6h7.2l2 5.2 M7.6 18a2 2 0 1 0 0 .01 M17 18a2 2 0 1 0 0 .01"/>
+  </g>
+  <text x="26" y="274" font-family="Noto Sans CJK KR, Apple SD Gothic Neo, sans-serif" font-size="12" letter-spacing="2.4" fill="#3f5f8a" opacity=".5">PET PREMIUM</text>
+</svg>
