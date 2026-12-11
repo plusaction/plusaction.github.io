@@ -1,21 +1,10 @@
-# 쇼츠 일본 주방·홈 30선
-> 쇼츠·릴스에서 반복해 본 일본 주방·홈 아이템 30가지를 실제 쿠팡 판매가와 사진으로 정리한 큐레이션. 가격 기준 2026-12-11, 5개 분류 각 6개, 세트 6가지, 비교 가이드 5편.
+# 쇼츠 일본 주방·홈 50선
+> 쇼츠·릴스에서 반복해 본 일본 주방·홈 아이템 30가지를 실제 쿠팡 판매가와 사진으로 정리한 큐레이션. 가격 기준 2026-12-11, 5개 분류 각 10개, 세트 6가지, 비교 가이드 5편.
 
 - 사이트: https://plusaction.github.io/japan-shorts-30/
-- 상품 수: 30개 / 가격 범위 7,800원~114,000원 / 합계 1,001,000원
-- 링크: 쿠팡 파트너스(AF8029035) 상품 단축 링크 30개(전 상품 개별 상품 페이지).
+- 상품 수: 50개 / 가격 범위 7,800원~151,190원 / 합계 1,784,390원
+- 링크: 쿠팡 파트너스(AF8029035) 상품 단축 링크 50개(전 상품 개별 상품 페이지).
 - 가격·재고는 쿠팡 쿠폰과 재고에 따라 달라집니다. 매일 아침 점검에서 갱신합니다.
-
-## 이 사이트의 범위와 선정 기준
-
-- 범위: 쇼츠·릴스 화제 일본 주방·수납템 중 실사용 기준 검증 품목 비교
-- 내용: 쇼츠에서 반복해 본 일본 주방·수납·생활 아이템 30개를 실사용 조건(치수·부착·관리)과 실제 판매가로 비교하는 참고 페이지입니다.
-- 쇼츠에서 반복 노출된 품목 중 국내에서 실제 구매 가능한 것만 골랐습니다.
-- 실판매가 기준 — 로켓직구·국내배송 여부와 배송 기간을 구분했습니다.
-- 치수·부착 방식·소모품이 다른 6개를 같은 분류에 묶어 비교합니다.
-- 상품마다 아쉬운 점과 비추천 대상을 적었습니다. 광고비를 받고 순위를 정하지 않았습니다.
-- 확인 방법: 가격·재고는 2026-12-11에 쿠팡 파트너스 상품 페이지에서 확인했고, 매일 아침 단축 링크 30개 상태와 판매가를 다시 점검합니다. 유행 품목은 주 1회 새로 살펴 교체합니다.
-- 표기: 상품마다 선정 이유와 함께 아쉬운 점·비추천 대상을 적었습니다. 과장·단정 표현은 쓰지 않습니다.
 
 ## 분류
 - 주방 수납·정리: 싱크대 위·아래, 냉장고 안까지
@@ -39,34 +28,54 @@
 - 이와키 내열유리 7개 세트 vs 3P 세트: https://plusaction.github.io/japan-shorts-30/guides/iwaki-set-comparison.html
 - 시모무라 채칼 4종 세트 vs 무채칼: https://plusaction.github.io/japan-shorts-30/guides/shimomura-slicer-vs-mujin.html
 
-## 30선 요약 (가격 내림차순)
+## 50선 요약 (가격 내림차순)
+- 니코트 4인 홈세트 25p — 151,190원 · 4인 가구 한 상 차림을 한 번에 · https://plusaction.github.io/japan-shorts-30/#p=jp-nikot-4in-home25p
+- 파커 아사히 고무 도마 LL — 129,500원 · 일본 식당에서 쓰는 항균 고무 도마 · https://plusaction.github.io/japan-shorts-30/#p=jp-asahimusen-board-ll
 - 야마자키 슬림2단 식기건조대 — 114,000원 · 싱크대 옆 좁은 틈에 접시 12장 · https://plusaction.github.io/japan-shorts-30/#p=yamazaki-tower-dish-rack
 - 하세가와 소프트 도마 — 85,900원 · 칼날이 덜 죽고 물이 스며들지 않는 도마 · https://plusaction.github.io/japan-shorts-30/#p=hasegawa-cutting-board
+- 시모무라 류지 셰프나이프 — 78,830원 · 일본 셰프용 올스텐 우도(규토) · https://plusaction.github.io/japan-shorts-30/#p=jp-shimomura-chef-knife
 - 이와키 어반 클리어팩 — 66,230원 · 그라탕 접시까지 되는 7개 세트 · https://plusaction.github.io/japan-shorts-30/#p=iwaki-urban7
 - 요시카와 튀김냄비 20cm — 56,900원 · 기름 600ml로 튀기는 전용 냄비 · https://plusaction.github.io/japan-shorts-30/#p=yoshikawa-tempura-pot
+- 니코트 2인 홈세트 10p — 56,150원 · 밥그릇부터 앞접시까지 2인 기본 구성 · https://plusaction.github.io/japan-shorts-30/#p=jp-nikot-2in-home10p
 - 야마자키 클리너 툴 오거나이저 — 51,800원 · 청소도구를 한 통에 세워 보관 · https://plusaction.github.io/japan-shorts-30/#p=yamazaki-cleaner-organizer
+- 이와노 반달 도마 D형 — 49,500원 · 반달형 고무 도마, 싱크대에 세워 보관 · https://plusaction.github.io/japan-shorts-30/#p=jp-iwano-elastomer-board
 - 이와키 팩&레인지 3종 — 46,900원 · 200ml 4개 + 500ml 2개 + 1.2L · https://plusaction.github.io/japan-shorts-30/#p=iwaki-pack3
 - 이와키 내열유리 7개 세트 — 45,620원 · 반찬·국·소분까지 한 번에 · https://plusaction.github.io/japan-shorts-30/#p=iwaki-7set
 - 야마자키 자석 우산꽂이 — 41,290원 · 현관 철제 문에 붙이는 우산꽂이 · https://plusaction.github.io/japan-shorts-30/#p=yamazaki-umbrella-stand
 - 야마자키 세로형 티슈케이스 — 40,900원 · 각티슈를 세워 두는 스틸 케이스 · https://plusaction.github.io/japan-shorts-30/#p=yamazaki-tissue-case
+- 무인양품 스테인리스 트레이 S — 40,700원 · 주방·욕실 공통으로 쓰는 스텐 트레이 · https://plusaction.github.io/japan-shorts-30/#p=jp-muji-steel-tray-s
 - 이와키 내열유리 4P — 40,010원 · 4개 구성으로 반찬·국을 나눕니다 · https://plusaction.github.io/japan-shorts-30/#p=iwaki-4p
 - 야마자키 케이블 박스 — 39,420원 · 멀티탭과 선을 한 상자에 숨깁니다 · https://plusaction.github.io/japan-shorts-30/#p=yamazaki-cable-box
 - 야마자키 자석 조미료통 타워 — 39,200원 · 냉장고 옆면에 붙여 조리대를 비웁니다 · https://plusaction.github.io/japan-shorts-30/#p=yamazaki-magnet-spice-rack
 - 야마자키 리모컨 랙 — 39,030원 · 리모컨이 늘 같은 자리에 · https://plusaction.github.io/japan-shorts-30/#p=yamazaki-remote-holder
+- 도쿄핸즈 고무폰 브러시 — 35,300원 · 고무 재질로 물때를 긁어내는 핸드 브러시 · https://plusaction.github.io/japan-shorts-30/#p=jp-tokyohands-rubberpon
+- 다온아토 와카메기쿠 6P — 35,000원 · 일본 전통 문양 와카메기쿠 6종 · https://plusaction.github.io/japan-shorts-30/#p=jp-daoneato-wakame6p
+- 니켄 육도 240mm — 31,900원 · 긴 날의 정육칼, 고기·큰 채소용 · https://plusaction.github.io/japan-shorts-30/#p=jp-nikken-gyuto-240
 - 이와키 내열유리 3P — 30,000원 · 반찬 세 가지 기본 구성 · https://plusaction.github.io/japan-shorts-30/#p=iwaki-3p
 - 야마자키 세제 캡슐 보관함 — 28,900원 · 세제통을 벽에 붙여 바닥 물때를 없앱니다 · https://plusaction.github.io/japan-shorts-30/#p=yamazaki-detergent-case
 - 야마자키 회전식 냉장고 트레이 — 28,790원 · 돌려서 꺼내는 냉장고 수납 트레이 · https://plusaction.github.io/japan-shorts-30/#p=yamazaki-fridge-tray
 - 무인양품 목제 트레이 — 28,460원 · 컵과 소품을 한 자리에 · https://plusaction.github.io/japan-shorts-30/#p=nitori-wood-tray
+- 메종오브제 모루 면기 4종 — 25,400원 · 일본풍 면기 4색, 라면·우동·덮밥용 · https://plusaction.github.io/japan-shorts-30/#p=jp-maisonobjet-moru-menki
+- 카오 퀵클 세면대 클리너 3개 — 25,200원 · 세면대 물때·비누때 전용 클리너 · https://plusaction.github.io/japan-shorts-30/#p=jp-kao-quickle-3p
 - 요시카와 편수냄비 18cm — 21,000원 · 라면·국·죽 한 그릇 · https://plusaction.github.io/japan-shorts-30/#p=yoshikawa-stainless-pot
 - 니토리 무소음 시계 26cm — 20,270원 · 째깍 소리 없는 무소음 초침 · https://plusaction.github.io/japan-shorts-30/#p=nitori-silent-clock
+- 이노마타 냉장고 바스켓 5개 — 19,690원 · 냉장고 선반을 5개 바스켓으로 구획 · https://plusaction.github.io/japan-shorts-30/#p=jp-inomata-fridge-basket
 - 이와키 팩&레인지 800ml — 19,550원 · 반찬 하나부터 시작하는 단품 · https://plusaction.github.io/japan-shorts-30/#p=iwaki-square800
+- 이노마타 키친 서랍 트레이 10개 — 17,000원 · 서랍 안을 10칸으로 나누는 투명 트레이 · https://plusaction.github.io/japan-shorts-30/#p=jp-inomata-drawer-tray
+- 야마자키산업 욕조 브러시 — 16,130원 · 욕조 곡면에 맞는 손잡이 브러시 · https://plusaction.github.io/japan-shorts-30/#p=jp-yamazakisangyo-bath-brush
+- 무인양품 유리 컵 270ml 2개 — 16,000원 · 두께 있는 무지 유리컵 2개 · https://plusaction.github.io/japan-shorts-30/#p=jp-muji-glass-cup-2p
 - 야마자키 자석 칫솔 홀더 5구 — 15,500원 · 철제 벽면에 붙이는 5구 홀더 · https://plusaction.github.io/japan-shorts-30/#p=magnet-toothbrush-holder
+- 무인양품 자기 칫솔 스탠드 2개 — 15,500원 · 물 빠짐 좋은 도자기 칫솔꽂이 · https://plusaction.github.io/japan-shorts-30/#p=jp-muji-toothbrush-stand
 - 아즈마 배수구 집게·브러시 — 15,420원 · 머리카락은 집게로, 배수구는 브러시로 · https://plusaction.github.io/japan-shorts-30/#p=azuma-bath-brush
+- 이노마타 클린 멀티 정리박스 L — 14,700원 · 뚜껑 덮인 와이드 수납함, 팬트리·세탁실용 · https://plusaction.github.io/japan-shorts-30/#p=jp-inomata-clean-box-l
 - 야마자키 음식물 봉투 꽂이 — 14,100원 · 봉투를 세워 두는 접이식 홀더 · https://plusaction.github.io/japan-shorts-30/#p=yamazaki-garbage-holder
 - 시모무라 야채공방 채칼 세트 — 13,500원 · 무채·채썰기를 3초에 · https://plusaction.github.io/japan-shorts-30/#p=shimomura-slicer
 - 시모무라 양배추 슬라이서 — 11,500원 · 양배추 한 통을 3분에 채썰기 · https://plusaction.github.io/japan-shorts-30/#p=shimomura-cabbage-slicer
 - 무형광 3중 세탁망 3종 — 10,710원 · 속옷·니트·양말을 나눠 넣는 3종 · https://plusaction.github.io/japan-shorts-30/#p=kokubo-laundry-net
 - 수전결합 수세미거치대 — 10,000원 · 수세미가 싱크대 바닥에 닿지 않게 · https://plusaction.github.io/japan-shorts-30/#p=yamazaki-faucet-rack
 - 마메이타 회전형 세척브러쉬 — 10,000원 · 돌려 쓰는 헤드로 냄비·컵 바닥까지 · https://plusaction.github.io/japan-shorts-30/#p=mameita-kitchen-brush
+- 이노마타 서랍 소품 정리컵 — 8,900원 · 작은 소품을 세워 담는 투명 컵 · https://plusaction.github.io/japan-shorts-30/#p=jp-inomata-drawer-cup
+- 코쿠보 삼색 모서리솔 3개 — 8,500원 · 틈새·모서리 전용 브러시 3개 · https://plusaction.github.io/japan-shorts-30/#p=jp-kokubo-corner-brush
 - 시모무라 무채칼 VSV-02 — 8,300원 · 김장·샐러드 무채 전용 · https://plusaction.github.io/japan-shorts-30/#p=shimomura-mujin-knife
+- 무인양품 카페트 테이프 클리너 — 8,300원 · 전원 없이 머리카락·먼지를 붙여 떼는 클리너 · https://plusaction.github.io/japan-shorts-30/#p=jp-muji-carpet-cleaner
 - 규조토 식기건조 매트 — 7,800원 · 수세미·컵 아래가 마르는 규조토 매트 · https://plusaction.github.io/japan-shorts-30/#p=diatomite-tray
