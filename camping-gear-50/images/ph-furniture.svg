@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="테이블·체어·야전침대 아이콘">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f4ec"/><stop offset="1" stop-color="#e4d5bd"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4d5bd"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <circle cx="70" cy="246" r="52" fill="#6b5232" opacity=".06"/>
+  <circle cx="330" cy="52" r="46" fill="#6b5232" opacity=".07"/>
+  <g fill="none" stroke="#6b5232" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M96 104h96v76H96z" fill="url(#body)"/>
+    <path d="M96 140h96"/>
+    <path d="M104 180l-10 48M184 180l10 48"/>
+    <path d="M240 128h112M296 128v100M252 228h88"/>
+    <path d="M240 128l-16 44M352 128l16 44"/>
+  </g>
+</svg>
