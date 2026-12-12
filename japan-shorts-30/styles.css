@@ -261,5 +261,6 @@ main{padding:10px 14px 28px;max-width:980px;margin:0 auto}
 
 /* 나란히 비교 — 상품 이미지 */
 .m-specs.cmp tr.cmp-pics th,.m-specs.cmp tr.cmp-pics td{padding:2px 4px 8px;border-bottom:0;vertical-align:top}
-.m-specs.cmp .cmp-pic{width:100%;height:auto;aspect-ratio:1/1;display:block;object-fit:contain;
+.m-specs.cmp .cmp-pic{width:100%;max-width:340px;height:auto;aspect-ratio:1/1;display:block;object-fit:contain;
   border:1px solid var(--line);border-radius:10px;padding:4px;background:#f4f1ea;margin:0 auto}
+@media (min-width: 900px) { .modal:has(.m-specs.cmp) .modal-in { max-width: 760px; } }
