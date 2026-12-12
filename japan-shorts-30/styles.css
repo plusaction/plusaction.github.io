@@ -140,6 +140,7 @@ main{padding:10px 14px 28px;max-width:980px;margin:0 auto}
 .m-specs{width:100%;border-collapse:collapse;font-size:12px}
 .m-specs th,.m-specs td{padding:5px 0;text-align:left;border-bottom:1px dashed var(--line);color:#4a463f}
 .m-specs th{width:34%;color:var(--sub);font-weight:500}
+.m-specs.cmp th{width:20%;color:var(--sub);font-weight:500}
 .m-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
 .m-tag{padding:3px 8px;border-radius:999px;background:#efeae0;font-size:11px;color:var(--sub);border:0}
 .m-set{border:1px solid var(--line);border-radius:11px;padding:10px;margin-top:6px;background:#fffefb}
@@ -257,3 +258,8 @@ main{padding:10px 14px 28px;max-width:980px;margin:0 auto}
   .g-name{display:inline;font-size:13px}
   .g-n{margin-left:5px;display:inline}
 }
+
+/* 나란히 비교 — 상품 이미지 */
+.m-specs.cmp tr.cmp-pics th,.m-specs.cmp tr.cmp-pics td{padding:2px 4px 8px;border-bottom:0;vertical-align:top}
+.m-specs.cmp .cmp-pic{width:100%;height:auto;aspect-ratio:1/1;display:block;object-fit:contain;
+  border:1px solid var(--line);border-radius:10px;padding:4px;background:#f4f1ea;margin:0 auto}

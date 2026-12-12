@@ -206,13 +206,16 @@
 
   function cmpHTML() {
     var ps = state.compare.map(byId).filter(Boolean);
+    var pics = '<tr class="cmp-pics"><th></th>' + ps.map(function (p) {
+      return '<td>' + (p.image ? '<img class="cmp-pic" src="' + esc(p.image) + '" alt="' + esc(p.short) + '" loading="lazy" decoding="async" onerror="this.remove();">' : '') + '</td>';
+    }).join('') + '</tr>';
     var rows = [['가격', function (p) { return won(p.price); }],
       ['배지', function (p) { return p.badge && BADGES[p.badge] ? BADGES[p.badge].label : '-'; }],
       ['요약', function (p) { return p.summary; }],
       ['첫 체크포인트', function (p) { return p.checkpoints[0]; }],
       ['출처', function (p) { return p.priceSource; }]];
     return '<h2 class="m-h">나란히 비교</h2>' +
-      '<table class="m-specs"><tr><th></th>' + ps.map(function (p) { return '<td><b>' + esc(p.short) + '</b></td>'; }).join('') + '</tr>' +
+      '<table class="m-specs cmp">' + pics + '<tr><th></th>' + ps.map(function (p) { return '<td><b>' + esc(p.short) + '</b></td>'; }).join('') + '</tr>' +
       rows.map(function (r) {
         return '<tr><th>' + r[0] + '</th>' + ps.map(function (p) { return '<td>' + esc(r[1](p)) + '</td>'; }).join('') + '</tr>';
       }).join('') + '</table>';
