@@ -12,3 +12,4 @@ Sitemap: https://plusaction.github.io/nextgen-beauty-30/sitemap.xml
 Sitemap: https://plusaction.github.io/car-gear-50/sitemap.xml
 Sitemap: https://plusaction.github.io/pet-premium-50/sitemap.xml
 Sitemap: https://plusaction.github.io/camping-gear-50/sitemap.xml
+Sitemap: https://plusaction.github.io/magazine/sitemap.xml
