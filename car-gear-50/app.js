@@ -45,8 +45,7 @@
       '<span class="badge">' + esc((p.keywords && p.keywords[0]) || catName(p.cat)) + '</span></div>' +
       '<div class="body">' +
       '<a class="name" href="#p=' + p.id + '">' + esc(p.short) + '</a>' +
-      '<span class="sum">' + esc(p.summary) + '</span>' +
-      '<span class="caution"><b>아쉬운 점</b> ' + esc(p.drawback) + '</span>' +
+      '<span class="pros"><b>장점</b> ' + esc(p.summary) + '</span>' +
       '<span class="pricerow"><span class="price">' + won(p.price) + '</span>' +
       (p.listPrice && p.listPrice > p.price ? '<span class="was">' + won(p.listPrice) + '</span>' : '') + '</span>' +
       '<span class="meta">리뷰 ' + p.reviews.toLocaleString() + ' · ' + esc(p.shipping) + '</span>' +
@@ -98,8 +97,8 @@
       '<p class="m-price-note">' + (p.checkedAt || AFF.checkedAt) + ' 확인 판매가 · 시점·판매처별 변동 가능</p>' +
       '<a class="m-cta" href="' + p.affiliateUrl + '" target="_blank" rel="sponsored noopener noreferrer"' +
       ' data-item-id="' + p.id + '" data-item-name="' + esc(p.short) + '" data-category="' + esc(catName(p.cat)) + '">쿠팡에서 보기</a>' +
-      '<div class="m-sec"><h4>선정 이유</h4><p>' + esc(p.reasons) + '</p></div>' +
       '<div class="m-sec m-caution"><h4>아쉬운 점</h4><p>' + esc(p.drawback) + '</p><p class="pm-notfor"><b>이런 분께는 비추천</b> ' + esc(p.notFor) + '</p></div>' +
+      '<div class="m-sec"><h4>선정 이유</h4><p>' + esc(p.reasons) + '</p></div>' +
       '<div class="m-sec"><h4>구매 전 체크포인트</h4><ul>' + p.checkpoints.map(function (c) { return '<li>' + esc(c) + '</li>'; }).join('') + '</ul></div>' +
       '<div class="m-sec"><h4>주요 스펙</h4><table class="m-specs">' + p.specs.map(function (s) {
         return '<tr><th>' + esc(s[0]) + '</th><td>' + esc(s[1]) + '</td></tr>';
