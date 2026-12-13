@@ -1,5 +1,5 @@
 /* 반려동물 프리미엄 용품 50선 — 상품 데이터 (1/4: 분류 + 급식·정수 10)
- * 기준일: 2026-12-12 (국내 판매처·공식몰 공개 판매가 참고값)
+ * 기준일: 2026-12-13 (국내 판매처·공식몰 공개 판매가 참고값)
  *
  * coupangUrl : 다음 단계에서 쿠팡 파트너스 제휴 링크(link.coupang.com/a/…)로 교체합니다.
  *              지금은 'PENDING' 이고, app.js 가 searchQuery 로 쿠팡 검색 URL을 만들어 씁니다.
@@ -105,8 +105,8 @@
       summary: '필터 없이 물을 통째로 갈아 주는 충전식 정수기',
       price: 45900,
       listPrice: 57450,
-      priceSource: '쿠팡 판매가 · 2026-12-12 확인',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '고양이 1~2마리 · 정수 3L · 충전식',
       specs: [
         ['용량', '정수통 3L · 폐수통 1.8L'],
@@ -141,8 +141,8 @@
       summary: 'UV 살균·와이파이 제어·무선 펌프 급수기',
       price: 39000,
       listPrice: 179000,
-      priceSource: '쿠팡 판매가 · 2026-12-12 확인',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '고양이 1~2마리 · 소형견 · 1.8L',
       specs: [
         ['용량', '1.8L'],
@@ -177,8 +177,8 @@
       summary: '넓은 물 표면과 낮은 물높이로 수염 닿는 부담을 줄인 정수기',
       price: 97550,
       listPrice: 97550,
-      priceSource: '쿠팡 판매가 · 2026-12-12 확인',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '고양이 · 소형견 · 2L급',
       specs: [
         ['용량', '2L급'],
@@ -213,8 +213,8 @@
       summary: '3만원대에 후기가 가장 많이 쌓인 기본형 정수기',
       price: 31300,
       listPrice: 31300,
-      priceSource: '쿠팡 판매가 · 2026-12-12 확인',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '고양이 1마리 · 소형견 · 2L급',
       specs: [
         ['용량', '2L급'],
@@ -357,8 +357,8 @@
       summary: '4만원 아래에서 분리세척과 앱 급여기록을 갖춘 급식기',
       price: 40900,
       listPrice: 40900,
-      priceSource: '쿠팡 판매가 · 2026-12-12 확인',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '고양이·소형견 · 3L · 건식 전용',
       specs: [
         ['용량', '3L'],
@@ -430,8 +430,8 @@
       summary: '위가 트인 오픈형에 입구 43cm, 큰 고양이와 다묘용',
       price: 439000,
       listPrice: 699000,
-      priceSource: '쿠팡 판매가 · 2026-12-12 확인',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '1.5~10kg 고양이 · 몸이 긴 아이 · 다묘 기록 분리',
       specs: [
         ['형태', '오픈형(위가 트임)'],
@@ -466,8 +466,8 @@
       summary: '쓰던 모래를 그대로 쓸 수 있는 30만원대 오픈형',
       price: 319000,
       listPrice: 520000,
-      priceSource: '쿠팡 판매가 · 2026-12-12 확인',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '1.5~10kg 고양이 · 두부·카사바 모래 사용 가정',
       specs: [
         ['형태', '오픈형'],
@@ -538,8 +538,8 @@
       summary: '초대형 오픈형 자동화장실, 앱 제어·냄새 차단',
       price: 229900,
       listPrice: 239900,
-      priceSource: '쿠팡 판매가 · 2026-12-12 확인',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '1.5~10kg 고양이 · 소음에 예민한 집',
       specs: [
         ['형태', '원통 회전형'],
@@ -574,8 +574,8 @@
       summary: '자동화장실용 리필 봉투 4팩 묶음',
       price: 12450,
       listPrice: 31900,
-      priceSource: '쿠팡 판매가 · 2026-12-12 확인',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '고양이 1~2마리 · 배변통 1개 · 60매',
       specs: [
         ['수량', '60매'],
@@ -646,8 +646,8 @@
       summary: '가는입자 두부모래 3팩',
       price: 15740,
       listPrice: 28900,
-      priceSource: '쿠팡 판매가 · 2026-12-12 확인',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '자동화장실 호환 · 알갱이 1.2cm 이하 · 12L 3팩',
       specs: [
         ['용량', '12L × 3팩'],
@@ -682,8 +682,8 @@
       summary: '무향 벤토나이트 10kg',
       price: 30070,
       listPrice: 30070,
-      priceSource: '쿠팡 판매가 · 2026-12-12 확인',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '일반·자동화장실 공용 · 10kg',
       specs: [
         ['중량', '10kg'],
@@ -899,8 +899,8 @@
       summary: '가벼운 일체형 유모차',
       price: 178600,
       listPrice: 188000,
-      priceSource: '쿠팡 판매가 · 2026-12-12 확인',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '20kg 이하 · 소형견·중형견 · 도심',
       specs: [
         ['내하중', '20kg'],
@@ -935,8 +935,8 @@
       summary: '저상형 웨건 겸 유모차',
       price: 216600,
       listPrice: 228000,
-      priceSource: '쿠팡 판매가 · 2026-12-12 확인',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '25kg 이하 · 중형견 · 다견',
       specs: [
         ['내하중', '25kg'],
@@ -971,8 +971,8 @@
       summary: '가벼운 일체형 유모차',
       price: 102620,
       listPrice: 102620,
-      priceSource: '쿠팡 판매가 · 2026-12-12 확인',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '15kg 이하 · 소형견 · 대중교통',
       specs: [
         ['내하중', '15kg'],
@@ -1116,8 +1116,8 @@
       summary: '중형견용 드라이룸',
       price: 630500,
       listPrice: 890000,
-      priceSource: '쿠팡 판매가 · 2026-12-12 확인',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '10~20kg 중대형견 · 높이 82cm',
       specs: [
         ['권장 체급', '10~20kg'],
@@ -1224,8 +1224,8 @@
       summary: '얼굴에 바람이 닿지 않는 46만원대 소형견용',
       price: 493080,
       listPrice: 899000,
-      priceSource: '쿠팡 판매가 · 2026-12-12 확인',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '소형견·고양이 · 50×60×58cm',
       specs: [
         ['권장 체급', '소형견·고양이'],
@@ -1258,10 +1258,10 @@
       name: '넬로 펫 에어샤워 앤 드라이룸 ND-A0610',
       short: '넬로 ND-A0610',
       summary: '리뷰 1,000건이 넘는 44만원대 모델',
-      price: 443080,
+      price: 442990,
       listPrice: 443140,
-      priceSource: '쿠팡 판매가 · 2026-12-12 확인',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '소형견·고양이 · 45×68×52cm',
       specs: [
         ['권장 체급', '소형견·고양이'],
@@ -1296,7 +1296,7 @@
       summary: '33만원대에 PTC 히터와 1,200W를 갖춘 기본형',
       price: 338100,
       listPrice: 499000,
-      priceSource: '쿠팡 판매가 · 2026-12-12 확인',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-12',
       fit: '소형견·고양이 · 47.2×50.9×50.5cm',
       specs: [
@@ -1368,8 +1368,8 @@
       summary: '20만원 안쪽에서 시작하는 소형견·고양이 드라이룸',
       price: 198900,
       listPrice: 379000,
-      priceSource: '쿠팡 판매가 · 2026-12-12 확인',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '5kg 이하 소형견·고양이 · 원룸',
       specs: [
         ['권장 체급', '소형견·고양이'],
@@ -1404,8 +1404,8 @@
       summary: '11만원대, 온도와 풍량을 세밀하게 조절하는 입문형',
       price: 118710,
       listPrice: 129900,
-      priceSource: '쿠팡 판매가 · 2026-12-12 확인',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '소형견·고양이 · 5kg 이하 권장',
       specs: [
         ['권장 체급', '소형견·고양이'],
@@ -1440,8 +1440,8 @@
       summary: '네오리튬 무선 클리퍼',
       price: 38800,
       listPrice: 87300,
-      priceSource: '쿠팡 판매가 · 2026-12-12 확인',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '3~20kg · 발바닥·위생 부위',
       specs: [
         ['소음', '저소음 설계'],
@@ -1511,10 +1511,10 @@
       name: '아카나 프리런 덕 2kg (단일 단백질)',
       short: '아카나 프리런 덕 2kg',
       summary: '오리 단일 단백질 그레인프리, 알레르기 민감견용',
-      price: 36800,
+      price: 34020,
       listPrice: 42000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '소형·중형견 · 단일 단백질 · 2kg',
       specs: [
         ['중량', '2kg'],
@@ -1765,8 +1765,8 @@
       summary: '간식 넣는 고무 토이',
       price: 8650,
       listPrice: 8650,
-      priceSource: '쿠팡 판매가 · 2026-12-12 확인',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '중형견 · 13~20kg · 씹는 힘 강한 아이',
       specs: [
         ['재질', '천연 고무'],
@@ -1801,8 +1801,8 @@
       summary: '줄다리기와 물기 놀이를 한 세트로 맞춘 구성',
       price: 9490,
       listPrice: 17000,
-      priceSource: '쿠팡 판매가 · 2026-12-12 확인',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '3~20kg · 줄다리기 · 3종',
       specs: [
         ['구성', '면 로프 · 플러시 · 고무 3종'],
