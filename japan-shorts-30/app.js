@@ -161,7 +161,7 @@
       '<img class="m-img" src="' + (p.image || ('images/fallback/' + p.cat + '.svg')) + '" alt="' + esc(p.short) + '" width="492" height="492">' +
       '<div class="m-price"><b>' + won(p.price) + '</b>' + (p.listPrice && p.listPrice > p.price ? '<s>' + won(p.listPrice) + '</s>' : '') + '</div>' +
       '<p class="m-src">' + esc(p.priceSource) + ' · ' + esc(p.shipping) + '</p>' +
-      '<p class="m-price-note">' + esc(p.checkedAt || (window.AFFILIATE && window.AFFILIATE.checkedAt) || '2026-12-11') + ' 확인 판매가 · 시점·판매처별 변동 가능</p>' +
+      '<p class="m-price-note">' + esc(p.checkedAt || (window.AFFILIATE && window.AFFILIATE.checkedAt) || '') + ' 확인 판매가 · 시점·판매처별 변동 가능</p>' +
       '<a class="m-cta" href="' + buyHref(p) + '" target="_blank" rel="sponsored noopener noreferrer"' +
       ' data-item-id="' + p.id + '" data-item-name="' + esc(p.short) + '" data-category="' + esc(catName(p.cat)) + '"' +
       ' data-link-type="' + buyType(p) + '">' + ctaText(p) + '</a>';

@@ -4,7 +4,8 @@
   var P = window.PRODUCTS || [];
   var CATS = window.CATEGORIES || [];
   var GUIDES = window.GUIDES || [];
-  var AFF = window.AFFILIATE || { partnerId: 'AF8029035', rate: 0.03, checkedAt: '2026-12-11' };
+  function siteDate() { var d = (P[0] && P[0].checkedAt) || AFF.checkedAt || ''; return d.replace(/-/g, '.'); }
+  var AFF = window.AFFILIATE || { partnerId: 'AF8029035', rate: 0.03, checkedAt: '' };
   var state = { cat: 'all', price: 'all', q: '', sort: 'curated', compare: [] };
   var view = null;
 
@@ -84,7 +85,7 @@
     }).join('');
   }
   function countHTML(n) {
-    if (n === P.length) return '<b>' + P.length + '선 전체</b> · 2026.12.11 확인 판매가';
+    if (n === P.length) return '<b>' + P.length + '선 전체</b> · ' + siteDate() + ' 확인 판매가';
     return '<b>' + n + '개</b> · 전체 ' + P.length + '개에서 추렸습니다';
   }
 
