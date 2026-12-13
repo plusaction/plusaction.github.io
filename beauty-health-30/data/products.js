@@ -1,5 +1,5 @@
 /* 뷰티·건기식 30 — 상품 데이터
- * 가격 확인일: 2026-12-12 (쿠팡 실제 판매가)
+ * 가격 확인일: 2026-12-13 (쿠팡 실제 판매가)
  * affiliateUrl 은 쿠팡 파트너스 단축 링크(link.coupang.com/a/..., ID AF8029035),
  * image 는 images/{id}.jpg 에 내려받아 둔 실제 상품 이미지입니다.
  * 정가(listPrice)는 판매 페이지에 표시된 정가이며, 할인 중이 아닌 상품은 null 입니다.
@@ -29,7 +29,7 @@
       price: 2320000,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['모델', 'MQ-M2134'],
         ['유형', 'LED 광선 마스크 (하드 타입)'],
@@ -65,7 +65,7 @@
       price: 499000,
       listPrice: 699000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['모델', '492321-01'],
         ['구성', '본체 + 스타일링 노즐 세트'],
@@ -137,7 +137,7 @@
       price: 539000,
       listPrice: 698000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['모델', 'BWJ1'],
         ['유형', 'LED 광선 마스크'],
@@ -146,7 +146,7 @@
         ['특징', 'LG전자 정품·서비스망'],
         ['관리 기준', '1회 10분 내외']
       ],
-      reasons: '같은 LED 마스크라도 2년 뒤 AS를 어디서 받느냐가 다릅니다. 프라엘은 LG전자 서비스망을 쓰는 국내 정품이라 고장 시 길이 열려 있고, 정가 698,000원에서 29만원대로 내려온 지금이 실속 구간입니다. 200만원대 플래그십이 부담스러울 때의 현실적인 선택입니다.',
+      reasons: '같은 LED 마스크라도 2년 뒤 AS를 어디서 받느냐가 다릅니다. 프라엘은 LG전자 서비스망을 쓰는 국내 정품이라 고장 시 길이 열려 있고, 정가 698,000원에서 50만원대로 내려온 지금이 실속 구간입니다. 200만원대 플래그십이 부담스러울 때의 현실적인 선택입니다.',
       checkpoints: [
         '정품·KC 인증과 LG전자 보증 대상인지 확인하세요. 병행 상품은 무상 수리가 안 될 수 있습니다.',
         '마스크 안쪽 소재와 세척 방법을 확인하세요. 젤을 바르고 쓰는 타입은 젤 비용이 따로 듭니다.',
@@ -173,7 +173,7 @@
       price: 249000,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['모델', '에이지알 부스터 프로 X2'],
         ['기능', '부스터·EMS 마사지·진동'],
@@ -209,7 +209,7 @@
       price: 229000,
       listPrice: 500000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['모델', 'ME-UTUN'],
         ['방식', '초음파 + 고주파(RF)'],
@@ -283,7 +283,7 @@
       price: 153000,
       listPrice: 200000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['용량', '50ml'],
         ['제형', '가벼운 세럼'],
@@ -319,7 +319,7 @@
       price: 105840,
       listPrice: 140000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['용량', '90ml'],
         ['세대', '6세대'],
@@ -355,7 +355,7 @@
       price: 85000,
       listPrice: 116000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['구성', '스킨 + 로션 + 크림'],
         ['추가', '견본 5종'],
@@ -391,7 +391,7 @@
       price: 44800,
       listPrice: 44300,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['용량', '30ml'],
         ['제형', '앰플(점도 있는 세럼)'],
@@ -427,7 +427,7 @@
       price: 28960,
       listPrice: 38500,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['용량', '90ml'],
         ['제형', '고보습 크림'],
@@ -501,7 +501,7 @@
       price: 60500,
       listPrice: 158000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['구성', '84정 × 2개'],
         ['핵심 성분', '저분자 콜라겐'],
@@ -609,7 +609,7 @@
       price: 28890,
       listPrice: 50000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['구성', '10g × 100포'],
         ['형태', '액상 스틱'],
@@ -645,7 +645,7 @@
       price: 17970,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['구성', '56정'],
         ['핵심 성분', '히알루론산'],
@@ -719,7 +719,7 @@
       price: 34450,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['구성', '100ml × 80병'],
         ['1병', '비타민C 1,000mg'],
@@ -827,7 +827,7 @@
       price: 23390,
       listPrice: 26580,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['구성', '90정'],
         ['1정', '밀크씨슬 추출물 750mg'],
@@ -863,7 +863,7 @@
       price: 18990,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['구성', '90정'],
         ['핵심 성분', '루테인 + 지아잔틴'],
@@ -973,7 +973,7 @@
       price: 29430,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['용량', '75ml'],
         ['핵심 성분', '시어 버터'],
@@ -1009,7 +1009,7 @@
       price: 22120,
       listPrice: 34500,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['용량', '800ml'],
         ['핵심 성분', '세라마이드'],
@@ -1045,7 +1045,7 @@
       price: 18380,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['용량', '50ml'],
         ['자외선 차단', 'SPF50+ / PA++++'],
@@ -1081,7 +1081,7 @@
       price: 15410,
       listPrice: 19000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['용량', '120ml'],
         ['형태', '펌프형 오일 세럼'],
@@ -1116,8 +1116,8 @@
       summary: '고주파·갈바닉 홈케어 1대',
       price: 158000,
       listPrice: 258000,
-      priceSource: '쿠팡 판매가(2026-12-12 확인)',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가(2026-12-13 확인)',
+      checkedAt: '2026-12-13',
       specs: [
         ['방식', '고주파(온열) + 갈바닉'],
         ['구성', '본체 + 젤(상품 페이지 표기 확인)'],
@@ -1146,8 +1146,8 @@
       summary: '물방울 초음파 + 앰플 기획',
       price: 223000,
       listPrice: 300000,
-      priceSource: '쿠팡 판매가(2026-12-11 확인)',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가(2026-12-13 확인)',
+      checkedAt: '2026-12-13',
       specs: [
         ['방식', '물방울 초음파'],
         ['구성', '본체 + PDRN 앰플 + 융 클리너'],
@@ -1173,10 +1173,10 @@
       name: '센텔리안24 마데카 프라임 팅글 샷 (민트, DKPC24-5)',
       short: '마데카 프라임 팅글 샷',
       summary: '갈바닉 홈케어 12만원대',
-      price: 109000,
+      price: 106000,
       listPrice: 129000,
-      priceSource: '쿠팡 판매가(2026-12-12 확인)',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가(2026-12-13 확인)',
+      checkedAt: '2026-12-13',
       specs: [
         ['방식', '갈바닉·팅글 진동'],
         ['모델명', 'DKPC24-5'],
@@ -1262,8 +1262,8 @@
       summary: '무기자차 마일드 2개',
       price: 26920,
       listPrice: 26920,
-      priceSource: '쿠팡 판매가(2026-12-12 확인)',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가(2026-12-13 확인)',
+      checkedAt: '2026-12-13',
       specs: [
         ['용량', '60ml × 2개'],
         ['차단제', '무기자차(징크옥사이드 계열)'],
@@ -1291,8 +1291,8 @@
       summary: '1만 5천원대 데일리 선크림',
       price: 14900,
       listPrice: 19000,
-      priceSource: '쿠팡 판매가(2026-12-12 확인)',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가(2026-12-13 확인)',
+      checkedAt: '2026-12-13',
       specs: [
         ['용량', '50ml + 10ml'],
         ['제형', '아쿠아 프레쉬'],
@@ -1318,10 +1318,10 @@
       name: '아넷사 퍼펙트 UV 선스크린 스킨케어 밀크 N SPF50+ PA++++ (60ml 2개)',
       short: '아넷사 퍼펙트 UV 밀크 N',
       summary: '야외용 밀크 타입 2개',
-      price: 41100,
+      price: 38630,
       listPrice: 74000,
-      priceSource: '쿠팡 판매가(2026-12-12 확인)',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가(2026-12-13 확인)',
+      checkedAt: '2026-12-13',
       specs: [
         ['용량', '60ml × 2개'],
         ['제형', '밀크(로션) 타입'],
@@ -1494,8 +1494,8 @@
       summary: '4세대 마그네슘 결합 오메가3',
       price: 79000,
       listPrice: 79000,
-      priceSource: '쿠팡 판매가(2026-12-12 확인)',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가(2026-12-13 확인)',
+      checkedAt: '2026-12-13',
       specs: [
         ['구성', '90정'],
         ['특징', 'MAG(마그네슘·DHA 결합) 4세대'],
@@ -1523,8 +1523,8 @@
       summary: '1만 5천원대 올인원 14회분',
       price: 15900,
       listPrice: 15900,
-      priceSource: '쿠팡 판매가(2026-12-12 확인)',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가(2026-12-13 확인)',
+      checkedAt: '2026-12-13',
       specs: [
         ['구성', '14회분'],
         ['특징', '오메가3·루테인·멀티비타민 올인원'],
@@ -1581,8 +1581,8 @@
       summary: '가려운 두피용 700ml',
       price: 17820,
       listPrice: 22800,
-      priceSource: '쿠팡 판매가(2026-12-12 확인)',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가(2026-12-13 확인)',
+      checkedAt: '2026-12-13',
       specs: [
         ['용량', '700ml'],
         ['대상', '가려운 두피'],
@@ -1610,8 +1610,8 @@
       summary: '민감성 두피용 700ml',
       price: 17820,
       listPrice: 19000,
-      priceSource: '쿠팡 판매가(2026-12-12 확인)',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가(2026-12-13 확인)',
+      checkedAt: '2026-12-13',
       specs: [
         ['용량', '700ml'],
         ['대상', '민감성 두피'],
@@ -1639,8 +1639,8 @@
       summary: '지루성 두피용 350ml',
       price: 37300,
       listPrice: 61200,
-      priceSource: '쿠팡 판매가(2026-12-12 확인)',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가(2026-12-13 확인)',
+      checkedAt: '2026-12-13',
       specs: [
         ['용량', '350ml'],
         ['대상', '지루성 두피'],
@@ -1668,8 +1668,8 @@
       summary: '힘없는 모발용 볼륨 샴푸',
       price: 27000,
       listPrice: 31800,
-      priceSource: '쿠팡 판매가(2026-12-12 확인)',
-      checkedAt: '2026-12-12',
+      priceSource: '쿠팡 판매가(2026-12-13 확인)',
+      checkedAt: '2026-12-13',
       specs: [
         ['용량', '300ml × 2개'],
         ['대상', '힘없는 모발·볼륨'],
