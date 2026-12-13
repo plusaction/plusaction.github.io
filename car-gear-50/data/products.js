@@ -453,60 +453,59 @@ window.PRODUCTS=[
   "searchQuery": "V10 POP 블랙박스 겸용 안드로이드오토 애플 카플레이 모니터 풀세트, V10 POP+와이드 카메라, 128GB"
  },
  {
-  "id": "leadi-k2",
+  "id": "banex-bx7w",
   "cat": "blackbox",
   "rank": 9,
   "catRank": 9,
-  "brand": "리드아이",
-  "name": "리드아이 K2 1채널 블랙박스 Smart wifi Connected 설치비 별도, 5종, 32GB",
-  "short": "리드아이 K2 1채널 32GB",
-  "summary": "1채널 전방 전용 · 32GB · 8만원대",
-  "price": 78990,
-  "listPrice": 79990,
+  "brand": "바넥스",
+  "name": "바넥스 전후방 FHD 2채널 블랙박스 BX7W, 32GB, 기본 구성품 6종",
+  "short": "바넥스 BX7W 2채널 32GB",
+  "summary": "전·후방 FHD 2채널 · 32GB · 9만원대",
+  "price": 90600,
+  "listPrice": 109000,
   "priceSource": "쿠팡 판매가",
   "checkedAt": "2026-12-13",
-  "shipping": "무료배송",
-  "rating": 4,
-  "reviews": 2,
+  "shipping": "로켓배송",
+  "reviews": 2457,
   "specs": [
    [
     "채널",
-    "1채널(전방)"
+    "2채널(전·후방)"
    ],
    [
     "해상도",
-    "전방 QHD급"
+    "전·후방 FHD"
    ],
    [
     "저장",
     "32GB"
    ],
    [
-    "연결",
-    "Wi-Fi 지원"
+    "구성",
+    "기본 구성품 6종"
    ]
   ],
-  "reasons": "후방 없이 전방만 남기는 1채널 구성입니다. 이미 후방 카메라가 있는 차나, 주행 기록만 필요하고 배선을 늘리기 싫은 경우에 맞습니다.",
+  "reasons": "전·후방을 모두 FHD로 남기면서 9만원대인 구성입니다. 리뷰가 2,400건 넘게 쌓인 판매 상위 모델이라, 처음 블랙박스를 다는 차에 실패 없이 넣기 좋습니다.",
   "checkpoints": [
-   "후방 영상이 필요하면 별도 카메라를 추가해야 합니다.",
-   "1채널은 주차 중 후방 접촉 사고를 남기지 못합니다.",
-   "장착비가 별도인지 확인하세요."
+   "32GB는 주행 기록 2~3일 분량입니다. 상시 녹화를 켜면 저장 기간이 더 짧아집니다.",
+   "기본 구성은 자가설치 기준입니다. 배선 작업이 부담되면 출장 장착 쿠폰이 붙은 구성을 고르세요.",
+   "후방 카메라 배선은 트렁크·필러를 지나므로 차종에 따라 작업 시간이 더 걸립니다."
   ],
-  "drawback": "1채널이라 후방 접촉 사고 기록이 남지 않고, 리뷰 수가 적어 사용 후기가 많지 않습니다.",
-  "notFor": "후방 영상까지 함께 남기려는 분",
+  "drawback": "출장 장착이 기본 포함이 아닌 자가설치 구성이고, 32GB라 상시 녹화를 길게 남기기에는 저장 기간이 짧습니다.",
+  "notFor": "장착까지 맡기고 싶은 분, 상시 녹화를 오래 남기려는 분",
   "keywords": [
    "블랙박스",
-   "1채널",
-   "전방",
-   "리드아이"
+   "2채널",
+   "FHD",
+   "바넥스"
   ],
   "pair": [
    "leadi-q9",
    "tnr-r1"
   ],
-  "image": "images/products/leadi-k2.jpg",
-  "affiliateUrl": "https://link.coupang.com/a/jogiHjLUXI",
-  "searchQuery": "리드아이 K2 1채널 블랙박스 Smart wifi Connected 설치비 별도, 5종, 32GB"
+  "image": "images/products/banex-bx7w.jpg",
+  "affiliateUrl": "https://link.coupang.com/a/jrU4LGO81A",
+  "searchQuery": "바넥스 전후방 FHD 2채널 블랙박스 BX7W, 32GB, 기본 구성품 6종"
  },
  {
   "id": "icar-x4",
@@ -614,67 +613,66 @@ window.PRODUCTS=[
   ],
   "pair": [
    "woostars-washer",
-   "autowash-mild"
+   "kmcro-ironkill-1l"
   ],
   "image": "images/products/carboy-shampoo.jpg",
   "affiliateUrl": "https://link.coupang.com/a/jogks8iItE",
   "searchQuery": "카보이 카샴푸 18.75L (말통 대용량) 손세차, 19L, 1개"
  },
  {
-  "id": "autowash-mild",
+  "id": "kmcro-ironkill-1l",
   "cat": "wash",
   "rank": 12,
   "catRank": 2,
-  "brand": "오토워시",
-  "name": "오토워시 마일드 카샴푸 18.75L 대용량 말통 세차샴푸, 1개",
-  "short": "오토워시 마일드 카샴푸 18.75L",
-  "summary": "중성 마일드 대용량 · 코팅 차량에 부담 적은 편",
-  "price": 29000,
-  "listPrice": 29000,
+  "brand": "케이엠씨알오",
+  "name": "케이엠씨알오 아이언킬 철분제거제, 1L, 1개",
+  "short": "아이언킬 철분제거제 1L",
+  "summary": "1L 소용량 철분제거제 · 리뷰 4.6천 건",
+  "price": 6000,
+  "listPrice": null,
   "priceSource": "쿠팡 판매가",
   "checkedAt": "2026-12-13",
-  "shipping": "무료배송",
-  "rating": 4.5,
-  "reviews": 34,
+  "shipping": "로켓배송",
+  "reviews": 4645,
   "specs": [
    [
     "용량",
-    "18.75L"
-   ],
-   [
-    "타입",
-    "중성 마일드"
+    "1L"
    ],
    [
     "용도",
-    "손세차·폼세차"
+    "휠·도장면 철분 제거"
    ],
    [
-    "특징",
-    "저자극 배합 표기"
+    "형태",
+    "트리거 스프레이"
+   ],
+   [
+    "사용",
+    "분사 후 반응 확인·헹굼"
    ]
   ],
-  "reasons": "중성 마일드 타입이라 코팅·왁스를 올린 차에 쓰기 부담이 적습니다. 대용량이면서도 세정력이 강하지 않아 정기 세차용으로 쓰기 좋습니다.",
+  "reasons": "세차 전 휠과 도장면에 붙은 철분가루를 녹여 없애는 1L 제품입니다. 대용량 말통을 사 두기 부담스럽고 철분 제거가 필요할 때만 쓰는 분에게 1L가 맞습니다.",
   "checkpoints": [
-   "세정력이 순한 편이라 진흙·기름때는 프리워시를 먼저 뿌리세요.",
-   "18.75L 보관 공간이 필요합니다.",
-   "희석 후 남은 용액은 오래 두지 마세요."
+   "도장면에 쓸 때는 그늘에서 뿌리고, 마르기 전에 헹구세요.",
+   "휠에 뿌린 뒤 1~3분 안에 보라색 반응이 나오면 바로 헹궈야 합니다.",
+   "유리·무광 플라스틱에 오래 묻어 있으면 얼룩이 남을 수 있습니다."
   ],
-  "drawback": "묽은 오염에는 약하고, 리뷰 수가 적어 사용자 검증이 많지 않습니다.",
-  "notFor": "엔진룸·휠의 심한 기름때를 한 번에 지우려는 분",
+  "drawback": "휠 전용 강력 세정제는 아니라서, 오래 눌어붙은 휠 오염에는 전용 클리너보다 힘이 약할 수 있습니다.",
+  "notFor": "대용량을 저렴하게 쓰려는 분, 휠 전용 강력 세정제를 원하는 분",
   "keywords": [
    "세차",
-   "카샴푸",
-   "중성",
-   "대용량"
+   "철분제거제",
+   "휠",
+   "소용량"
   ],
   "pair": [
    "carboy-shampoo",
    "blackhole-glass"
   ],
-  "image": "images/products/autowash-mild.jpg",
-  "affiliateUrl": "https://link.coupang.com/a/joglXpVbl6",
-  "searchQuery": "오토워시 마일드 카샴푸 18.75L 대용량 말통 세차샴푸, 1개"
+  "image": "images/products/kmcro-ironkill-1l.jpg",
+  "affiliateUrl": "https://link.coupang.com/a/jrVew9vbLE",
+  "searchQuery": "케이엠씨알오 아이언킬 철분제거제, 1L, 1개"
  },
  {
   "id": "purestar-twist",
@@ -2354,67 +2352,66 @@ window.PRODUCTS=[
   ],
   "pair": [
    "dica-coil",
-   "top-tpe"
+   "sosoitem-doorguard"
   ],
   "image": "images/products/dica-tpe-dv1.jpg",
   "affiliateUrl": "https://link.coupang.com/a/jogNdVM2TI",
   "searchQuery": "디카 TPE 프리미엄 4세대 D-V1 다이아 카매트 자동차 바닥 차량용품 전차종 확장형, 1+2열"
  },
  {
-  "id": "top-tpe",
+  "id": "sosoitem-doorguard",
   "cat": "interior",
   "rank": 43,
   "catRank": 3,
-  "brand": "티오피",
-  "name": "티오피 TPE 자동차 매트 발판 카매트, 라브4 6세대 하이브리드 2026~ 브라운, 09_토요타",
-  "short": "티오피 TPE 카매트",
-  "summary": "7만원대 TPE · 차종 지정 재단",
-  "price": 78000,
-  "listPrice": 139000,
+  "brand": "소소잇템",
+  "name": "소소잇템 실리콘 차량 문콕방지 도어가드 모서리 보호 세트, 8개, 투명",
+  "short": "소소잇템 실리콘 도어가드 8개",
+  "summary": "문콕방지 8개 세트 · 1만원대 · 전차종",
+  "price": 12900,
+  "listPrice": 39000,
   "priceSource": "쿠팡 판매가",
   "checkedAt": "2026-12-13",
-  "shipping": "무료배송",
-  "rating": 4.5,
-  "reviews": 82,
+  "shipping": "로켓배송",
+  "reviews": 338,
   "specs": [
    [
-    "재질",
-    "TPE"
-   ],
-   [
     "구성",
-    "1열+2열(차종별)"
+    "도어가드 8개 + 부착용 패드"
    ],
    [
-    "특징",
-    "차종 지정 재단"
+    "재질",
+    "실리콘(투명)"
+   ],
+   [
+    "용도",
+    "도어 모서리 문콕 방지"
    ],
    [
     "호환",
-    "라브4 6세대 등"
+    "전차종"
    ]
   ],
-  "reasons": "차종을 지정해 재단하는 TPE 매트라 확장형보다 핏이 맞습니다. 새 차에 맞춰 오래 쓰려는 경우 후보가 됩니다.",
+  "reasons": "주차장에서 문을 열 때 생기는 문콕 자국을 막는 8개 세트입니다. 차종을 가리지 않고 도어 모서리에 붙이는 방식이라, 차종 지정 매트처럼 재단을 고를 부담이 없습니다.",
   "checkpoints": [
-   "주문 시 차종·연식을 정확히 골라야 합니다. 잘못 고르면 교환이 어렵습니다.",
-   "차종에 따라 3열·트렁크는 별도입니다.",
-   "TPE도 여름에는 다소 냄새가 날 수 있습니다."
+   "붙이기 전에 도장면의 물기·왁스를 닦아야 접착이 유지됩니다.",
+   "겨울에 붙이면 접착이 약해질 수 있어 실온에서 작업하는 편이 좋습니다.",
+   "세차할 때 고압수를 직접 쏘면 떨어질 수 있습니다."
   ],
-  "drawback": "가격이 7만원대로 이 목록에서 가장 비싸고, 차종 선택을 틀리면 반품·교환이 번거롭습니다.",
-  "notFor": "여러 차에 돌려 쓰려는 분",
+  "drawback": "문콕 자국만 막는 보호용품이라 실내 바닥 오염·흠집에는 영향이 없고, 차종 곡률에 따라 밀착감이 조금씩 다릅니다.",
+  "notFor": "차종 전용 매트처럼 실내 바닥을 덮으려는 분",
   "keywords": [
-   "카매트",
-   "TPE",
-   "차종전용",
-   "티오피"
+   "도어가드",
+   "문콕방지",
+   "실리콘",
+   "실내보호"
   ],
   "pair": [
    "dica-tpe-dv1",
    "dica-coil"
   ],
-  "image": "images/products/top-tpe.jpg",
-  "affiliateUrl": "https://link.coupang.com/a/jogN8ucDPU",
-  "searchQuery": "티오피 TPE 자동차 매트 발판 카매트, 라브4 6세대 하이브리드 2026~ 브라운, 09_토요타"
+  "image": "images/products/sosoitem-doorguard.jpg",
+  "affiliateUrl": "https://link.coupang.com/a/jrVjTAT5Km",
+  "searchQuery": "소소잇템 실리콘 차량 문콕방지 도어가드 모서리 보호 세트, 8개, 투명"
  },
  {
   "id": "sevenels-polar",
