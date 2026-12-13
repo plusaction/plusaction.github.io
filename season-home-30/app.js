@@ -157,11 +157,11 @@
     if (els.seasonText) els.seasonText.textContent = s.banner.text;
     if (els.seasonNote) {
       els.seasonNote.innerHTML = state.preview
-        ? '<b>' + esc(s.name) + ' 시즌 미리보기</b> · ' + esc(s.monthsLabel) + '에 자동 적용되는 추천 순서입니다. 지금 보고 있는 30선은 ' + esc(catalogSeasonName()) + ' 팩입니다.'
+        ? '<b>' + esc(s.name) + ' 시즌 미리보기</b> · ' + esc(s.monthsLabel) + '에 자동 적용되는 추천 순서입니다. 지금 보고 있는 50선은 ' + esc(catalogSeasonName()) + ' 팩입니다.'
         : '<b>지금 ' + MONTH + '월</b> · ' + esc(s.name) + ' 시즌이 자동 적용되었습니다. ' + esc(s.summary);
     }
     if (els.seasonNext) {
-      els.seasonNext.textContent = '다음 자동 전환 ' + NEXT.date.replace(/-/g, '.') + ' → ' + NEXT.name + ' 시즌 30선';
+      els.seasonNext.textContent = '다음 자동 전환 ' + NEXT.date.replace(/-/g, '.') + ' → ' + NEXT.name + ' 시즌 50선';
     }
 
     // 시즌 칩·타임라인
