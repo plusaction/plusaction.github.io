@@ -1,4 +1,4 @@
-/* 쇼츠 일본 주방·홈 30선 — app.js (의존성 없음) */
+/* 쇼츠 일본 주방·홈 50선 — app.js (의존성 없음) */
 (function () {
   'use strict';
 
@@ -94,7 +94,7 @@
   }
 
   function chipsHTML() {
-    var c = '<button class="chip' + (state.cat === 'all' && !state.hot ? ' on' : '') + '" data-cat="all" type="button">전체 30</button>' +
+    var c = '<button class="chip' + (state.cat === 'all' && !state.hot ? ' on' : '') + '" data-cat="all" type="button">전체 ' + P.length + '</button>' +
       '<button class="chip chip-hot' + (state.hot ? ' on' : '') + '" data-hotfilter="1" type="button">🔥 급상승 8</button>';
     CATS.forEach(function (cat) {
       c += '<button class="chip' + (state.cat === cat.id ? ' on' : '') + '" data-cat="' + cat.id + '" type="button">' +
@@ -129,8 +129,8 @@
 
   function countHTML(n) {
     var hot = P.filter(function (p) { return p.hot; }).length;
-    if (n === P.length) return '<b>30선 전체</b> · 이번 주 급상승 ' + hot + '개 · 실제 판매가 기준';
-    return '<b>' + n + '개</b> · 전체 30선에서 추렸습니다';
+    if (n === P.length) return '<b>' + P.length + '선 전체</b> · 이번 주 급상승 ' + hot + '개 · 실제 판매가 기준';
+    return '<b>' + n + '개</b> · 전체 ' + P.length + '선에서 추렸습니다';
   }
 
   function render() {
