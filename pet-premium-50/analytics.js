@@ -26,12 +26,20 @@
     var category = pick(a, 'data-category') || pick(card, 'data-category');
     var href = a.getAttribute('href') || '';
 
-    window.gtag('event', 'coupang_click', {
+    var ev = {
       item_id: itemId,
       item_name: itemName,
       category: category,
       link_type: href.indexOf('link.coupang.com') > -1 ? 'affiliate' : 'search'
+    };
+    /* v2: 상품 id와 유입 경로를 함께 보낸다(상품별 클릭 구분) */
+    var pid = pick(a, 'data-product-id') || pick(card, 'data-product-id');
+    if (pid) ev.product_id = pid;
+    var u = window.__utm || {};
+    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach(function (k) {
+      if (u[k]) ev[k] = u[k];
     });
+    window.gtag('event', 'coupang_click', ev);
   }, true);
 
   /* 비교표·질문 카드 선택 (guide_pick) — data-jump 버튼과 질문 카드 열기 */

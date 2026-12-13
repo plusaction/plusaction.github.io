@@ -10,12 +10,20 @@
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[data-item-id]');
     if (!a) return;
-    window.trackEvent('coupang_click', {
+    var u = window.__utm || {};
+    var p = {
       item_id: a.getAttribute('data-item-id'),
       item_name: a.getAttribute('data-item-name'),
       category: a.getAttribute('data-category'),
       link_type: 'affiliate'
+    };
+    /* v2: 상품 id와 유입 경로를 함께 보낸다(상품별 클릭 구분) */
+    var pid = a.getAttribute('data-product-id') || a.getAttribute('data-item-id');
+    if (pid) p.product_id = pid;
+    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach(function (k) {
+      if (u[k]) p[k] = u[k];
     });
+    window.trackEvent('coupang_click', p);
   }, true);
 })();
 /* === v2 enhancements (2026-12-13b) === */

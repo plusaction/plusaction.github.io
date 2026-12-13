@@ -28,9 +28,15 @@
     var category = pick(a, 'data-category');
     var linkType = pick(a, 'data-link-type') ||
       (a.getAttribute('href').indexOf('link.coupang.com') > -1 ? 'affiliate' : 'search');
-    window.gtag('event', 'coupang_click', {
-      item_id: itemId, item_name: itemName, category: category, link_type: linkType
+    var ev = { item_id: itemId, item_name: itemName, category: category, link_type: linkType };
+    /* v2: 상품 id와 유입 경로를 함께 보낸다(상품별 클릭 구분) */
+    var pid = pick(a, 'data-product-id') || itemId;
+    if (pid) ev.product_id = pid;
+    var u = window.__utm || {};
+    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach(function (k) {
+      if (u[k]) ev[k] = u[k];
     });
+    window.gtag('event', 'coupang_click', ev);
   }, true);
   window.trackEvent('japan30_view', { page: 'catalog' });
 
