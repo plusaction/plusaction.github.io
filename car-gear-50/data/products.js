@@ -18,7 +18,7 @@ window.PRODUCTS=[
   "priceSource": "쿠팡 판매가",
   "checkedAt": "2026-12-13",
   "shipping": "로켓배송",
-  "rating": 5.0,
+  "rating": 5,
   "reviews": 634,
   "specs": [
    [
@@ -354,7 +354,7 @@ window.PRODUCTS=[
   "priceSource": "쿠팡 판매가",
   "checkedAt": "2026-12-13",
   "shipping": "무료배송",
-  "rating": 4.0,
+  "rating": 4,
   "reviews": 547,
   "specs": [
    [
@@ -408,7 +408,7 @@ window.PRODUCTS=[
   "price": 138100,
   "listPrice": 165000,
   "priceSource": "쿠팡 판매가",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-13",
   "shipping": "무료배송",
   "rating": 4.5,
   "reviews": 1219,
@@ -466,7 +466,7 @@ window.PRODUCTS=[
   "priceSource": "쿠팡 판매가",
   "checkedAt": "2026-12-13",
   "shipping": "무료배송",
-  "rating": 4.0,
+  "rating": 4,
   "reviews": 2,
   "specs": [
    [
@@ -520,9 +520,9 @@ window.PRODUCTS=[
   "price": 193790,
   "listPrice": 217500,
   "priceSource": "쿠팡 판매가",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-13",
   "shipping": "무료배송",
-  "rating": 4.0,
+  "rating": 4,
   "reviews": 27,
   "specs": [
    [
@@ -576,7 +576,7 @@ window.PRODUCTS=[
   "price": 23000,
   "listPrice": 23000,
   "priceSource": "쿠팡 판매가",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-13",
   "shipping": "무료배송",
   "rating": 4.5,
   "reviews": 2508,
@@ -632,7 +632,7 @@ window.PRODUCTS=[
   "price": 29000,
   "listPrice": 29000,
   "priceSource": "쿠팡 판매가",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-13",
   "shipping": "무료배송",
   "rating": 4.5,
   "reviews": 34,
@@ -690,7 +690,7 @@ window.PRODUCTS=[
   "priceSource": "쿠팡 판매가",
   "checkedAt": "2026-12-13",
   "shipping": "로켓배송",
-  "rating": 5.0,
+  "rating": 5,
   "reviews": 13904,
   "specs": [
    [
@@ -858,7 +858,7 @@ window.PRODUCTS=[
   "priceSource": "쿠팡 판매가",
   "checkedAt": "2026-12-13",
   "shipping": "로켓배송",
-  "rating": 5.0,
+  "rating": 5,
   "reviews": 4178,
   "specs": [
    [
@@ -912,7 +912,7 @@ window.PRODUCTS=[
   "price": 35980,
   "listPrice": 50700,
   "priceSource": "쿠팡 판매가",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-13",
   "shipping": "무료배송",
   "rating": 4.5,
   "reviews": 831,
@@ -1250,7 +1250,7 @@ window.PRODUCTS=[
   "priceSource": "쿠팡 판매가",
   "checkedAt": "2026-12-13",
   "shipping": "로켓배송",
-  "rating": 5.0,
+  "rating": 5,
   "reviews": 394,
   "specs": [
    [
@@ -1290,7 +1290,11 @@ window.PRODUCTS=[
   ],
   "image": "images/products/haneuihome-ytm2050.jpg",
   "affiliateUrl": "https://link.coupang.com/a/jogw4rLrjM",
-  "searchQuery": "하늬홈 무선 차량용 핸드형 진공청소기, 블랙, YT-M2050A"
+  "searchQuery": "하늬홈 무선 차량용 핸드형 진공청소기, 블랙, YT-M2050A",
+  "slug": "haneuihome-yt-m2050a",
+  "aliases": [
+   "haneuihome-ytm2050"
+  ]
  },
  {
   "id": "dsgachu-handy",
@@ -1306,7 +1310,7 @@ window.PRODUCTS=[
   "priceSource": "쿠팡 판매가",
   "checkedAt": "2026-12-13",
   "shipping": "무료배송",
-  "rating": 5.0,
+  "rating": 5,
   "reviews": 515,
   "specs": [
    [
@@ -1362,7 +1366,7 @@ window.PRODUCTS=[
   "priceSource": "쿠팡 판매가",
   "checkedAt": "2026-12-13",
   "shipping": "로켓배송",
-  "rating": 5.0,
+  "rating": 5,
   "reviews": 6936,
   "specs": [
    [
@@ -1586,7 +1590,7 @@ window.PRODUCTS=[
   "priceSource": "쿠팡 판매가",
   "checkedAt": "2026-12-13",
   "shipping": "로켓배송",
-  "rating": 5.0,
+  "rating": 5,
   "reviews": 2772,
   "specs": [
    [
@@ -1866,7 +1870,7 @@ window.PRODUCTS=[
   "priceSource": "쿠팡 판매가",
   "checkedAt": "2026-12-13",
   "shipping": "무료배송",
-  "rating": 5.0,
+  "rating": 5,
   "reviews": 73,
   "specs": [
    [
@@ -2032,9 +2036,9 @@ window.PRODUCTS=[
   "price": 27010,
   "listPrice": 39000,
   "priceSource": "쿠팡 판매가",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-13",
   "shipping": "로켓배송",
-  "rating": 4.0,
+  "rating": 4,
   "reviews": 1595,
   "specs": [
    [
@@ -2256,7 +2260,7 @@ window.PRODUCTS=[
   "price": 12890,
   "listPrice": 59000,
   "priceSource": "쿠팡 판매가",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-13",
   "shipping": "로켓배송",
   "rating": 4.5,
   "reviews": 7791,
@@ -2312,7 +2316,7 @@ window.PRODUCTS=[
   "price": 46990,
   "listPrice": 79000,
   "priceSource": "쿠팡 판매가",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-13",
   "shipping": "로켓배송",
   "rating": 4.5,
   "reviews": 2316,
@@ -2368,7 +2372,7 @@ window.PRODUCTS=[
   "price": 78000,
   "listPrice": 139000,
   "priceSource": "쿠팡 판매가",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-13",
   "shipping": "무료배송",
   "rating": 4.5,
   "reviews": 82,
@@ -2536,9 +2540,9 @@ window.PRODUCTS=[
   "price": 9700,
   "listPrice": 35200,
   "priceSource": "쿠팡 판매가",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-13",
   "shipping": "로켓배송",
-  "rating": 4.0,
+  "rating": 4,
   "reviews": 190,
   "specs": [
    [
@@ -2706,7 +2710,7 @@ window.PRODUCTS=[
   "priceSource": "쿠팡 판매가",
   "checkedAt": "2026-12-13",
   "shipping": "로켓배송",
-  "rating": 5.0,
+  "rating": 5,
   "reviews": 2519,
   "specs": [
    [

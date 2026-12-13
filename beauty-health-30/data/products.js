@@ -19,6 +19,8 @@
     /* ── 뷰티 디바이스·홈케어 ─────────────────────────────── */
     {
       id: 'cellreturn-led',
+      slug: 'cellreturn-platinum-mq-m2134',
+      aliases: ['cellreturn-led'],
       icon: 'i-device',
       rank: 1,
       cat: 'device',
@@ -101,7 +103,7 @@
       price: 416480,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-11',
+      checkedAt: '2026-12-13',
       specs: [
         ['모델', 'PL5257'],
         ['방식', 'IPL (강펄스광) 제모'],
@@ -247,7 +249,7 @@
       price: 219120,
       listPrice: 259000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-11',
+      checkedAt: '2026-12-13',
       specs: [
         ['용량', '230ml'],
         ['제형', '워터리 에센스'],
@@ -465,7 +467,7 @@
       price: 152000,
       listPrice: 576000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-11',
+      checkedAt: '2026-12-13',
       specs: [
         ['구성', '6개입 × 5봉 (30회분)'],
         ['핵심 성분', '리포좀 글루타치온'],
@@ -537,7 +539,7 @@
       price: 30170,
       listPrice: 53970,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-11',
+      checkedAt: '2026-12-13',
       specs: [
         ['구성', '240정'],
         ['1정', '석류 추출물 500mg'],
@@ -573,7 +575,7 @@
       price: 29700,
       listPrice: 59400,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-11',
+      checkedAt: '2026-12-13',
       specs: [
         ['구성', '30정 × 3박스'],
         ['핵심 성분', '이소플라본'],
@@ -683,7 +685,7 @@
       price: 86000,
       listPrice: 87000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-11',
+      checkedAt: '2026-12-13',
       specs: [
         ['구성', '1일분 × 30입'],
         ['형태', '정 + 액상 병'],
@@ -755,7 +757,7 @@
       price: 29890,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-11',
+      checkedAt: '2026-12-13',
       specs: [
         ['구성', '180g (약 2g × 90포)'],
         ['섭취', '1일 1포'],
@@ -791,7 +793,7 @@
       price: 27280,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-11',
+      checkedAt: '2026-12-13',
       specs: [
         ['구성', '180정'],
         ['형태', 'rTG(재구성 트리글리세리드)'],
@@ -901,7 +903,7 @@
       price: 88800,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-11',
+      checkedAt: '2026-12-13',
       specs: [
         ['구성', '120ml + 120ml'],
         ['용량', '240ml'],
@@ -937,7 +939,7 @@
       price: 54000,
       listPrice: 140000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-11',
+      checkedAt: '2026-12-13',
       specs: [
         ['구성', '500g × 4개 (+소분 파우치)'],
         ['용량', '2,000g'],
@@ -1205,7 +1207,7 @@
       price: 34000,
       listPrice: 34000,
       priceSource: '쿠팡 판매가(2026-12-11 확인)',
-      checkedAt: '2026-12-11',
+      checkedAt: '2026-12-13',
       specs: [
         ['형식', '충전식 히팅뷰러'],
         ['모델명', '와이드핏 24R'],
@@ -1234,7 +1236,7 @@
       price: 29450,
       listPrice: 100000,
       priceSource: '쿠팡 판매가(2026-12-11 확인)',
-      checkedAt: '2026-12-11',
+      checkedAt: '2026-12-13',
       specs: [
         ['용량', '60g × 2개'],
         ['제형', '수분(워터) 타입'],
@@ -1350,7 +1352,7 @@
       price: 30560,
       listPrice: 30560,
       priceSource: '쿠팡 판매가(2026-12-11 확인)',
-      checkedAt: '2026-12-11',
+      checkedAt: '2026-12-13',
       specs: [
         ['구성', '84정'],
         ['섭취', '1일 3정 기준 28일분(상품 페이지 표기 확인)'],
@@ -1379,7 +1381,7 @@
       price: 36230,
       listPrice: 79200,
       priceSource: '쿠팡 판매가(2026-12-11 확인)',
-      checkedAt: '2026-12-11',
+      checkedAt: '2026-12-13',
       specs: [
         ['함량', '1정 글루타치온 600mg(표기)'],
         ['구성', '120정 × 4개'],
@@ -1408,7 +1410,7 @@
       price: 57900,
       listPrice: 57900,
       priceSource: '쿠팡 판매가(2026-12-11 확인)',
-      checkedAt: '2026-12-11',
+      checkedAt: '2026-12-13',
       specs: [
         ['형태', '분말'],
         ['배합', '저분자 피쉬콜라겐·히알루론산·엘라스틴·석류'],
@@ -1437,7 +1439,7 @@
       price: 89490,
       listPrice: 89490,
       priceSource: '쿠팡 판매가(2026-12-11 확인)',
-      checkedAt: '2026-12-11',
+      checkedAt: '2026-12-13',
       specs: [
         ['구성', '84정 × 3개'],
         ['기간', '1일 3정 기준 약 3개월'],
@@ -1466,7 +1468,7 @@
       price: 47900,
       listPrice: 59900,
       priceSource: '쿠팡 판매가(2026-12-11 확인)',
-      checkedAt: '2026-12-11',
+      checkedAt: '2026-12-13',
       specs: [
         ['구성', '60정'],
         ['특징', '7종 기능성 원료 복합'],
@@ -1476,7 +1478,7 @@
       reasons: '리뷰 2,615건으로 이 사이트 건강기능식품 중 후기가 가장 많은 축입니다. 여러 통을 따로 먹기 번거로울 때 한 정으로 정리하는 구성이고, 5만원 안쪽이라 시작 부담이 적습니다.',
       checkpoints: ['1일 1정 기준 60일분입니다. 실제 섭취량과 총 정수를 확인하세요.', '7종 원료의 함량이 각각 표시되어 있는지 확인하세요. 함량이 낮은 원료도 있습니다.', '복용 중인 약(특히 혈압·혈당)이 있으면 전문가와 상담하세요.'],
       tags: ['대웅제약', '합쎈', '멀티비타민', '7종', '건기식'],
-      pair: ['daewoong-hapsen-2', 'ainscare-mag-omega3'],
+      pair: ['solgar-magnesium-b6', 'ainscare-mag-omega3'],
       image: 'images/daewoong-hapsen-1.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jnRWR0e5dI',
       searchQuery: '대웅제약 합쎈 오비씨디유마아',
@@ -1542,33 +1544,34 @@
       notFor: '한 달 이상 꾸준히 먹을 제품을 찾는 분, 특정 성분 고함량이 필요한 분'
     },
     {
-      id: 'daewoong-hapsen-2',
+      id: 'solgar-magnesium-b6',
       icon: 'i-capsule',
       rank: 46,
       cat: 'supplement',
-      brand: '대웅제약',
-      name: '대웅제약 합쎈 오-비-씨-디-유-마-아 60정 2개',
-      short: '대웅제약 합쎈 2개',
-      summary: '2개월 구성, 개당 4만 5,600원',
-      price: 91200,
-      listPrice: 119800,
-      priceSource: '쿠팡 판매가(2026-12-11 확인)',
-      checkedAt: '2026-12-11',
+      brand: '솔가',
+      name: '솔가 마그네슘 비타민 B6 포함 타블렛, 100정, 1개',
+      short: '솔가 마그네슘+B6 100정',
+      summary: '마그네슘에 B6를 더한 기본 영양제',
+      price: 8340,
+      listPrice: 11760,
+      priceSource: '쿠팡 판매가(2026-12-13 확인)',
+      checkedAt: '2026-12-13',
       specs: [
-        ['구성', '60정 × 2개'],
-        ['기간', '1일 1정 기준 약 120일'],
-        ['개당', '45,600원'],
-        ['리뷰', '2,615건 평점 4.5']
+        ['구성', '100정'],
+        ['함께 든 성분', '비타민 B6 (제품명 표기)'],
+        ['정가', '11,760원'],
+        ['할인', '29% (2026-12-13 표시)'],
+        ['형태', '타블렛']
       ],
-      reasons: '1개(47,900원)보다 개당 2,300원 싼 2개 구성입니다. 4개월 치를 한 번에 사는 셈이라 매달 재구매하는 번거로움을 줄일 수 있습니다.',
-      checkpoints: ['4개월 치라 유통기한을 확인하세요.', '먼저 1개로 맞는지 확인한 뒤 늘리는 편이 안전합니다.', '정가는 119,800원이지만 실제 결제가는 9만원대입니다.'],
-      tags: ['대웅제약', '합쎈', '2개월', '묶음', '멀티비타민'],
+      reasons: '앞의 9개가 멀티비타민·유산균·오메가3·루테인처럼 목적이 뚜렷한 제품이라 단일 미네랄 하나를 넣었습니다. 마그네슘에 비타민 B6를 함께 담은 100정 구성이고, 2026-12-13 표시 기준 11,760원 정가에서 29% 내린 8,340원입니다.',
+      checkpoints: ['1일 섭취량과 마그네슘 함량은 상품 페이지의 영양정보 표기를 확인하세요.', '신장 질환이 있거나 다른 미네랄제와 함께 먹는다면 전문가와 상담하세요.', '100정이라 개봉 후 습기 차단 보관이 필요합니다.', '할인율은 확인 시점 기준입니다. 결제 화면의 최종 금액을 보세요.'],
+      tags: ['솔가', '마그네슘', '비타민B6', '100정', '미네랄'],
       pair: ['daewoong-hapsen-1', 'ainscare-mag-omega3'],
-      image: 'images/daewoong-hapsen-2.jpg',
-      affiliateUrl: 'https://link.coupang.com/a/jnRZtKuUpM',
-      searchQuery: '대웅제약 합쎈 60정 2개',
-      drawback: '처음 먹는 제품을 4개월 치로 사는 구성이라 맞지 않으면 부담이 크고, 정제 보관 공간도 필요합니다.',
-      notFor: '처음 시도하는 분, 유통기한이 짧은 상품을 받을 가능성을 피하고 싶은 분'
+      image: 'images/solgar-magnesium-b6.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jrksRULWM0',
+      searchQuery: '솔가 마그네슘 비타민 B6 포함 타블렛 100정',
+      drawback: '단일 미네랄 제품이라 여러 성분을 한 번에 챙기려는 사람에게는 부족하고, 타블렛이라 삼키는 게 불편할 수 있습니다.',
+      notFor: '한 제품으로 여러 성분을 채우려는 분, 츄어블을 찾는 분'
     },
     {
       id: 'drgroot-scalp-itchy-1',

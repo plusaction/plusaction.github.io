@@ -1,13 +1,13 @@
 /* 반려동물 프리미엄 용품 50선 — 상품 데이터 (1/4: 분류 + 급식·정수 10)
- * 기준일: 2026-12-13 (국내 판매처·공식몰 공개 판매가 참고값)
+ * 기준일: 2026-12-13 (국내 판매처·공식몰 쿠팡 확인 판매가 참고값)
  *
  * coupangUrl : 다음 단계에서 쿠팡 파트너스 제휴 링크(link.coupang.com/a/…)로 교체합니다.
  *              지금은 'PENDING' 이고, app.js 가 searchQuery 로 쿠팡 검색 URL을 만들어 씁니다.
  * image      : 실제 상품 사진을 내려받기 전까지 쓰는 분류별 로컬 SVG 폴백입니다.
  *              다음 단계에서 images/{id}.jpg 로 바꾸면 카드·상세·가이드가 그대로 따라옵니다.
  * fit        : 그 제품을 쓸 수 있는 체중·크기·마릿수 기준입니다. 반려동물 안전의 첫 조건입니다.
- * price      : 공개 판매가 참고값입니다. 판매처·쿠폰·옵션·시점에 따라 달라지므로
- *              제휴 링크를 연결하는 단계에서 다시 확인합니다.
+ * price      : 쿠팡 확인 판매가 참고값입니다. 판매처·쿠폰·옵션·시점에 따라 달라지므로
+ *              제휴 매일 아침 점검에서 다시 확인합니다.
  */
 (function () {
   'use strict';
@@ -33,8 +33,8 @@
       summary: '펌프에 전선이 없는 순환식 정수기, 물통만 들어 세척합니다',
       price: 162900,
       listPrice: 181000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '고양이 1마리 · 소형견 · 물통 1.3L',
       specs: [
         ['용량', '1.3L(국내 표기)'],
@@ -69,8 +69,8 @@
       summary: '무선 펌프 순환식 정수기',
       price: 105800,
       listPrice: 132200,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '고양이 1마리 · 1L · 신장·음수량 관리',
       specs: [
         ['용량', '1L'],
@@ -249,8 +249,8 @@
       summary: '전원 없이 쓰는 세라믹 물그릇, 세척이 가장 단순합니다',
       price: 46900,
       listPrice: 49900,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '고양이 1마리 · 소형견 · 1.2L',
       specs: [
         ['용량', '1.2L'],
@@ -285,8 +285,8 @@
       summary: '건식 사료 3L를 밀폐 보관하고 앱으로 급여하는 급식기',
       price: 169880,
       listPrice: 169880,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '고양이·중소형견 · 3L · 건식 전용',
       specs: [
         ['용량', '3L'],
@@ -321,8 +321,8 @@
       summary: '급여와 함께 아이 얼굴을 확인하는 카메라 내장 급식기',
       price: 119000,
       listPrice: 219000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '고양이·중소형견 · 4L · 건식 전용',
       specs: [
         ['용량', '4L'],
@@ -394,8 +394,8 @@
       summary: '자동 세척·앱 제어 화장실',
       price: 890140,
       listPrice: 890140,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '생후 6개월·1.5kg 이상 고양이 · 다묘 가능',
       specs: [
         ['형태', '원통 회전형'],
@@ -502,8 +502,8 @@
       summary: '대형 후드형 자동화장실',
       price: 869000,
       listPrice: 869000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '1.5~7kg 고양이 1~2마리 · 좁은 공간',
       specs: [
         ['형태', '원통 회전형(소형)'],
@@ -610,8 +610,8 @@
       summary: '고체 탈취제 300g + 화장실용 구성',
       price: 22900,
       listPrice: 30800,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '고양이 1마리 기준 4주 · 2개입',
       specs: [
         ['수량', '2개입'],
@@ -718,8 +718,8 @@
       summary: '연장형 대형 배변판(펫매트 별매)',
       price: 35570,
       listPrice: 56500,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '소형견·중형견 · 배변판 68×48cm',
       specs: [
         ['배변판', '68 × 48cm · 테두리형'],
@@ -755,8 +755,8 @@
       summary: '공기압 바퀴와 무게 12.1kg, 장거리 산책용 프레임',
       price: 970500,
       listPrice: 1518900,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '20kg 이하 · 중소형견 · 장거리 산책',
       specs: [
         ['내하중', '20kg'],
@@ -782,6 +782,8 @@
     },
     {
       id: 'ivi-yaya-retro-2',
+      aliases: ['ivi-yaya-retro-2'],
+      slug: 'ivi-yaya-cleop-2-0-fs2191',
       icon: 'i-stroller',
       rank: 22,
       cat: 'travel',
@@ -791,8 +793,8 @@
       summary: '데님 컬러 일체형 유모차',
       price: 380000,
       listPrice: 380000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '25kg 이하 · 중대형견 · 외출 짐이 많은 집',
       specs: [
         ['내하중', '25kg'],
@@ -827,8 +829,8 @@
       summary: '캐리어 폭 37cm, 6.9kg 경량에 25kg까지',
       price: 399000,
       listPrice: 500000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '권장 20kg · 최대 25kg · 소형견 2마리',
       specs: [
         ['내하중', '권장 20kg · 최대 25kg'],
@@ -863,8 +865,8 @@
       summary: '콰트로 서스펜션을 넣은 25kg급 중형견 유모차',
       price: 279000,
       listPrice: 359000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '25kg 이하 · 중형견 · 도심 산책',
       specs: [
         ['내하중', '25kg'],
@@ -1007,8 +1009,8 @@
       summary: '카시트 겸 이동장',
       price: 342830,
       listPrice: 342830,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '8~16kg · 가슴둘레 실측 필요 · 뒷좌석 전용',
       specs: [
         ['방식', '3점식 벨트 고정 카시트 겸 이동장'],
@@ -1043,8 +1045,8 @@
       summary: '기내 반입용 이동가방',
       price: 55000,
       listPrice: 55000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '7kg 이하 · 항공사 규격 · 기내 반입',
       specs: [
         ['방식', '3면 개방 · 상단·측면 접이'],
@@ -1079,8 +1081,8 @@
       summary: '위에서 열리는 캐리어, 병원 이동이 편해집니다',
       price: 111700,
       listPrice: 111700,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '6kg 이하 고양이 · 소형견 · 병원 이동',
       specs: [
         ['방식', '상단·전면 개방'],
@@ -1152,8 +1154,8 @@
       summary: '대형견용 150L 드라이룸',
       price: 519000,
       listPrice: 749000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '20kg 안팎 대형견·다견 · 4팬',
       specs: [
         ['구성', '4팬 · 음이온 · UV 살균'],
@@ -1188,8 +1190,8 @@
       summary: '960W 저소비전력, 깊이 75cm 중형견용',
       price: 649000,
       listPrice: 1199000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '중형견 · 10~15kg 권장 · 50×75×68cm',
       specs: [
         ['권장 체급', '중형견'],
@@ -1297,7 +1299,7 @@
       price: 338100,
       listPrice: 499000,
       priceSource: '쿠팡 판매가 · 2026-12-13 확인',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       fit: '소형견·고양이 · 47.2×50.9×50.5cm',
       specs: [
         ['권장 체급', '소형견·고양이'],
@@ -1332,8 +1334,8 @@
       summary: '음이온·UV·저소음 드라이룸',
       price: 147900,
       listPrice: 310000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '8kg 이하 소형견·고양이 · 유리창형',
       specs: [
         ['권장 체급', '소형견·고양이'],
@@ -1477,8 +1479,8 @@
       summary: '닭·칠면조·생선을 함께 쓴 고단백 대용량 사료',
       price: 126800,
       listPrice: 139300,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '성견 · 중대형견 · 11.4kg 대용량',
       specs: [
         ['중량', '11.4kg'],
@@ -1549,8 +1551,8 @@
       summary: '푸들 전용 알갱이와 관절 성분을 표기한 견종 사료',
       price: 44500,
       listPrice: 49500,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '푸들 성견 · 3kg · 관절 성분 표기',
       specs: [
         ['중량', '3kg'],
@@ -1585,8 +1587,8 @@
       summary: '실내묘의 털 배출과 변 냄새를 겨냥한 고양이 사료',
       price: 58810,
       listPrice: 58810,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '성묘 실내묘 · 2kg',
       specs: [
         ['중량', '2kg'],
@@ -1621,8 +1623,8 @@
       summary: '가수분해 단백질 10kg 대용량, 알레르기 민감견용',
       price: 61000,
       listPrice: 74000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '전 연령 · 소형견 · 10kg 대용량',
       specs: [
         ['중량', '10kg'],
@@ -1657,8 +1659,8 @@
       summary: '관절 기능성 사료 3.6kg',
       price: 47500,
       listPrice: 47500,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '전 연령 · 10~25kg 중형견 · 8.5kg',
       specs: [
         ['중량', '8.5kg'],
@@ -1693,8 +1695,8 @@
       summary: '칠면조·오리·연어에 초록입홍합을 더한 노령 소형견용',
       price: 101800,
       listPrice: 107000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '소형 시니어견 · 9.98kg · 그레인프리',
       specs: [
         ['중량', '9.98kg'],
@@ -1729,8 +1731,8 @@
       summary: '글루코사민·콘드로이친 함량이 표기된 관절 보조제',
       price: 49900,
       listPrice: 49900,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
+      checkedAt: '2026-12-13',
       fit: '10~30kg 중대형견 · 132정',
       specs: [
         ['성분', '글루코사민·콘드로이친·MSM'],

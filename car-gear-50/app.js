@@ -16,6 +16,19 @@
     });
   }
   function byId(id) { for (var i = 0; i < P.length; i++) if (P[i].id === id) return P[i]; return null; }
+
+  /* v2: slug·aliases 로도 #p= 딥링크가 열리게 (기존 주소 유지) */
+  var __baseById = byId;
+  byId = function (id) {
+    var p = __baseById(id);
+    if (p) return p;
+    for (var i = 0; i < P.length; i++) {
+      var q = P[i];
+      if (q.slug === id) return q;
+      if (q.aliases && q.aliases.indexOf(id) !== -1) return q;
+    }
+    return null;
+  };
   function catName(id) { for (var i = 0; i < CATS.length; i++) if (CATS[i].id === id) return CATS[i].name; return id; }
   function bucket(n) { return n <= 20000 ? 'under2' : (n <= 50000 ? '2to5' : 'over5'); }
 
