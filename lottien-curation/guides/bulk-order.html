@@ -13,23 +13,51 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "판촉·업소용 물티슈 살 때 — 개당 단가와 최소 수량 계산법", "description": "10매 1,000개부터 100매 125개까지, 그린페이퍼에코 판촉·업소용 구성의 개당 단가를 계산해 비교했습니다.", "author": {"@type": "Organization", "name": "로띠앙·그린페이퍼에코 물티슈 47"}, "publisher": {"@type": "Organization", "name": "로띠앙·그린페이퍼에코 물티슈 47"}, "datePublished": "2026-12-14", "dateModified": "2026-12-14", "mainEntityOfPage": "https://plusaction.github.io/lottien-curation/guides/bulk-order.html", "inLanguage": "ko-KR"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "판촉용에 회사 로고를 넣을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "쿠팡에서 파는 구성은 인쇄 없는 기성품입니다. 로고·문구 인쇄는 제조사(그린페이퍼에코)와 별도로 상의해야 하며, 이 사이트 가격에는 포함되지 않습니다."}}, {"@type": "Question", "name": "1,000개는 어디에 보관하나요?", "acceptedAnswer": {"@type": "Answer", "text": "10매 1,000개는 박스 여러 개로 나뉘어 오는 경우가 많습니다. 습기 없는 실내에 두고, 개봉한 박스부터 쓰세요."}}]}</script>
 <style>
-:root{--ink:#1d1b18;--muted:#6f6a61;--line:#e6e1d8;--accent:#2f6f57;--bg:#fbf9f5}
+:root{--ink:#0d1714;--ink-2:#33443d;--muted:#65776f;--line:#e4e9e6;--surface:#fff;
+  --accent:#0d6a56;--accent-deep:#084a3c;--accent-soft:#e7f3ee;--bg:#f4f6f4}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
-header,main,footer{max-width:780px;margin:0 auto;padding:0 18px}
-header{padding-top:20px}
-header a{color:var(--accent);text-decoration:none;font-weight:700;font-size:14px}
-h1{font-size:24px;line-height:1.35;margin:14px 0 6px}
-.lead{color:var(--muted);margin:0 0 22px;font-size:14.5px}
-h2{font-size:17.5px;margin:30px 0 8px;padding-top:8px;border-top:1px solid var(--line)}
-h3{font-size:15px;margin:18px 0 4px}
-p,li{font-size:14.5px}
-table{width:100%;border-collapse:collapse;margin:14px 0;font-size:13px}
-th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
-th{background:#f2eee6;font-weight:600}
-td a{color:var(--accent)}
-.note{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:13px;color:var(--muted)}
-footer{margin:40px auto 50px;color:var(--muted);font-size:12.5px;border-top:1px solid var(--line);padding-top:14px}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  word-break:keep-all;overflow-wrap:break-word;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 20px}
+header{padding-top:22px}
+header a{display:inline-flex;align-items:center;gap:6px;color:var(--accent-deep);text-decoration:none;
+  font-weight:800;font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:999px;
+  padding:7px 13px;box-shadow:0 1px 2px rgba(13,23,20,.04)}
+header a:hover{border-color:#c2e0d5}
+h1{font-size:clamp(22px,3.2vw,28px);line-height:1.3;letter-spacing:-.04em;margin:20px 0 8px}
+.lead{color:var(--muted);margin:0 0 26px;font-size:13.5px;line-height:1.65}
+h2{font-size:18px;letter-spacing:-.03em;margin:34px 0 10px;display:flex;align-items:center;gap:9px}
+h2::before{content:"";flex:none;width:16px;height:3px;border-radius:3px;background:var(--accent)}
+h3{font-size:14.5px;margin:20px 0 4px;letter-spacing:-.02em}
+p,li{font-size:14.5px;line-height:1.8;color:var(--ink-2)}
+ul{padding-left:18px;margin:8px 0 0}
+table{width:100%;border-collapse:separate;border-spacing:0;margin:16px 0;font-size:13px;
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+th,td{border-bottom:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}
+th{background:#eef3f0;font-weight:700;color:var(--ink-2);font-size:12px;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td a{color:var(--accent-deep);font-weight:700;text-decoration:none}
+td a:hover{text-decoration:underline}
+.note{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;
+  font-size:12.5px;line-height:1.75;color:var(--muted)}
+footer{margin:44px auto 56px;color:var(--muted);font-size:12px;border-top:1px solid var(--line);padding-top:16px}
+footer a{color:var(--accent-deep);text-decoration:none;font-weight:600}
+@media(max-width:620px){
+  h1{font-size:22px}
+  /* 좁은 화면: 비교표를 세로 카드로 — 4열을 우겨넣지 않는다 */
+  table{display:block;border:0;background:none;font-size:13px}
+  thead{display:none}
+  tbody{display:block}
+  tr{display:block;background:var(--surface);border:1px solid var(--line);border-radius:14px;
+    padding:12px 14px;margin:0 0 10px}
+  td{display:block;border:0;padding:2px 0;font-size:13px;line-height:1.6}
+  td:nth-child(1){font-weight:800;font-size:13.5px;letter-spacing:-.02em;margin-bottom:3px}
+  td:nth-child(2){color:var(--accent-deep);font-weight:800;font-variant-numeric:tabular-nums}
+  td:nth-child(4){color:var(--muted);font-size:12.5px;margin-top:6px;padding-top:7px;
+    border-top:1px dashed var(--line)}
+  td:nth-child(4)::before{content:"아쉬운 점 · ";font-weight:700;color:var(--muted)}
+}
 </style>
 </head>
 <body>
