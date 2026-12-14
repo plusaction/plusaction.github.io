@@ -1,36 +1,22 @@
 # 시즌 팩 (data/packs)
 
-시즌마다 30선을 통째로 바꾸는 단위입니다.
+시즌마다 50선을 통째로 바꾸는 단위입니다.
 
 ```
 data/packs/
-  winter.js   ← 지금 있는 팩 (겨울 12~2월, 30개)
-  spring.js   ← 3월 전에 추가 (형식 동일)
-  summer.js   ← 6월 전에 추가
-  autumn.js   ← 9월 전에 추가
+  winter.js   ← 지금 있는 팩 (겨울 12~2월, 겨울 전용 50개)
 ```
 
 ## 규칙
 
-- 파일 하나가 `window.CATEGORIES`(5개)와 `window.PRODUCTS`(30개)를 정의합니다.
-  `data/products.js` 와 같은 형식이고, 각 상품에 `season: 'spring'` 처럼 시즌 id를 넣습니다.
-- 분류 id는 시즌이 달라도 같게 씁니다: `climate`(가습·공기), `heat`(난방), `laundry`(건조·스타일러), `clean`(청소), `kitchen`(주방).
-  여름 팩이라면 `climate` 안에 에어컨·제습기를 넣는 식입니다.
-- `rank` 는 1~30 연속, 분류별 6개를 지켜야 `tests/validate.py` 가 통과합니다.
+- 파일 하나가 `window.CATEGORIES`(5개)와 `window.PRODUCTS`(50개)를 정의합니다.
+  `data/products.js` 와 같은 형식이고, 각 상품에 `season: 'winter'` 처럼 시즌 id를 넣습니다.
+- 2026-12-14 겨울 특화 개편으로 분류는 5개 모두 겨울 품목입니다:
+  `humid`(가열식·대용량 가습기), `mat`(카본매트·전기요·온수매트), `heater`(온풍기·히터·전기난로),
+  `dry`(건조기·의류관리·침구건조), `bath`(욕실난방·방한 소형가전).
+- `rank` 는 1~50 연속, 분류별 10개를 지켜야 `tests/validate.py` 가 통과합니다.
+- 새 계절 팩을 만들 때도 같은 5개 분류를 쓰고, 그 계절에 실제로 쓰는 품목으로 10개씩 채웁니다.
+  50선은 겨울 품목으로 고정되어 있고 `data/seasons.js` 가 계절별 우선순위(정렬·배너)만 바꿉니다.
 - 팩이 없으면 교체 스크립트가 **아무 것도 바꾸지 않고** 실패를 보고합니다. 이전 팩이 그대로 남습니다.
-
-## 교체
-
-```bash
-# 지금 달 기준으로 무엇이 바뀌는지 확인
-python3 scripts/season_rollover.py
-
-# 실제 교체 (팩이 있을 때만)
-python3 scripts/season_rollover.py --write
-```
-
-교체하면 `data/products.js` 가 새 팩으로 바뀌고, 이전 파일은
-`data/backups/products-{이전시즌}-{YYYYMMDD}.js` 로 남습니다. 이어서
-`scripts/render_static.py` 가 index.html 의 정적 목록·ItemList JSON-LD 를 새 팩에 맞춰 갱신합니다.
-
-교체 이력은 `data/season-state.json` 에 남습니다.
+- 상품을 바꿀 때는 쿠팡 파트너스(AF8029035) 단축 링크·실사 이미지·판매가를 함께 맞추고,
+  이미지 출처는 `work/records.jsonl` 에 남깁니다.
