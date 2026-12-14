@@ -501,3 +501,54 @@ section[id]{scroll-margin-top:64px}
   *,*::before,*::after{transition:none!important;animation:none!important}
   .card:hover,.gcard:hover,.to-top:hover{transform:none}
 }
+
+/* === v4: 용도 구분 · 핵심 스펙 · 팩당 단가 · 한 달 예상 비용 (2026-12-14) === */
+.tb-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;min-width:0}
+.modes{display:inline-flex;gap:2px;padding:3px;border:1px solid var(--line-strong);border-radius:999px;
+  background:var(--surface-2);flex:0 0 auto}
+.modes .mchip{border:0;background:transparent;border-radius:999px;padding:6px 10px;font:inherit;
+  font-size:12px;font-weight:700;color:var(--ink-2);cursor:pointer;white-space:nowrap;line-height:1.25;
+  transition:background .18s,color .18s,box-shadow .18s}
+.modes .mchip b{font-weight:800;color:var(--sub);font-variant-numeric:tabular-nums;margin-left:1px}
+.modes .mchip:hover{color:var(--accent-deep)}
+.modes .mchip.on{background:#fff;color:var(--accent-deep);box-shadow:0 1px 4px rgba(13,23,20,.14)}
+.modes .mchip.on b{color:var(--accent-deep)}
+.pricechips{flex:1 1 auto;min-width:0}
+.card .unit{font-size:10.5px;font-weight:800;color:var(--accent-deep);letter-spacing:-.01em;
+  font-variant-numeric:tabular-nums}
+/* 상세 모달 핵심 스펙 줄 */
+.m-feat{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin:0 0 10px}
+.m-feat span{background:var(--surface-2);border:1px solid var(--line);border-radius:999px;
+  padding:3px 9px;font-size:11px;font-weight:600;color:var(--ink-2)}
+.m-feat b{font-size:11.5px;font-weight:800;color:var(--accent-deep);font-variant-numeric:tabular-nums;margin-left:2px}
+/* 한 달 예상 비용 */
+.m-cost{background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.m-cost h4{margin-bottom:6px}
+.cost-days{display:flex;gap:5px;margin-bottom:7px;flex-wrap:wrap}
+.cost-days button{border:1px solid var(--line-strong);background:#fff;border-radius:999px;padding:5px 10px;
+  font:inherit;font-size:11.5px;font-weight:700;color:var(--ink-2);cursor:pointer;line-height:1.3;
+  transition:background .18s,border-color .18s,color .18s}
+.cost-days button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.cost-box{display:flex;flex-direction:column;gap:2px}
+.cost-lead{font-size:14px;letter-spacing:-.02em;color:var(--accent-deep);font-variant-numeric:tabular-nums}
+.cost-sub{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
+/* 비교표 맨 아래 '쿠팡에서 보기' */
+.cmp-cta{display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:6px 12px;
+  border-radius:10px;background:linear-gradient(180deg,#15806a,#0d6a56);color:#fff;font-size:11.5px;
+  font-weight:800;text-decoration:none;white-space:nowrap;box-shadow:0 8px 16px -14px rgba(13,106,86,1)}
+.cmp-cta:active{filter:brightness(1.06)}
+.cmp-buy td{vertical-align:middle}
+@media(max-width:420px){
+  .modes .mchip{padding:6px 8px;font-size:11.5px}
+}
+.chiplabel{flex:none;display:inline-flex;align-items:center;font-size:10px;font-weight:800;letter-spacing:.12em;
+  color:var(--sub);padding:0 1px 0 0;text-transform:none}
+@media(min-width:640px){
+  .tb-row{gap:14px}
+  .pricechips{border-left:1px solid var(--line);padding-left:12px}
+}
+@media(max-width:620px){
+  /* 좁은 화면에서는 비교표 구매 버튼이 두 줄로 접혀 표 폭을 밀지 않는다 */
+  .cmp-cta{white-space:normal;word-break:keep-all;padding:6px 7px;font-size:10.5px;line-height:1.25;text-align:center}
+  .m-specs.cmp th{width:16%}
+}
