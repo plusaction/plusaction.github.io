@@ -297,3 +297,79 @@ main{padding:10px 14px 28px;max-width:980px;margin:0 auto}
   .glance-table td[data-label="바로 보기"]{flex-direction:column;align-items:stretch;gap:4px}
   .glance-table .g-go,.glance-table .g-buy{justify-content:center;min-height:26px;font-size:10.5px;padding:0 8px}
 }
+/* ══ POLISH-2026-12-14 START ══
+/* ══════════════════════════════════════════════════════════════════════
+   2026-12-14 PC·모바일 레이아웃 / UI·UX 정비
+   ① 위에서 아래까지 하나의 중앙 축(1080 안쪽 24px)  ② PC 칩·급상승 줄 잘림 방지
+   ③ 상황별 추천 3개 정리  ④ 흐린·작은 글씨 시인성
+   ══════════════════════════════════════════════════════════════════════ */
+/* ① main 이 컨테이너가 되고, 안쪽 블록은 모두 같은 좌우선(16/24px)에 선다 */
+main { max-width: 1080px; margin: 0 auto; padding: 10px 16px 28px; }
+main > .wrap, main > .pick3 > .pick3-in { padding-left: 0; padding-right: 0; }
+.gfold { width: auto !important; max-width: none !important; margin: 12px 0 0 !important; }
+.foot { max-width: 1080px; padding: 16px 16px 30px; }
+
+/* ① 상황별 추천 3개 — 배지·제목·가격·버튼이 서로 겹치지 않게 3행 그리드로 정리.
+      제목은 카드 폭 전체를 쓰고 keep-all 로 단어 중간에서 끊기지 않는다. */
+.p3 { grid-template-columns: minmax(0,1fr) auto !important; grid-template-areas: "main buy" !important;
+      align-items: end !important; column-gap: 8px !important; }
+.p3 .p3-in { grid-area: main !important; display: grid !important;
+      grid-template-columns: minmax(0,1fr) auto !important;
+      grid-template-areas: "badge badge" "title title" "price go" !important;
+      align-items: center !important; column-gap: 8px !important; row-gap: 2px !important; padding: 0 !important; }
+.p3 .p3-b { grid-area: badge !important; justify-self: start !important; margin-bottom: 3px;
+      font-size: 11px !important; line-height: 1.3 !important; padding: 3px 8px !important; }
+.p3 .p3-c { display: contents !important; }
+.p3 .p3-t { grid-area: title !important; font-size: 13px !important; line-height: 1.34 !important;
+      word-break: keep-all; overflow-wrap: anywhere; }
+.p3 .p3-p { grid-area: price !important; font-size: 11.5px !important; line-height: 1.3 !important;
+      font-weight: 700 !important; white-space: nowrap; }
+.p3 .p3-go { grid-area: go !important; justify-self: end !important; font-size: 11.5px !important;
+      white-space: nowrap; }
+.p3 .p3-buy { grid-area: buy !important; align-self: end !important; height: 30px; }
+
+/* ② PC: 분류·가격 칩은 줄바꿈, 급상승 8개는 4칸 그리드 두 줄로 잘리지 않게 */
+@media (min-width: 760px) {
+  main { padding: 14px 24px 40px; }
+  .foot { padding: 18px 24px 34px; }
+  .chips, .chips-inline { flex-wrap: wrap; overflow: visible; row-gap: 6px; }
+  .chips-sub { flex-wrap: wrap; row-gap: 8px; }
+  .hotline { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 6px; overflow: visible; }
+  .hot-chip { max-width: none; padding: 5px 6px 5px 5px; font-size: 11.5px; gap: 5px; }
+  .p3 { padding: 11px 12px !important; }
+  .p3-list { gap: 10px; }
+}
+.hot-chip .t { min-width: 0; }
+.hot-chip .p { white-space: nowrap; }
+
+:root { --sub-2: #6f6a61; }
+.was, .foot, .foot-sub, .hero-meta, .topbar-meta, .fold-hint, .set-card .why,
+.guide-card .s, .faq-a, .allcat-item a, .allcat-meta, .countrow, .brief-what,
+.trust-method, .trust-disc, .pick3-hint { color: var(--sub-2); }
+.card .was, .m-price s { color: #78736d; }
+.m-tag { color: #665f56; }
+.m-sec h4 { color: #77603f; }
+.modal-x { color: #5f5a52; }
+/* ③ 작은 글씨 시인성 — PC는 11.5px 이상, 모바일은 9~10px대만 11px로 올린다 */
+@media (min-width: 760px) {
+  s, small, dd, .card-price s, .pm-price s, .brief-line, .pick3-hint, .g-n, .gfold-x, .p3-b,
+  .p3-p, .p3-go, .card-cat, .card-pros-lb, .rank, .allcat-rank, .allcat-n, .trust-method,
+  .trust-disc, .meta, .badge, .off, .was, .n, .logo-mark, .card-focus, .sc-months, .sc-badge,
+  .hero-kicker, .hero-cta, .hero-badge, .sb-tag, .cmpg-tag, .cmpg-meta, .pm-price-meta,
+  .count, .countrow, .allcat-meta, .fold-hint, .foot-note, .copyright, .m-tag,
+  .card .acts button, .btn-cmp, .btn-cmp span, th, .lvl, .sc-now,
+  .topbar-meta, .topbar-meta span, .hero-meta, .hero-meta b, .hero-meta span,
+  .sc-nextup, .sc-nextup b, .trust-line, .trust-line span, .trust-line b,
+  .guide-meta, .cmpg-meta, .gm-meta, .pm-price-meta, .pm-specs dt, .m-specs th,
+  .m-src, .m-price-note, .m-set .r, .m-pair .s, .m-pair button span, .guide-card .s,
+  .glance-table thead th { font-size: 11.5px !important; }
+  .p3 .p3-b { font-size: 11.5px !important; }
+}
+@media (max-width: 759px) {
+  .off, .card-focus, .allcat-rank, .allcat-n, .cmpg-tag, .sc-months, .p3-b, .g-n, .pick3-hint,
+  .rank, .card-cat, .card-pros-lb, .btn-cmp, .btn-cmp span, .lvl, .sc-now,
+  .pm-specs dt, .m-specs th, .pm-price-meta, .cmpg-meta, .guide-meta, .gm-meta,
+  .m-src, .m-price-note, .m-set .r, .m-pair .s, .m-pair button span, .guide-card .s
+  { font-size: 11px !important; }
+}
+
