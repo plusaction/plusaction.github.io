@@ -552,3 +552,9 @@ section[id]{scroll-margin-top:64px}
   .cmp-cta{white-space:normal;word-break:keep-all;padding:6px 7px;font-size:10.5px;line-height:1.25;text-align:center}
   .m-specs.cmp th{width:16%}
 }
+/* v4.1: 필터 줄 라벨 가독성 (10px 연회색 → 10.5px muted) */
+.chiplabel{font-size:10.5px;color:var(--muted);letter-spacing:.1em;padding-right:2px}
+/* v4.2: 용도 구분을 '칩 묶음'이 아니라 하나의 조작기(segmented)로 읽히게 */
+.modes{background:#e5ece7;border-color:#cfd9d3}
+.modes .mchip{color:#3c4a44}
+@media(max-width:420px){.modes{gap:1px}}
