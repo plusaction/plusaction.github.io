@@ -82,7 +82,7 @@
 .slim-body .brief-safety{margin:0}
 /* 한눈에 비교 · 선택 가이드 접이식 */
 /* v3: 안내·추천·한눈에 비교·상품 그리드가 모두 같은 폭(.wrap = --maxw)으로 정렬된다 */
-.gfold{width:100%;max-width:var(--maxw,1200px);margin:12px auto 0;
+.gfold{width:calc(100% - 32px);max-width:calc(var(--maxw,1200px) - 32px);margin:12px auto 0;
   border:1px solid var(--line,#dde5e1);border-radius:14px;background:var(--surface,#fff);overflow:hidden}
 .gfold-body .wrap{max-width:none;padding-left:16px;padding-right:16px}
 .gfold>summary{list-style:none;cursor:pointer;display:block;padding:11px 0}
@@ -97,7 +97,7 @@
 /* PC에서도 좌우 여백은 .wrap 과 동일하게 16px — 섹션 좌측선이 카드와 정확히 맞는다 */
 @media(max-width:759px){
   /* 좁은 화면에서는 접이식 패널이 화면 폭을 그대로 쓴다 — 안쪽 글자가 카드와 같은 좌측선(16px)에 선다 */
-  .gfold{border-left:0;border-right:0;border-radius:0;margin-top:10px}
+  .gfold{width:100%;max-width:none;border-left:0;border-right:0;border-radius:0;margin-top:10px}
 }
 </style>
 </head>
