@@ -1,7 +1,7 @@
 :root{
   --ink:#111827; --muted:#6b7280; --line:#e5e7eb; --line-strong:#d1d5db;
   --bg:#f7f8fa; --card:#fff;
-  --accent:#2563eb; --accent-deep:#1d4ed8; --accent-soft:#eff6ff;
+  --accent:#2f6f57; --accent-deep:#215244; --accent-soft:#eaf3ee;
   --warn:#b45309; --warn-soft:#fff7ed;
   --radius:14px;
   --shadow:0 1px 2px rgba(17,24,39,.04),0 6px 16px rgba(17,24,39,.05);
