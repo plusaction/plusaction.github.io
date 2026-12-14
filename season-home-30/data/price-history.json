@@ -1,4 +1,7 @@
 {
+"alocoria-hand-warmer": [
+25300
+],
 "balmuda-ern1100": [
 902730
 ],
@@ -13,6 +16,9 @@
 ],
 "cuckoo-crp-lhtr1010f": [
 359400
+],
+"cuckoo-steam100-humidifier": [
+180000
 ],
 "daikin-mcz706a-2026": [
 1790530
@@ -35,8 +41,20 @@
 "ecoplanet-cleanup": [
 353910
 ],
+"emtech-foot-warmer": [
+84000
+],
 "everybot-trispin-pro-ts800": [
 575040
+],
+"glenfield-heated-scarf": [
+25100
+],
+"gomyo-electric-blanket": [
+37900
+],
+"gomyo-hanil-emf-carbon-mat": [
+85400
 ],
 "hail-mini-dryer": [
 235350
@@ -47,14 +65,41 @@
 "hanil-carbon-mat": [
 36900
 ],
+"hanil-electric-knee-blanket": [
+35000
+],
+"hanil-mini-heater": [
+59900
+],
+"hankyung-bath-heater": [
+79900
+],
 "hankyung-hd1101p-27": [
 89900
+],
+"hankyung-heated-cushion": [
+29900
 ],
 "hankyung-ia240fh-27": [
 87890
 ],
+"ilwon-diamond-carbon-mat": [
+50440
+],
+"ilwon-supsokae-water-mat": [
+139000
+],
+"ilwon-washable-carbon-mat": [
+39900
+],
+"iris-futon-dryer": [
+157690
+],
 "kiturami-kmf-27": [
 323840
+],
+"lezen-duwell-signature": [
+29800
 ],
 "lg-a9s": [
 929350
@@ -81,6 +126,12 @@
 "lg-styler": [
 1429000
 ],
+"lounis-foot-heater": [
+33310
+],
+"lumenar-bath-wall-heater": [
+129000
+],
 "minix-mndw110g": [
 306240
 ],
@@ -89,6 +140,9 @@
 ],
 "narwal-flow2-roller": [
 1790000
+],
+"navien-sleep-dc-carbon-mat": [
+221000
 ],
 "paseco-fanheater": [
 429000
@@ -130,11 +184,29 @@
 "samsung-jetbot-ai": [
 1634570
 ],
+"shinil-carbon-mat": [
+79000
+],
+"shinil-carbon-tower-heater": [
+118000
+],
 "shinil-convection": [
 115500
 ],
+"shinil-heating-humidifier": [
+71980
+],
 "shinil-hyperair-27l-27": [
 258000
+],
+"shinil-radiator-dj15": [
+89000
+],
+"shinil-retro-stove": [
+58960
+],
+"shinil-shoe-dryer": [
+95160
 ],
 "smartcara-400pro": [
 539000
@@ -150,5 +222,11 @@
 ],
 "xiaomi-heater": [
 92280
+],
+"zespa-heating-pad": [
+35400
+],
+"zojirushi-heating-humidifier": [
+280790
 ]
 }

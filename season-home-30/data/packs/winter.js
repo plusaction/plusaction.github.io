@@ -1,35 +1,15 @@
-/* 시즌 생활가전 30 — 겨울(12~2월) 팩
+/* 시즌 생활가전 50 — 겨울(12~2월) 전용 팩
  * ─────────────────────────────────────────────────────────────
- * 이 파일이 겨울 30선의 원본입니다. scripts/season_rollover.py 가
- * 12월 1일에 이 팩을 data/products.js 로 복사합니다.
- * 봄·여름·가을 팩도 같은 형식(packs/{season}.js)으로 추가하면
- * 달이 바뀔 때 자동으로 교체됩니다.
- *
- * 형식:
- *   window.CATEGORIES = 5개 분류 (id·name·icon·blurb)
- *   window.PRODUCTS   = 30개 상품 (분류별 6개, rank 1~30, season: 'winter')
- * 가격은 2026-12-11 쿠팡 판매가(쿠팡 파트너스 기준)이며 affiliateUrl 은 쿠팡 파트너스
- * 단축 링크(https://link.coupang.com/a/..., ID AF8029035), image 는 실제 상품 사진입니다.
- */
-/* 시즌 생활가전 30 — 겨울(12~2월) 팩
- * ─────────────────────────────────────────────────────────────
- * 이 파일이 겨울 30선의 원본입니다. scripts/season_rollover.py 가
- * 12월 1일에 이 팩을 data/products.js 로 복사합니다.
- * 봄·여름·가을 팩도 같은 형식(packs/{season}.js)으로 추가하면
- * 달이 바뀔 때 자동으로 교체됩니다.
- *
- * 형식:
- *   window.CATEGORIES = 5개 분류 (id·name·icon·blurb)
- *   window.PRODUCTS   = 30개 상품 (분류별 6개, rank 1~30, season: 'winter')
- * 가격은 2026-12-11 쿠팡 판매가(쿠팡 파트너스 기준)이며 affiliateUrl 은 쿠팡 파트너스
- * 단축 링크(https://link.coupang.com/a/..., ID AF8029035), image 는 실제 상품 사진입니다.
+ * 2026-12-14 겨울 특화 전면 개편. 5개 분류 모두 겨울 품목으로만 구성합니다.
+ *   humid  가열식·대용량 가습기 / mat  카본매트·전기요·온수매트
+ *   heater 온풍기·히터·전기난로   / dry  건조기·의류관리·침구건조
+ *   bath   욕실난방·방한 소형가전
+ * scripts/season_rollover.py 가 이 팩을 data/products.js 로 복사합니다.
+ * 가격은 2026-12-14 쿠팡 판매가(쿠팡 파트너스 기준)이며 affiliateUrl 은
+ * 쿠팡 파트너스 단축 링크(https://link.coupang.com/a/..., ID AF8029035)입니다.
  */
 (function () {
   'use strict';
-
-  var q = function (s) {
-    return 'https://www.coupang.com/np/search?q=' + encodeURIComponent(s);
-  };
 
   window.AFFILIATE = {
     mode: 'partners',
@@ -38,1697 +18,3476 @@
   };
 
   window.CATEGORIES = [
-    { id: 'climate', name: '가습기·공기청정기', icon: 'i-air',     blurb: '건조함과 미세먼지 — 습도와 공기' },
-    { id: 'heat',    name: '난방기·전기요',     icon: 'i-heat',    blurb: '한파를 버티는 난방 — 온풍과 복사열' },
-    { id: 'laundry', name: '의류건조기·스타일러', icon: 'i-dry',   blurb: '실내 건조 대신 — 빨래와 옷 관리' },
-    { id: 'clean',   name: '로봇·무선청소기',   icon: 'i-clean',   blurb: '연말 대청소 — 바닥과 틈새' },
-    { id: 'kitchen', name: '주방 생활가전',     icon: 'i-kitchen', blurb: '김장과 손님상 — 설거지와 음식물' }
-  ];
+  {
+    "id": "humid",
+    "name": "가열식·대용량 가습기",
+    "icon": "i-air",
+    "blurb": "끓인 물·넓은 물통 — 마른 공기를 채우는 쪽"
+  },
+  {
+    "id": "mat",
+    "name": "카본매트·전기요·온수매트",
+    "icon": "i-heat",
+    "blurb": "몸을 데우는 난방 — 이불 속부터"
+  },
+  {
+    "id": "heater",
+    "name": "온풍기·히터·전기난로",
+    "icon": "i-heat",
+    "blurb": "공간을 데우는 난방 — PTC·카본·라디에이터"
+  },
+  {
+    "id": "dry",
+    "name": "건조기·의류관리·침구건조",
+    "icon": "i-dry",
+    "blurb": "실내 건조 대신 — 빨래·외투·이불"
+  },
+  {
+    "id": "bath",
+    "name": "욕실난방·방한 소형가전",
+    "icon": "i-spark",
+    "blurb": "샤워실과 손끝·발끝 — 작은 난방"
+  }
+];
 
   window.PRODUCTS = [
-    /* ── 가습기·공기청정기 ───────────────────────────────────── */
-    {
-      id: 'lg-as183hwwa',
-      icon: 'i-air',
-      rank: 1,
-      cat: 'climate',
-      brand: 'LG전자',
-      name: "LG 퓨리케어 360 공기청정기 (AS186HWWL, 62㎡)",
-      short: "퓨리케어 360° 62㎡",
-      summary: '거실 한가운데서 사방으로 돌리는 62㎡ 청정',
-      price: 394000,
-      listPrice: null,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [
-        ['적용면적', '62㎡ (18평형)'],
-        ['청정방식', 'HEPA H13 + 탈취 필터 3종'],
-        ['풍량', '4단계 (자동·취침 포함)'],
-        ['소음', '24~52dB'],
-        ['소비전력', '45W'],
-        ['무게', '11.5kg']
+  {
+    "id": "lg-hydrotower-26",
+    "icon": "i-air",
+    "rank": 1,
+    "cat": "humid",
+    "brand": "LG전자",
+    "name": "LG 퓨리케어 오브제컬렉션 하이드로타워 가습기 HY706RSUABM (26년형)",
+    "short": "퓨리케어 하이드로타워",
+    "summary": "26년형 프리미엄 가습기 + 급수비커",
+    "price": 1180000,
+    "listPrice": 1578000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "HY706RSUABM (26년형)"
       ],
-      reasons: '겨울에는 창을 못 열어 미세먼지와 이산화탄소가 같이 쌓입니다. 360° 토출이라 한쪽 벽에 붙여도 방 전체 공기를 돌리고, 62㎡면 거실과 주방을 한 대로 덮습니다. 필터 3종을 1년에 한 번 갈아 주는 구조라 유지비가 예측됩니다.',
-      checkpoints: [
-        '적용면적 62㎡는 천장 2.3m 기준입니다. 천장이 높거나 주방 조리대가 있으면 한 단계 위 모델을 보세요.',
-        '필터 3종(프리필터·탈취·헤파)을 1년에 한 번 교체합니다. 1세트 12만~15만원을 연 비용에 넣으세요.',
-        '취침 모드 24dB은 도서관 수준이지만, 표기 소음은 풍량 1단 기준입니다.',
-        '본체 11.5kg, 바퀴가 있어도 계단은 힘듭니다. 설치 위치를 먼저 정하세요.'
+      [
+        "구성",
+        "본체 + 급수비커 + 무빙휠"
       ],
-      tags: ['공기청정기', '360도', '62㎡', '헤파H13', '거실'],
-      pair: ['samsung-ax60r5080wd', 'dyson-hp09'],
-      image: "images/products/lg-as183hwwa.jpg",
-      imageReady: true,
-      fallback: "images/fallback/climate.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmvA71StP2",
-      affiliateType: "partners",
-      searchQuery: "LG 퓨리케어 360 공기청정기 AS186HWWL",
-      season: 'winter',
-      drawback: '필터 3종을 1년에 한 번 갈아야 하고, 1세트 12만~15만원이 듭니다.',
-      notFor: '연 유지비를 10만원 이하로 잡으려는 분'
-    },
-    {
-      id: 'samsung-ax60r5080wd',
-      icon: 'i-air',
-      rank: 2,
-      cat: 'climate',
-      brand: '삼성전자',
-      name: "삼성 블루스카이 5500 공기청정기 (AP70F06103RTD, 60㎡)",
-      short: "블루스카이 5500",
-      summary: '원룸·작은 거실에 맞춘 60㎡ 기본기',
-      price: 351260,
-      listPrice: 579000,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [
-        ['적용면적', '60㎡'],
-        ['청정방식', '헤파 + 탈취 필터'],
-        ['풍량', '3단계'],
-        ['소음', '26~48dB'],
-        ['소비전력', '38W'],
-        ['무게', '8.9kg']
+      [
+        "설치",
+        "방문설치"
       ],
-      reasons: '1~2인 가구 거실이나 원룸이면 60㎡로 충분합니다. 삼성 서비스망이 전국에 있어 필터 사기가 쉽고, 후속 필터 1세트로 1년을 버팁니다. 37만원대라 첫 공기청정기로 부담이 적습니다.',
-      checkpoints: [
-        '표기 60㎡는 30분 연속 운전 기준입니다. 실제 만족도는 40㎡ 안쪽에서 높습니다.',
-        '자동 모드가 먼지를 잘 잡지만, 조리 중에는 풍량을 직접 올리는 편이 빠릅니다.',
-        '2020년 이전 모델과 필터 호환이 다릅니다. AP70F06103RTD 전용 필터인지 확인하세요.',
-        '와이파이 연결은 SmartThings 앱 기준입니다. 공유기 2.4GHz를 켜 두세요.'
+      [
+        "색상",
+        "카밍베이지"
+      ]
+    ],
+    "reasons": "2026년 LG 퓨리케어 가습 라인의 상위 모델입니다. 급수비커와 무빙휠이 세트로 오고 방문설치까지 포함돼, 물통을 들고 화장실을 오가는 번거로움을 줄이려는 분에게 맞습니다.",
+    "checkpoints": [
+      "급수비커·무빙휠이 세트에 포함된 구성인지 확인하세요. 본체 단품과 가격이 다릅니다.",
+      "필터·살균 소모품 주기와 가격을 1년 비용으로 계산하세요.",
+      "방문설치 지역 여부와 배송 일정을 주문 전에 확인하세요.",
+      "가습량(ml/h)과 적용 면적을 상품 페이지에서 확인해 방 크기와 맞는지 보세요."
+    ],
+    "tags": [
+      "LG퓨리케어",
+      "하이드로타워",
+      "가습기",
+      "26년형",
+      "방문설치"
+    ],
+    "pair": [
+      "winix-wju350",
+      "dyson-am10"
+    ],
+    "image": "images/products/lg-hydrotower-26.jpg",
+    "affiliateUrl": "https://link.coupang.com/a/jnSlhfIANg",
+    "searchQuery": "LG 퓨리케어 하이드로타워 HY706RSUABM",
+    "drawback": "본체가 크고 무거워 좁은 방에서는 자리를 많이 차지하며, 필터·살균 소모품비가 따로 듭니다.",
+    "notFor": "원룸·좁은 방, 30만원 이하 가습기를 찾는 분",
+    "season": "winter",
+    "affiliateType": "partners",
+    "imageReady": true,
+    "fallback": "images/fallback/climate.svg"
+  },
+  {
+    "id": "dyson-am10",
+    "aliases": [
+      "dyson-am10"
+    ],
+    "slug": "dyson-humidify-cool-ph2",
+    "icon": "i-air",
+    "rank": 2,
+    "cat": "humid",
+    "brand": "다이슨",
+    "name": "다이슨 휴미디파이 쿨 가습 공기청정기 (PH2, 544583-01)",
+    "short": "다이슨 휴미디파이 PH2",
+    "summary": "가습·청정·선풍을 한 대로, 흰 가루 없는 기화 가습",
+    "price": 853260,
+    "listPrice": 1290000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "544583-01 (PH2)"
       ],
-      tags: ['공기청정기', '58㎡', '원룸', '삼성', '가성비'],
-      pair: ['lg-as183hwwa', 'winix-wju350'],
-      image: "images/products/samsung-ax60r5080wd.jpg",
-      imageReady: true,
-      fallback: "images/fallback/climate.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmuPjn9dGS",
-      affiliateType: "partners",
-      searchQuery: "삼성 블루스카이 5500 AP70F06103RTD",
-      season: 'winter',
-      drawback: '표기 60㎡는 30분 연속 운전 기준이라 실제 만족도는 40㎡ 안쪽에서 높습니다.',
-      notFor: '거실과 주방을 함께 맡기려는 분'
-    },
-    {
-      id: 'dyson-hp09',
-      icon: 'i-air',
-      rank: 3,
-      cat: 'climate',
-      brand: '다이슨',
-      name: "다이슨 핫앤쿨 공기청정기 (HP2, 544545-01)",
-      short: "다이슨 핫앤쿨 HP2",
-      summary: '청정·온풍·선풍기를 한 대로, 365일 자리 차지',
-      price: 729000,
-      listPrice: 1090000,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [
-        ['기능', '청정 + 온풍 + 선풍'],
-        ['청정방식', 'HEPA H13 + 활성탄'],
-        ['적용면적', '27㎡'],
-        ['온풍', '최대 2000W'],
-        ['소음', '24~50dB'],
-        ['무게', '5.5kg']
+      [
+        "기능",
+        "가습 + 공기청정 + 선풍"
       ],
-      reasons: '겨울에는 온풍기, 봄·여름에는 선풍기, 사계절 공기청정기로 쓰는 3in1입니다. 좁은 집에서 계절마다 기기를 꺼내지 않아도 되고, 27㎡라 침실·서재에 맞습니다. 거실 전체를 맡기에는 출력이 부족합니다.',
-      checkpoints: [
-        '청정 적용면적이 27㎡로 작습니다. 거실용으로 사면 기대에 못 미칩니다.',
-        '온풍 2000W는 10평대 보조 난방입니다. 주 난방은 따로 두세요.',
-        '필터를 12개월마다 교체합니다. 정품 필터가 10만원대입니다.',
-        '본체는 가볍지만 풍량에 따라 소음이 커집니다. 침실은 수면 모드로 쓰세요.'
+      [
+        "가습방식",
+        "기화식 (UV-C 살균)"
       ],
-      tags: ['다이슨', '3in1', '온풍기', '공기청정기', '침실'],
-      pair: ['samsung-ax60r5080wd', 'shinil-convection'],
-      image: "images/products/dyson-hp09.jpg",
-      imageReady: true,
-      fallback: "images/fallback/climate.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmuRMsR6QK",
-      affiliateType: "partners",
-      searchQuery: "다이슨 핫앤쿨 HP2",
-      season: 'winter',
-      drawback: '청정 적용면적이 27㎡로 좁고, 정품 필터가 10만원대입니다.',
-      notFor: '거실 전체 공기청정을 기대하는 분, 주 난방으로 쓰려는 분'
-    },
-    {
-      id: 'dyson-am10',
-      icon: 'i-air',
-      rank: 4,
-      cat: 'climate',
-      brand: '다이슨',
-      name: "다이슨 휴미디파이 쿨 가습 공기청정기 (PH2, 544583-01)",
-      short: "다이슨 휴미디파이 PH2",
-      summary: "가습·청정·선풍을 한 대로, 흰 가루 없는 기화 가습",
-      price: 853260,
-      listPrice: 1290000,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [["모델", "544583-01 (PH2)"], ["기능", "가습 + 공기청정 + 선풍"], ["가습방식", "기화식 (UV-C 살균)"], ["색상", "화이트 + 골드"], ["구성", "본체 + 리모컨"], ["관리", "물통 세척·정품 필터 교체"]],
-      reasons: "겨울에는 가습기와 공기청정기를 따로 켜게 됩니다. PH2는 물을 기화시켜 내보내는 가습과 HEPA 청정을 한 몸에 담아 자리와 콘센트를 하나로 줄입니다. UV-C로 물을 먼저 살균하고, 가습량과 풍량을 앱과 리모컨으로 조절합니다. 85만원대라 초음파 가습기와 공기청정기를 따로 사는 조합과 견줘 보세요.",
-      checkpoints: ["기화식이라 초음파처럼 흰 가루가 날리지 않지만, 물통 세척은 주 1회 필요합니다.", "정품 필터를 12개월 안팎에서 교체합니다. 1년 비용에 넣어 계산하세요.", "가습은 방 하나(20~30㎡) 기준입니다. 거실 전체를 맡기면 출력이 부족합니다.", "겨울철엔 물통을 매일 갈아 주세요. 물때가 가습기 냄새의 가장 큰 원인입니다."],
-      tags: ["가습기", "공기청정기", "다이슨", "기화식", "겨울"],
-      pair: ['balmuda-ern1100', 'lg-as183hwwa'],
-      image: "images/products/dyson-am10.jpg",
-      imageReady: true,
-      fallback: "images/fallback/climate.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmuVBgAzBI",
-      affiliateType: "partners",
-      searchQuery: "다이슨 휴미디파이 PH2",
-      season: 'winter',
-      drawback: '가습은 방 하나(20~30㎡) 기준이고, 물통 세척을 주 1회 해야 합니다.',
-      notFor: '거실 전체 가습을 원하는 분, 세척을 자주 못 하는 분'
-    },
-    {
-      id: 'winix-wju350',
-      icon: 'i-air',
-      rank: 5,
-      cat: 'climate',
-      brand: '위닉스',
-      name: "위닉스 올바른 가습기 7.5L (WLTM750-JWK, 복합식)",
-      short: "위닉스 올바른 가습기 7.5L",
-      summary: "7.5L 대용량, 물통 세척이 쉬운 복합식",
-      price: 89120,
-      listPrice: 179000,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [["모델", "WLTM750-JWK"], ["방식", "복합식(가열+초음파)"], ["물통", "7.5L"], ["색상", "화이트"], ["사용시간", "최대 20시간 안팎"], ["관리", "물통 분리 세척"]],
-      reasons: "가습기는 성능보다 세척이 오래갑니다. 위닉스 7.5L는 물통 입구가 넓어 손이 들어가고, 부품이 적어 5분이면 씻습니다. 7.5L면 잠든 뒤 아침까지 물을 보충하지 않아도 되고, 10만원 아래라 침실과 아이방에 하나씩 두기 부담이 없습니다.",
-      checkpoints: ["복합식은 가열 방식이 섞여 초음파 단독보다 전기를 더 씁니다. 야간엔 저출력으로 두세요.", "물통 7.5L는 만수 시 7kg이 넘습니다. 매일 드는 자리면 낮은 선반에 두세요.", "자동 습도 조절이 없으면 습도계를 따로 두고 50%를 넘으면 끄세요.", "3일에 한 번 물을 갈고 주 1회 물통을 세척하세요. 냄새는 물때에서 먼저 시작됩니다."],
-      tags: ["가습기", "7.5L", "복합식", "가성비", "아이방"],
-      pair: ['balmuda-ern1100', 'dyson-am10'],
-      image: "images/products/winix-wju350.jpg",
-      imageReady: true,
-      fallback: "images/fallback/climate.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmuXb3lZyS",
-      affiliateType: "partners",
-      searchQuery: "위닉스 올바른 가습기 7.5L",
-      season: 'winter',
-      drawback: '복합식이라 초음파 단독보다 전기를 더 쓰고, 만수 시 7kg이 넘습니다.',
-      notFor: '야간 소비전력을 최소화하려는 분, 물통을 자주 드는 분'
-    },
-    {
-      id: 'balmuda-ern1100',
-      icon: 'i-air',
-      rank: 6,
-      cat: 'climate',
-      brand: '발뮤다',
-      name: "발뮤다 레인 가습기 (AHM01JP, 기화식)",
-      short: "발뮤다 레인",
-      summary: "물이 스스로 올라오는 기화식, 필터만 갈면 되는 가습",
-      price: 902730,
-      listPrice: 1083270,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [["모델", "AHM01JP"], ["방식", "기화식(자연기화)"], ["부가", "Wi-Fi 제어"], ["색상", "화이트"], ["구성", "본체 + 가습 필터"], ["관리", "가습 필터 1~2개월 교체"]],
-      reasons: "끓이지도, 안개를 뿌리지도 않고 물이 필터를 타고 올라와 증발하는 방식입니다. 흰 가루도, 뜨거운 증기도 없어 아이 방에 두기 가장 무난합니다. 필터만 갈면 되니 물통 세척 부담이 적고, 90만원대지만 필터값이 연 5만원 안팎이라 오래 쓰는 계산이 맞습니다.",
-      checkpoints: ["기화식은 가습량이 초음파보다 적습니다. 20㎡ 안쪽 방에 맞습니다.", "가습 필터를 1~2개월에 한 번 갈아야 합니다. 미루면 냄새가 납니다.", "물은 정수수를 쓰고, 물통은 2주에 한 번 헹궈 주세요.", "Wi-Fi는 2.4GHz만 됩니다. 공유기 설정을 확인하세요."],
-      tags: ["가습기", "기화식", "발뮤다", "필터", "아이방"],
-      pair: ['winix-wju350', 'lg-as183hwwa'],
-      image: "images/products/balmuda-ern1100.jpg",
-      imageReady: true,
-      fallback: "images/fallback/climate.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmuYyZoKvA",
-      affiliateType: "partners",
-      searchQuery: "발뮤다 레인 가습기 AHM01JP",
-      season: 'winter',
-      drawback: '기화식이라 가습량이 적고, 필터를 1~2개월마다 갈아야 합니다.',
-      notFor: '넓은 방을 빠르게 가습하려는 분'
-    }
-    /* ── 난방기·전기요 ──────────────────────────────────────── */,
-    {
-      id: 'shinil-convection',
-      icon: 'i-heat',
-      rank: 7,
-      cat: 'heat',
-      brand: '신일',
-      name: "신일 프리미엄 컨벡터 히터 (SEH-PA4001WS, 스탠드·벽걸이 겸용)",
-      short: "신일 컨벡터 히터",
-      summary: "소리 없이 천천히 데우는 복사 난방, 벽걸이도 가능",
-      price: 115500,
-      listPrice: 198000,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [["모델", "SEH-PA4001WS"], ["방식", "컨벡션(자연대류)"], ["설치", "스탠드·벽걸이 겸용"], ["출력", "3단"], ["안전장치", "과열·전도 차단"], ["색상", "화이트"]],
-      reasons: "팬이 없어 소리가 거의 없고 공기를 태우지 않습니다. 침실에서 밤새 켜도 건조함이 덜하고 바닥 냉기를 잡습니다. 벽걸이로도 달 수 있어 좁은 방에서 바닥 자리를 비우고 싶을 때 유리하고, 11만원대라 방마다 하나씩 두기 부담이 없습니다.",
-      checkpoints: ["컨벡터는 데우는 데 20~30분 걸립니다. 금방 따뜻해지는 걸 원하면 온풍기 쪽입니다.", "본체 표면이 뜨겁습니다. 아이·반려동물이 있는 집은 가드가 필요합니다.", "벽걸이 설치는 벽 재질과 콘센트 위치를 먼저 확인하세요.", "문을 닫은 방 기준입니다. 거실과 주방을 열어 두면 출력이 부족합니다."],
-      tags: ["난방기", "컨벡터", "저소음", "벽걸이", "침실"],
-      pair: ['hanil-carbon-mat', 'xiaomi-heater'],
-      image: "images/products/shinil-convection.jpg",
-      imageReady: true,
-      fallback: "images/fallback/heat.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmuZ0tzO4O",
-      affiliateType: "partners",
-      searchQuery: "신일 프리미엄 컨벡터 SEH-PA4001WS",
-      season: 'winter',
-      drawback: '데우는 데 20~30분 걸리고, 본체 표면이 뜨거워 아이·반려동물이 있으면 가드가 필요합니다.',
-      notFor: '켜자마자 따뜻해지길 원하는 분, 아이가 있는 거실'
-    },
-    {
-      id: 'xiaomi-heater',
-      icon: 'i-heat',
-      rank: 8,
-      cat: 'heat',
-      brand: '샤오미',
-      name: "샤오미 미지아 스마트 그래핀 온풍기 Pro (LSNFJ06ZM)",
-      short: "미지아 그래핀 온풍기 Pro",
-      summary: "앱으로 켜는 그래핀 온풍기, 전원 넣으면 바로 바람",
-      price: 92280,
-      listPrice: 107500,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [["모델", "LSNFJ06ZM"], ["방식", "그래핀 발열 + 팬 온풍"], ["제어", "앱·음성 (2.4GHz Wi-Fi)"], ["색상", "화이트"], ["안전장치", "과열·전도 차단"], ["구성", "본체 + 리모컨"]],
-      reasons: "전원을 넣으면 바로 따뜻한 바람이 나오는 온풍형입니다. 앱과 음성으로 집에 도착하기 전에 켜 둘 수 있고, 샤오미 생태계를 쓰면 다른 기기와 묶어 자동화하기 쉽습니다. 9만원대라 방 하나 보조 난방으로 부담이 적습니다.",
-      checkpoints: ["해외직구 상품이 많습니다. 국내 전압·플러그와 A/S 창구를 판매 페이지에서 확인하세요.", "앱 제어는 2.4GHz 와이파이만 됩니다.", "온풍은 공기를 건조하게 만듭니다. 가습기와 같이 쓰세요.", "최대 출력으로 오래 켜면 전기요금이 빠르게 늘어납니다. 설정 온도에서 멈추는지 확인하세요."],
-      tags: ["온풍기", "그래핀", "스마트", "샤오미", "즉시난방"],
-      pair: ['shinil-convection', 'lg-as183hwwa'],
-      image: "images/products/xiaomi-heater.jpg",
-      imageReady: true,
-      fallback: "images/fallback/heat.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmu2zAS6AS",
-      affiliateType: "partners",
-      searchQuery: "샤오미 미지아 그래핀 온풍기 Pro",
-      season: 'winter',
-      drawback: '해외직구가 많아 국내 전압·플러그와 AS 창구를 확인해야 하고, 2.4GHz 와이파이만 됩니다.',
-      notFor: '국내 AS를 중시하는 분, 5GHz 공유기만 쓰는 집'
-    },
-    {
-      id: 'hanil-carbon-mat',
-      icon: 'i-heat',
-      rank: 9,
-      cat: 'heat',
-      brand: '한일의료기',
-      name: "한일의료기 프리미엄 탄소 전기매트 더블 (135×180cm)",
-      short: "한일의료기 탄소 전기매트",
-      summary: "하루 200원대, 이불 속 난방",
-      price: 36900,
-      listPrice: 82000,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [["브랜드", "한일의료기"], ["방식", "탄소 면상 발열"], ["크기", "135×180cm (더블)"], ["온도", "단계 조절"], ["타이머", "자동 꺼짐"], ["세탁", "컨트롤러 분리 세탁"]],
-      reasons: "몸에 닿는 면만 데우니 난방비가 가장 적게 듭니다. 전기매트를 깔고 실내 온도를 2도만 낮춰도 전체 난방비가 줄어듭니다. 더블 135×180cm면 두 사람이 쓰거나 혼자 넓게 쓸 수 있고, 3만원대라 방마다 하나씩 두기 부담이 없습니다.",
-      checkpoints: ["접지 콘센트와 전용 멀티탭을 쓰세요. 다른 기기와 문어발 연결은 금지입니다.", "탄소 소재는 구부리면 단선됩니다. 접어 보관하지 말고 말아서 보관하세요.", "세탁은 컨트롤러를 분리한 뒤 단독 세탁만. 건조기는 안 됩니다.", "제품마다 소비전력이 다릅니다. 판매 페이지의 소비전력으로 요금을 계산하세요."],
-      tags: ["전기매트", "탄소", "전기요금", "더블", "침실"],
-      pair: ['boguk-water-mat', 'shinil-convection'],
-      image: "images/products/hanil-carbon-mat.jpg",
-      imageReady: true,
-      fallback: "images/fallback/heat.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmu3Xw0uY0",
-      affiliateType: "partners",
-      searchQuery: "한일의료기 탄소 전기매트 더블",
-      season: 'winter',
-      drawback: '접어 보관하면 단선되고, 컨트롤러를 분리한 단독 세탁만 됩니다.',
-      notFor: '매트를 접어 보관하거나 건조기에 넣으려는 분'
-    },
-    {
-      id: 'boguk-water-mat',
-      icon: 'i-heat',
-      rank: 10,
-      cat: 'heat',
-      brand: '포레몽',
-      name: "포레몽 프리미엄 온수매트 (퀸 1500×1900, 분리난방)",
-      short: "포레몽 온수매트 퀸",
-      summary: "물로 데우는 매트, 건조함이 없다",
-      price: 349000,
-      listPrice: 582000,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [["모델", "프리미엄 퀸 분리난방"], ["방식", "온수 순환"], ["크기", "1500×1900mm (퀸)"], ["난방", "좌우 분리난방"], ["설치", "침대·바닥 겸용"], ["관리", "물 3개월마다 교체"]],
-      reasons: "전기매트의 건조함이 신경 쓰이는 사람에게 온수매트가 답입니다. 보일러로 물을 데워 순환시켜 습도가 떨어지지 않고, 열이 고르게 퍼집니다. 퀸 사이즈에 분리난방이라 두 사람이 각자 온도를 맞출 수 있습니다.",
-      checkpoints: ["물을 채우고 공기를 빼는 초기 작업이 필요합니다. 설명서 순서를 지키세요.", "호스와 보일러 소음이 약간 있습니다. 머리맡이 아니라 발치에 두세요.", "물을 3개월마다 갈고, 시즌이 끝나면 완전히 비워 보관하세요.", "침대 위에 올릴지 바닥에 깔지 먼저 정하세요. 두께와 매트리스 재질에 따라 체감이 다릅니다."],
-      tags: ["온수매트", "퀸", "분리난방", "부부", "겨울"],
-      pair: ['hanil-carbon-mat', 'shinil-convection'],
-      image: "images/products/boguk-water-mat.jpg",
-      imageReady: true,
-      fallback: "images/fallback/heat.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmu5laxXmS",
-      affiliateType: "partners",
-      searchQuery: "포레몽 프리미엄 온수매트 퀸",
-      season: 'winter',
-      drawback: '물을 채우고 공기를 빼는 초기 작업이 필요하고, 호스·보일러 소음이 약간 있습니다.',
-      notFor: '설치·관리를 최소화하려는 분, 머리맡에 두려는 분'
-    },
-    {
-      id: 'hanhee-ceramic',
-      icon: 'i-heat',
-      rank: 11,
-      cat: 'heat',
-      brand: '한경희생활과학',
-      name: "한경희 가정용 PTC 온풍기 타워형 (IA-FH5300)",
-      short: "한경희 PTC 타워 온풍기",
-      summary: "작은 방·서재에 맞는 타워형 PTC",
-      price: 149000,
-      listPrice: 199000,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [["모델", "IA-FH5300"], ["방식", "PTC 세라믹"], ["형태", "타워형"], ["색상", "화이트"], ["부가", "무드등"], ["안전장치", "과열·전도 차단"]],
-      reasons: "타워형은 바닥 자리를 적게 차지해 서재·드레스룸처럼 좁은 곳에 맞습니다. PTC는 전원을 넣으면 바로 따뜻한 바람이 나오고, 무드등이 있어 밤에는 은은한 조명으로도 쓸 수 있습니다. 15만원 안팎이라 방 하나 보조 난방으로 부담이 적습니다.",
-      checkpoints: ["욕실에서 쓰려면 방수 등급(IPX4 이상)인지 확인하세요. 일반 온풍기는 습기에 약합니다.", "같은 회로에 다른 난방기를 꽂으면 차단기가 내려갑니다. 콘센트를 나눠 쓰세요.", "장시간 켜 두면 팬 소음이 누적됩니다. 취침용은 저출력으로.", "타워형은 바닥 가까운 곳이 덜 따뜻합니다. 발치 난방은 별도로 보세요."],
-      tags: ["온풍기", "PTC", "타워형", "서재", "한경희"],
-      pair: ['xiaomi-heater', 'shinil-convection'],
-      image: "images/products/hanhee-ceramic.jpg",
-      imageReady: true,
-      fallback: "images/fallback/heat.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmu6IivnWu",
-      affiliateType: "partners",
-      searchQuery: "한경희 PTC 온풍기 IA-FH5300",
-      season: 'winter',
-      drawback: '타워형이라 바닥 가까운 곳이 덜 따뜻하고, 같은 회로에 다른 난방기를 꽂으면 차단기가 내려갑니다.',
-      notFor: '발치 난방을 원하는 분, 욕실에서 쓰려는 분'
-    },
-    {
-      id: 'paseco-fanheater',
-      icon: 'i-heat',
-      rank: 12,
-      cat: 'heat',
-      brand: '파세코',
-      name: '파세코 석유 팬히터 (19L급, 5.2kW)',
-      short: '파세코 석유 팬히터',
-      summary: '기름으로 데우는 강한 난방, 환기는 필수',
-      price: 429000,
-      listPrice: 436000,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [
-        ['방식', '석유 팬히터'],
-        ['출력', '5.2kW'],
-        ['탱크', '19L'],
-        ['난방면적', '60㎡'],
-        ['연소시간', '최대 20시간'],
-        ['무게', '15kg']
+      [
+        "색상",
+        "화이트 + 골드"
       ],
-      reasons: '전기 2000W로는 20㎡가 한계지만, 석유 팬히터 5.2kW는 60㎡ 거실을 데웁니다. 전기요금 부담이 큰 집이나 정전이 잦은 지역의 대안입니다. 기름값은 리터당 1,600원 안팎, 최대 출력으로 하루 8시간이면 4~5L, 7천~9천원입니다.',
-      checkpoints: [
-        '반드시 창을 5cm 이상 열고 쓰세요. 일산화탄소와 질소산화물이 나옵니다. CO 경보기를 함께 두세요.',
-        '석유를 넣고 빼는 냄새가 있습니다. 베란다나 현관에서 주유하세요.',
-        '아파트 관리 규정이 석유 난로를 금지하는 경우가 있습니다. 입주민 안내를 확인하세요.',
-        '기름값과 전기요금을 비교하세요. 5.2kW 최대 출력 8시간이면 4~5L, 7천~9천원입니다.'
+      [
+        "구성",
+        "본체 + 리모컨"
       ],
-      tags: ['난방기', '석유', '팬히터', '거실', '한파'],
-      pair: ['shinil-convection', 'boguk-water-mat'],
-      image: "images/products/paseco-fanheater.jpg",
-      imageReady: true,
-      fallback: "images/fallback/heat.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmu7VsN9jw",
-      affiliateType: "partners",
-      searchQuery: "파세코 석유 팬히터 19L",
-      season: 'winter',
-      drawback: '창을 5cm 이상 열어야 하고 CO 경보기가 필요하며, 기름 냄새와 주유 번거로움이 따릅니다.',
-      notFor: '환기 없이 밀폐해서 쓰려는 분, 석유 난로가 금지된 아파트'
-    }
-    /* ── 의류건조기·스타일러 ────────────────────────────────── */,
-    {
-      id: 'samsung-dryer-10kg',
-      icon: 'i-dry',
-      rank: 13,
-      cat: 'laundry',
-      brand: '삼성전자',
-      name: "삼성 비스포크 그랑데 AI 슬림 건조기 10kg (DV10BB8440GH)",
-      short: "비스포크 그랑데 AI 10kg",
-      summary: '10kg 히트펌프, 겨울 빨래를 당일 끝',
-      price: 915000,
-      listPrice: 1298000,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [
-        ['용량', '10kg'],
-        ['방식', '히트펌프'],
-        ['에너지등급', '1등급'],
-        ['코스', '40여 종'],
-        ['소음', '62dB'],
-        ['크기', '686×984×846mm']
+      [
+        "관리",
+        "물통 세척·정품 필터 교체"
+      ]
+    ],
+    "reasons": "겨울에는 가습기와 공기청정기를 따로 켜게 됩니다. PH2는 물을 기화시켜 내보내는 가습과 HEPA 청정을 한 몸에 담아 자리와 콘센트를 하나로 줄입니다. UV-C로 물을 먼저 살균하고, 가습량과 풍량을 앱과 리모컨으로 조절합니다. 85만원대라 초음파 가습기와 공기청정기를 따로 사는 조합과 견줘 보세요.",
+    "checkpoints": [
+      "기화식이라 초음파처럼 흰 가루가 날리지 않지만, 물통 세척은 주 1회 필요합니다.",
+      "정품 필터를 12개월 안팎에서 교체합니다. 1년 비용에 넣어 계산하세요.",
+      "가습은 방 하나(20~30㎡) 기준입니다. 거실 전체를 맡기면 출력이 부족합니다.",
+      "겨울철엔 물통을 매일 갈아 주세요. 물때가 가습기 냄새의 가장 큰 원인입니다."
+    ],
+    "tags": [
+      "가습기",
+      "공기청정기",
+      "다이슨",
+      "기화식",
+      "겨울"
+    ],
+    "pair": [
+      "balmuda-ern1100",
+      "lg-hydrotower-26"
+    ],
+    "image": "images/products/dyson-am10.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/climate.svg",
+    "affiliateUrl": "https://link.coupang.com/a/jmuVBgAzBI",
+    "affiliateType": "partners",
+    "searchQuery": "다이슨 휴미디파이 PH2",
+    "season": "winter",
+    "drawback": "가습은 방 하나(20~30㎡) 기준이고, 물통 세척을 주 1회 해야 합니다.",
+    "notFor": "거실 전체 가습을 원하는 분, 세척을 자주 못 하는 분"
+  },
+  {
+    "id": "zojirushi-heating-humidifier",
+    "aliases": [
+      "zojirushi-heating-humidifier"
+    ],
+    "slug": "zojirushi-ee-dvh35k",
+    "icon": "i-air",
+    "rank": 3,
+    "cat": "humid",
+    "brand": "조지루시",
+    "name": "조지루시 가열식 가습기 4L (EE-DVH35K, 끓인 물 스팀)",
+    "short": "조지루시 가열식 4L",
+    "summary": "끓여서 보내는 스팀, 물통 4L로 밤새 한 번",
+    "price": 280790,
+    "listPrice": 329000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "EE-DVH35K"
       ],
-      reasons: '겨울에는 실내 건조가 습도와 곰팡이를 만듭니다. 10kg 히트펌프면 이불 한 장과 수건 10장을 한 번에 말립니다. AI 건조는 옷감 무게와 습도로 시간을 정해 과건조를 줄입니다.',
-      checkpoints: [
-        '설치 공간이 폭 70cm, 깊이 90cm 필요합니다. 문 열림 여유까지 보세요.',
-        '히트펌프는 건조에 2~3시간 걸립니다. 히터식 1시간보다 느립니다.',
-        '필터를 매번 비우고, 열교환기 청소는 3개월에 한 번입니다.',
-        '배수 호스를 연결하면 물통을 비우지 않아도 됩니다. 설치 기사에게 요청하세요.'
+      [
+        "방식",
+        "가열식(끓인 물 스팀)"
       ],
-      tags: ['건조기', '10kg', '히트펌프', '삼성', '겨울빨래'],
-      pair: ['lg-dryer-10kg', 'samsung-airdresser'],
-      image: "images/products/samsung-dryer-10kg.jpg",
-      imageReady: true,
-      fallback: "images/fallback/laundry.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmu9tL1Zg4",
-      affiliateType: "partners",
-      searchQuery: "삼성 비스포크 그랑데 AI 슬림 건조기 DV10BB8440GH",
-      season: 'winter',
-      drawback: '설치 공간이 폭 70cm·깊이 90cm 필요하고, 건조에 2~3시간 걸립니다.',
-      notFor: '설치 폭이 60cm로 한정된 집'
-    },
-    {
-      id: 'lg-dryer-10kg',
-      icon: 'i-dry',
-      rank: 14,
-      cat: 'laundry',
-      brand: 'LG전자',
-      name: "LG 트롬 건조기 10kg (RH10WTA, 히트펌프)",
-      short: "트롬 건조기 10kg",
-      summary: 'LG 서비스망과 10kg 히트펌프의 안정판',
-      price: 847450,
-      listPrice: 1190000,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [
-        ['용량', '10kg'],
-        ['방식', '히트펌프'],
-        ['에너지등급', '1등급'],
-        ['코스', '30여 종'],
-        ['소음', '63dB'],
-        ['무게', '76kg']
+      [
+        "물통",
+        "4L"
       ],
-      reasons: 'LG는 건조기 A/S 기사 방문이 빠른 편이고 부품 값도 삼성과 비슷합니다. 10kg 히트펌프라 1회 1.5kWh 안팎으로 전기요금 부담이 적습니다. 세탁기 위에 올리는 직렬 설치도 됩니다.',
-      checkpoints: [
-        '직렬 설치 키트가 별도입니다. 세탁기 모델과 호환되는지 확인하세요.',
-        '히트펌프 건조기는 겨울 실내 온도를 2~3도 올립니다. 좁은 공간은 환기가 필요합니다.',
-        '보증은 본체 2년, 모터 10년입니다. 연장 보증 가입 여부를 보세요.',
-        '설치 시 배수 호스 연결과 수평 조절을 요청하세요.'
+      [
+        "색상",
+        "화이트"
       ],
-      tags: ['건조기', '10kg', 'LG', '히트펌프', '직렬설치'],
-      pair: ['samsung-dryer-10kg', 'lg-styler'],
-      image: "images/products/lg-dryer-10kg.jpg",
-      imageReady: true,
-      fallback: "images/fallback/laundry.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmvaF1WG6e",
-      affiliateType: "partners",
-      searchQuery: "LG 트롬 건조기 RH10WTA",
-      season: 'winter',
-      drawback: '직렬 설치 키트가 별도이고, 히트펌프 건조라 실내 온도를 2~3도 올립니다.',
-      notFor: '세탁기 위에 올려야 하는데 키트 호환을 확인하지 않은 분'
-    },
-    {
-      id: 'samsung-airdresser',
-      icon: 'i-dry',
-      rank: 15,
-      cat: 'laundry',
-      brand: '삼성전자',
-      name: "삼성 비스포크 에어드레서 (DF18CB8600ER, 상의 3~5벌)",
-      short: "비스포크 에어드레서",
-      summary: '코트와 정장을 씻지 않고 관리',
-      price: 920130,
-      listPrice: 1605400,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [
-        ['수용량', '4벌'],
-        ['방식', '히트펌프 건조'],
-        ['코스', '20여 종'],
-        ['살균', '99.9%'],
-        ['소비전력', '1000W'],
-        ['무게', '80kg']
+      [
+        "전원",
+        "220V"
       ],
-      reasons: '겨울 외투는 세탁이 어렵고 드라이클리닝은 비쌉니다. 에어드레서는 40분 먼지 제거와 탈취로 코트를 되살립니다. 4벌이면 가족 외투를 돌아가며 관리할 수 있고, 팬츠 크리저 기능도 됩니다.',
-      checkpoints: [
-        '4벌은 성인 외투 기준입니다. 겨울 코트 4벌이면 꽉 찹니다.',
-        '1000W라 1회 40분이면 0.7kWh, 140원 수준입니다.',
-        '모든 옷이 되는 건 아닙니다. 가죽·모피·실크는 전용 코스만 쓰세요.',
-        '필터와 물통(스팀) 청소가 필요합니다. 2주에 한 번 물을 비우세요.'
+      [
+        "관리",
+        "물통·석회 주기 세척"
+      ]
+    ],
+    "reasons": "물을 끓여 수증기로 내보내는 가열식의 정석입니다. 세균·흰 가루 걱정이 가장 적고, 4L 물통이라 여덟 시간 잠든 사이 물을 보충하지 않아도 됩니다. 28만원대라 초음파 가습기 여러 대를 방마다 두는 것과 견줘 보세요.",
+    "checkpoints": [
+      "끓이는 방식이라 평균 소비전력이 300~400W입니다. 하루 8시간이면 월 1만원대 후반 전기요금을 잡으세요.",
+      "본체와 증기구가 뜨겁습니다. 아이·반려동물 손이 닿는 자리는 피하세요.",
+      "석회가 쌓이면 소리가 커집니다. 월 1회 구연산 세척을 넣어 두세요.",
+      "4L는 20~30㎡ 방 기준입니다. 거실 전체를 맡기면 출력이 부족합니다."
+    ],
+    "tags": [
+      "가열식",
+      "스팀",
+      "조지루시",
+      "4L",
+      "아이방"
+    ],
+    "pair": [
+      "lg-hydrotower-26",
+      "dyson-am10"
+    ],
+    "image": "images/products/zojirushi-heating-humidifier.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/climate.svg",
+    "affiliateUrl": "https://link.coupang.com/a/js9WZFS0oC",
+    "affiliateType": "partners",
+    "searchQuery": "조지루시 가열식 가습기 EE-DVH35K",
+    "season": "winter",
+    "drawback": "끓이는 방식이라 전기요금이 초음파의 5~10배이고, 본체가 뜨거워 아이 손이 닿는 곳에는 두기 어렵습니다.",
+    "notFor": "전기요금을 최소로 줄이려는 분, 좁은 책상 위에 올리려는 분"
+  },
+  {
+    "id": "balmuda-ern1100",
+    "aliases": [
+      "balmuda-ern1100"
+    ],
+    "slug": "balmuda-rain-ahm01jp",
+    "icon": "i-air",
+    "rank": 4,
+    "cat": "humid",
+    "brand": "발뮤다",
+    "name": "발뮤다 레인 가습기 (AHM01JP, 기화식)",
+    "short": "발뮤다 레인",
+    "summary": "물이 스스로 올라오는 기화식, 필터만 갈면 되는 가습",
+    "price": 902730,
+    "listPrice": 1083270,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "AHM01JP"
       ],
-      tags: ['스타일러', '에어드레서', '외투', '탈취', '삼성'],
-      pair: ['lg-styler', 'samsung-dryer-10kg'],
-      image: "images/products/samsung-airdresser.jpg",
-      imageReady: true,
-      fallback: "images/fallback/laundry.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmvb1ygU1c",
-      affiliateType: "partners",
-      searchQuery: "삼성 비스포크 에어드레서 DF18CB8600ER",
-      season: 'winter',
-      drawback: '4벌은 겨울 코트 기준이면 금방 차고, 가죽·모피는 전용 코스만 가능합니다.',
-      notFor: '겨울 코트를 여러 벌 상시 관리하려는 분'
-    },
-    {
-      id: 'lg-styler',
-      icon: 'i-dry',
-      rank: 16,
-      cat: 'laundry',
-      brand: 'LG전자',
-      name: "LG 스타일러 오브제컬렉션 5벌 (SC5MBR42)",
-      short: "LG 스타일러 5벌",
-      summary: '바지 주름까지 잡는 5벌 스타일러',
-      price: 1429000,
-      listPrice: 1693000,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [
-        ['수용량', '5벌'],
-        ['방식', '히트펌프'],
-        ['살균', '99.9%'],
-        ['코스', '20여 종'],
-        ['부가', '팬츠 크리저 내장'],
-        ['무게', '83kg']
+      [
+        "방식",
+        "기화식(자연기화)"
       ],
-      reasons: 'LG 스타일러는 팬츠 크리저가 기본이라 정장 바지 주름을 잡습니다. 5벌이라 가족 셋이 외투를 동시에 넣을 수 있고, 오브제 컬러라 거실에 두어도 인테리어를 해치지 않습니다.',
-      checkpoints: [
-        '5벌은 셔츠 기준입니다. 두꺼운 코트는 3벌이 한계입니다.',
-        '설치 후 좌우 5cm 이상 여유가 필요합니다. 문 열림 방향을 미리 정하세요.',
-        '스팀 물통은 정수수만 사용하세요. 수돗물은 노즐이 막힙니다.',
-        '1회 40분 기준 0.6kWh 정도입니다. 건조기보다 전기요금이 적습니다.'
+      [
+        "부가",
+        "Wi-Fi 제어"
       ],
-      tags: ['스타일러', '5벌', 'LG', '팬츠크리저', '정장'],
-      pair: ['samsung-airdresser', 'lg-dryer-10kg'],
-      image: "images/products/lg-styler.jpg",
-      imageReady: true,
-      fallback: "images/fallback/laundry.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmvdwgEeuO",
-      affiliateType: "partners",
-      searchQuery: "LG 스타일러 SC5MBR42",
-      season: 'winter',
-      drawback: '5벌은 셔츠 기준이고, 두꺼운 코트는 3벌이 한계입니다.',
-      notFor: '패딩·코트 위주로 관리하려는 분'
-    },
-    {
-      id: 'hail-mini-dryer',
-      icon: 'i-dry',
-      rank: 17,
-      cat: 'laundry',
-      brand: '쿠쿠',
-      name: "쿠쿠 스테인리스 드럼 미니케어 건조기 3kg (CCD-A0310AW)",
-      short: "쿠쿠 미니케어 3kg",
-      summary: "1인 가구·아기 옷만 골라 말리는 3kg",
-      price: 247480,
-      listPrice: null,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [["모델", "CCD-A0310AW"], ["용량", "3kg"], ["드럼", "스테인리스"], ["색상", "화이트"], ["설치", "고객 직접설치"], ["형태", "소형(베란다 설치 가능)"]],
-      reasons: "10kg 건조기는 1인 가구에 과합니다. 3kg 미니 건조기는 속옷·수건·아기 옷을 매일 돌리기 좋고, 폭이 좁아 베란다에 들어갑니다. 스테인리스 드럼이라 냄새가 덜 배고, 24만원대라 본전을 뽑는 시간이 짧습니다.",
-      checkpoints: ["히터식인지 히트펌프인지 확인하세요. 히터식은 전기요금이 2배 이상입니다.", "3kg은 셔츠 5장 정도입니다. 이불은 안 됩니다.", "배기형이면 습한 공기를 내보낼 구멍이 필요합니다. 창문이나 배기구를 확인하세요.", "고객 직접설치 상품입니다. 혼자 옮길 수 있는 무게인지 확인하세요."],
-      tags: ["미니건조기", "3kg", "1인가구", "아기옷", "쿠쿠"],
-      pair: ['samsung-dryer-10kg', 'samsung-airdresser-compact'],
-      image: "images/products/hail-mini-dryer.jpg",
-      imageReady: true,
-      fallback: "images/fallback/laundry.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmveSIA1OS",
-      affiliateType: "partners",
-      searchQuery: "쿠쿠 미니케어 건조기 CCD-A0310AW",
-      season: 'winter',
-      drawback: '3kg은 셔츠 5장 정도로 이불은 안 되고, 고객 직접설치 상품입니다.',
-      notFor: '이불 건조가 필요한 집, 설치를 직접 하기 어려운 분'
-    },
-    {
-      id: 'samsung-airdresser-compact',
-      icon: 'i-dry',
-      rank: 18,
-      cat: 'laundry',
-      brand: 'LG전자',
-      name: "LG 스타일러 슬림 3벌 (S3BF, 린넨블랙)",
-      short: "LG 스타일러 슬림 3벌",
-      summary: "폭이 좁은 3벌 스타일러, 현관 옆에 세워 두는 관리",
-      price: 599000,
-      listPrice: 1420000,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [["모델", "S3BF"], ["수용량", "3벌"], ["색상", "린넨블랙"], ["설치", "방문설치"], ["방식", "히트펌프 건조"], ["부가", "미세먼지 제거·탈취"]],
-      reasons: "스타일러를 두고 싶지만 자리가 없는 집을 위한 슬림 모델입니다. 3벌이라 셔츠·니트를 돌아가며 관리하고, 현관 옆에 세워 두면 외투를 바로 넣을 수 있습니다. 정가 142만원에서 59만원대로 내려와 있어 지금 사는 쪽이 유리합니다.",
-      checkpoints: ["3벌은 셔츠 기준입니다. 두꺼운 코트는 2벌이 한계입니다.", "높이가 180cm 안팎입니다. 천장 높이와 문 통과 폭을 확인하세요.", "건조 기능은 제한적입니다. 젖은 옷을 말리는 용도가 아닙니다.", "전용 물통이 필요하고 2주마다 비워야 합니다."],
-      tags: ["스타일러", "슬림", "3벌", "오피스텔", "LG"],
-      pair: ['lg-styler', 'hail-mini-dryer'],
-      image: "images/products/samsung-airdresser-compact.jpg",
-      imageReady: true,
-      fallback: "images/fallback/laundry.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmvgfBB95g",
-      affiliateType: "partners",
-      searchQuery: "LG 스타일러 슬림 S3BF",
-      season: 'winter',
-      drawback: '높이 180cm라 천장 높이와 문 통과 폭을 확인해야 하고, 건조 기능은 제한적입니다.',
-      notFor: '젖은 옷을 말리는 용도로 쓰려는 분'
-    }
-    /* ── 로봇·무선청소기 ────────────────────────────────────── */,
-    {
-      id: 'roborock-s8maxv',
-      icon: 'i-clean',
-      rank: 19,
-      cat: 'clean',
-      brand: '로보락',
-      name: '로보락 S8 MaxV Ultra (올인원 도크, 10,000Pa)',
-      short: '로보락 S8 MaxV Ultra',
-      summary: '물걸레 세척·건조·비움까지 올인원',
-      price: 1364850,
-      listPrice: 1378640,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [
-        ['흡입력', '10,000Pa'],
-        ['도크', '물걸레 세척·열풍건조·먼지비움'],
-        ['장애물 회피', '3D 구조광 + 카메라'],
-        ['물통', '4L'],
-        ['배터리', '최대 180분'],
-        ['소음', '65dB']
+      [
+        "색상",
+        "화이트"
       ],
-      reasons: '로봇청소기는 결국 도크가 일을 줄입니다. S8 MaxV Ultra는 물걸레를 스스로 씻고 말리며 먼지통까지 비웁니다. 10,000Pa라 카펫과 겨울 먼지에 강하고, 장애물 회피가 좋아 아이 장난감을 밀지 않습니다.',
-      checkpoints: [
-        '도크가 폭 45cm, 높이 60cm를 차지합니다. 배치 공간과 콘센트를 먼저 확인하세요.',
-        '물걸레 세척 물통은 2~3일에 한 번 갈아 줘야 합니다.',
-        '카펫이 많은 집은 물걸레 리프트가 되는지 꼭 보세요.',
-        '소모품(브러시·필터·물걸레)을 6개월마다 갈아야 합니다. 1년 10만원 안팎입니다.'
+      [
+        "구성",
+        "본체 + 가습 필터"
       ],
-      tags: ['로봇청소기', '올인원', '물걸레', '로보락', '자동비움'],
-      pair: ['samsung-jetbot-ai', 'roborock-q8maxplus'],
-      image: "images/products/roborock-s8maxv.jpg",
-      imageReady: true,
-      fallback: "images/fallback/clean.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmvhvsDz88",
-      affiliateType: "partners",
-      searchQuery: "로보락 S8 MaxV Ultra 로봇청소기",
-      season: 'winter',
-      drawback: '도크가 급수·배수 지점을 필요로 하고, 소모품이 연 8만~12만원 듭니다.',
-      notFor: '도크 옆에 급배수 연결이 불가능한 자리'
-    },
-    {
-      id: 'samsung-jetbot-ai',
-      icon: 'i-clean',
-      rank: 20,
-      cat: 'clean',
-      brand: '삼성전자',
-      name: "삼성 비스포크 제트 봇 AI (VR50T95935B, 자동 먼지비움)",
-      short: "비스포크 제트 봇 AI",
-      summary: '사물 인식으로 양말을 피해 가는 로봇',
-      price: 1634570,
-      listPrice: 1757600,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [
-        ['흡입력', '최대 6000Pa'],
-        ['주행', 'LiDAR + AI 사물인식'],
-        ['도크', '자동 먼지비움'],
-        ['물걸레', '세척 도크는 상위 구성'],
-        ['배터리', '최대 90분'],
-        ['소음', '68dB']
+      [
+        "관리",
+        "가습 필터 1~2개월 교체"
+      ]
+    ],
+    "reasons": "끓이지도, 안개를 뿌리지도 않고 물이 필터를 타고 올라와 증발하는 방식입니다. 흰 가루도, 뜨거운 증기도 없어 아이 방에 두기 가장 무난합니다. 필터만 갈면 되니 물통 세척 부담이 적고, 90만원대지만 필터값이 연 5만원 안팎이라 오래 쓰는 계산이 맞습니다.",
+    "checkpoints": [
+      "기화식은 가습량이 초음파보다 적습니다. 20㎡ 안쪽 방에 맞습니다.",
+      "가습 필터를 1~2개월에 한 번 갈아야 합니다. 미루면 냄새가 납니다.",
+      "물은 정수수를 쓰고, 물통은 2주에 한 번 헹궈 주세요.",
+      "Wi-Fi는 2.4GHz만 됩니다. 공유기 설정을 확인하세요."
+    ],
+    "tags": [
+      "가습기",
+      "기화식",
+      "발뮤다",
+      "필터",
+      "아이방"
+    ],
+    "pair": [
+      "winix-wju350",
+      "lg-hydrotower-26"
+    ],
+    "image": "images/products/balmuda-ern1100.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/climate.svg",
+    "affiliateUrl": "https://link.coupang.com/a/jmuYyZoKvA",
+    "affiliateType": "partners",
+    "searchQuery": "발뮤다 레인 가습기 AHM01JP",
+    "season": "winter",
+    "drawback": "기화식이라 가습량이 적고, 필터를 1~2개월마다 갈아야 합니다.",
+    "notFor": "넓은 방을 빠르게 가습하려는 분"
+  },
+  {
+    "id": "shinil-hyperair-27l-27",
+    "icon": "i-air",
+    "rank": 5,
+    "cat": "humid",
+    "brand": "신일",
+    "name": "신일 하이퍼에어 27L 대용량 가습기 SUH-HF270YA (27년형)",
+    "short": "신일 하이퍼에어 27L",
+    "summary": "27L 대용량·UV살균",
+    "price": 258000,
+    "listPrice": 390000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "용량",
+        "27L"
       ],
-      reasons: 'AI 사물인식이 양말과 케이블을 구분해 빨아들이지 않습니다. 겨울에는 장갑·목도리가 바닥에 떨어져 있는 일이 많은데 이 기능이 실제로 차이를 만듭니다. 삼성 서비스망에서 수리받기 쉽습니다.',
-      checkpoints: [
-        '도크의 물걸레 세척은 상위 구성에만 있습니다. 모델명과 구성표를 확인하세요.',
-        '6000Pa는 최대값입니다. 기본 운전은 2000Pa 안팎입니다.',
-        'AI 인식은 조명이 어두우면 정확도가 떨어집니다.',
-        '소모품과 도크 필터를 정품으로 쓰세요. 호환품은 흡입력이 떨어집니다.'
+      [
+        "살균",
+        "UV"
       ],
-      tags: ['로봇청소기', 'AI', '삼성', '자동비움', '사물인식'],
-      pair: ['roborock-s8maxv', 'lg-a9s'],
-      image: "images/products/samsung-jetbot-ai.jpg",
-      imageReady: true,
-      fallback: "images/fallback/clean.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmviI0RcOG",
-      affiliateType: "partners",
-      searchQuery: "삼성 비스포크 제트 봇 AI VR50T95935B",
-      season: 'winter',
-      drawback: '물걸레 세척 도크는 상위 구성에만 있고, 6000Pa는 최대값(기본 운전 2000Pa 안팎)입니다.',
-      notFor: '물걸레 세척까지 원하는데 기본 구성만 보는 분'
-    },
-    {
-      id: 'roborock-q8maxplus',
-      icon: 'i-clean',
-      rank: 21,
-      cat: 'clean',
-      brand: '드리미',
-      name: "드리미 올인원 로봇청소기 (L10s Ultra Gen3)",
-      short: "드리미 L10s Ultra Gen3",
-      summary: "물걸레 세척·건조·먼지비움까지 도크가 하는 50만원대",
-      price: 532530,
-      listPrice: 990000,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [["모델", "L10s Ultra Gen3"], ["도크", "먼지비움·물걸레 세척·열풍건조"], ["물걸레", "회전 걸레 + 리프트"], ["색상", "화이트"], ["주행", "LiDAR"], ["구성", "본체 + 올인원 도크"]],
-      reasons: "올인원 로봇청소기는 100만원이 넘는 게 보통인데, L10s Ultra Gen3는 50만원대로 내려왔습니다. 먼지 비움과 물걸레 세척·건조를 도크가 처리해 사람이 하는 일이 먼지봉투 교체와 물 보충 정도로 줄어듭니다. 첫 로봇청소기로 가장 무난한 가격대입니다.",
-      checkpoints: ["도크가 차지하는 폭과 높이를 먼저 재세요. 급배수 연결이 안 되면 물통형으로 씁니다.", "물걸레 세척 물통은 2~3일에 한 번 갈아 줘야 합니다.", "카펫이 많은 집은 물걸레 리프트가 되는지 확인하세요.", "브러시·필터·물걸레가 소모품입니다. 1년 8만원 안팎을 잡아 두세요."],
-      tags: ["로봇청소기", "올인원", "드리미", "가성비", "자동비움"],
-      pair: ['roborock-s8maxv', 'samsung-jet2'],
-      image: "images/products/roborock-q8maxplus.jpg",
-      imageReady: true,
-      fallback: "images/fallback/clean.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmvj0HG8B2",
-      affiliateType: "partners",
-      searchQuery: "드리미 L10s Ultra Gen3",
-      season: 'winter',
-      drawback: '도크 폭·높이를 재야 하고, 물걸레 세척 물통을 2~3일에 한 번 갈아야 합니다.',
-      notFor: '물통 관리 없이 몇 달 쓰려는 분'
-    },
-    {
-      id: 'dyson-v15',
-      icon: 'i-clean',
-      rank: 22,
-      cat: 'clean',
-      brand: '다이슨',
-      name: "다이슨 V12 디텍트 슬림 무선청소기 (589627-01)",
-      short: "다이슨 V12 디텍트 슬림",
-      summary: "먼지를 레이저로 비추는 가벼운 무선청소기",
-      price: 673040,
-      listPrice: 890000,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [["모델", "589627-01"], ["색상", "옐로우 + 니켈"], ["헤드", "레이저 슬림 플러피"], ["형태", "스틱형"], ["필터", "HEPA"], ["구성", "본체 + 헤드 + 거치대"]],
-      reasons: "레이저 헤드가 바닥 먼지를 초록빛으로 드러냅니다. 청소를 마쳤다고 생각한 곳에 먼지가 남아 있는 걸 보면 청소 습관이 바뀝니다. 슬림 타입이라 팔 부담이 적고, 71만원대라 V15급보다 한 단계 낮은 가격입니다.",
-      checkpoints: ["슬림형은 흡입력이 플래그십보다 낮습니다. 카펫 깊은 먼지는 약합니다.", "주행 시간은 저출력 기준입니다. 강모드는 몇 분이면 끝납니다.", "먼지통을 2~3일에 비우고, 필터는 완전히 말려 다시 끼우세요.", "배터리는 소모품입니다. 예비 배터리 가격을 확인하세요."],
-      tags: ["무선청소기", "다이슨", "레이저", "슬림", "HEPA"],
-      pair: ['lg-a9s', 'samsung-jet2'],
-      image: "images/products/dyson-v15.jpg",
-      imageReady: true,
-      fallback: "images/fallback/clean.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmvldNU4zY",
-      affiliateType: "partners",
-      searchQuery: "다이슨 V12 디텍트 슬림",
-      season: 'winter',
-      drawback: '슬림형이라 흡입력이 플래그십보다 낮고, 강모드는 몇 분이면 배터리가 끝납니다.',
-      notFor: '카펫 깊은 먼지를 매일 빼야 하는 집'
-    },
-    {
-      id: 'lg-a9s',
-      icon: 'i-clean',
-      rank: 23,
-      cat: 'clean',
-      brand: 'LG전자',
-      name: "LG 코드제로 오브제컬렉션 A9S + 올인원타워 (AX958BWE)",
-      short: "코드제로 A9S",
-      summary: '가볍고 조용한 국내 무선청소기',
-      price: 894370,
-      listPrice: 1610000,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [
-        ['흡입력', '220AW'],
-        ['주행', '60분 (배터리 2개 120분)'],
-        ['무게', '2.7kg'],
-        ['먼지통', '0.44L'],
-        ['필터', '5단'],
-        ['구성', '거치대 포함']
+      [
+        "모델",
+        "SUH-HF270YA (27년형)"
       ],
-      reasons: '무게 2.7kg으로 다이슨보다 가볍고, 배터리 2개 구성이 많아 120분을 쓸 수 있습니다. 흡입구가 낮아 침대 밑 청소가 쉽고, A/S 기사 방문이 빠른 편입니다.',
-      checkpoints: [
-        '배터리 2개 구성인지 확인하세요. 1개 구성은 60분입니다.',
-        '먼지통 0.44L는 작습니다. 30평은 두 번 비워야 합니다.',
-        '거치대가 벽면 타공을 필요로 합니다. 전세라면 접착식 옵션을 보세요.',
-        '필터를 물세척 후 24시간 말려야 합니다. 예비 필터를 함께 사세요.'
+      [
+        "리뷰",
+        "189건 평점 5.0"
+      ]
+    ],
+    "reasons": "물통 27L짜리 대용량 가습기입니다. 한 번 채우면 며칠 가기 때문에 거실·매장처럼 물 보충이 번거로운 공간에 맞고, 27년형으로 나온 최신 모델입니다.",
+    "checkpoints": [
+      "27L는 만수 시 무게가 25kg를 넘습니다. 바닥 배수·이동 계획을 먼저 세우세요.",
+      "UV살균은 물통 안 물의 세균 억제이고, 물때 청소는 따로 필요합니다.",
+      "초음파 방식은 흰 가루가 생길 수 있습니다. 정수 물을 권합니다.",
+      "물통 세척구가 넓은지 확인하세요. 27L는 세척도 부담입니다."
+    ],
+    "tags": [
+      "신일",
+      "하이퍼에어",
+      "27L",
+      "대용량가습기",
+      "27년형"
+    ],
+    "pair": [
+      "hankyung-hd1101p-27",
+      "winix-wju350"
+    ],
+    "image": "images/products/shinil-hyperair-27l-27.jpg",
+    "affiliateUrl": "https://link.coupang.com/a/jnSmX3L4G4",
+    "searchQuery": "신일 하이퍼에어 27L 가습기",
+    "drawback": "만수 시 무거워 이동이 어렵고, 초음파 방식이라 수돗물을 쓰면 흰 가루가 생길 수 있습니다.",
+    "notFor": "원룸·침실 한 칸(4~7L로 충분), 물 보충을 자주 해도 되는 분",
+    "season": "winter",
+    "affiliateType": "partners",
+    "imageReady": true,
+    "fallback": "images/fallback/climate.svg"
+  },
+  {
+    "id": "cuckoo-steam100-humidifier",
+    "aliases": [
+      "cuckoo-steam100-humidifier"
+    ],
+    "slug": "cuckoo-ch-ms301fw",
+    "icon": "i-air",
+    "rank": 6,
+    "cat": "humid",
+    "brand": "쿠쿠",
+    "name": "쿠쿠 스팀 100 급속가열 스테인리스 가열식 가습기 3.8L (CH-MS301FW)",
+    "short": "쿠쿠 스팀 100",
+    "summary": "스테인리스 물통에 급속가열, 국산 A/S 3.8L",
+    "price": 180000,
+    "listPrice": null,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "CH-MS301FW"
       ],
-      tags: ['무선청소기', 'LG', '경량', '배터리2개', '원룸'],
-      pair: ['dyson-v15', 'samsung-jet2'],
-      image: "images/products/lg-a9s.jpg",
-      imageReady: true,
-      fallback: "images/fallback/clean.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmvmycYGVo",
-      affiliateType: "partners",
-      searchQuery: "LG 코드제로 A9S 올인원타워 AX958BWE",
-      season: 'winter',
-      drawback: '먼지통 0.44L가 작아 30평은 두 번 비워야 하고, 거치대가 벽면 타공을 필요로 합니다.',
-      notFor: '전세라 타공이 어려운 집(접착식 옵션 확인)'
-    },
-    {
-      id: 'samsung-jet2',
-      icon: 'i-clean',
-      rank: 24,
-      cat: 'clean',
-      brand: '쿠쿠',
-      name: "쿠쿠 파워클론 제트슬림 BLDC 무선청소기 (CVC-JNLE20W)",
-      short: "쿠쿠 제트슬림",
-      summary: "거치대 겸 스테이션까지 붙은 30만원대 국산",
-      price: 348310,
-      listPrice: null,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [["모델", "CVC-JNLE20W"], ["모터", "BLDC"], ["형태", "핸디·스틱 겸용"], ["부가", "거치대·스테이션"], ["색상", "화이트"], ["필터", "분리 세척"]],
-      reasons: "국산 무선청소기를 30만원대로 맞춘 모델입니다. BLDC 모터에 핸디·스틱 겸용이라 바닥과 틈새를 한 대로 하고, 거치대 겸 스테이션에 세워 두면 충전과 보관이 한 번에 끝납니다. 첫 무선청소기나 세컨드로 적당합니다.",
-      checkpoints: ["흡입력 수치보다 헤드 구성이 실사용을 좌우합니다. 카펫 헤드 포함 여부를 보세요.", "배터리 1개 구성인지 확인하세요. 예비 배터리값을 더해 비교하세요.", "먼지통과 필터 세척 후 완전 건조가 필요합니다.", "거치대가 벽면 타공을 필요로 하는지 확인하세요. 전세라면 접착식 옵션을 보세요."],
-      tags: ["무선청소기", "쿠쿠", "가성비", "BLDC", "입문"],
-      pair: ['lg-a9s', 'roborock-q8maxplus'],
-      image: "images/products/samsung-jet2.jpg",
-      imageReady: true,
-      fallback: "images/fallback/clean.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmvn4J4EfI",
-      affiliateType: "partners",
-      searchQuery: "쿠쿠 파워클론 제트슬림 CVC-JNLE20W",
-      season: 'winter',
-      drawback: '헤드 구성과 배터리 수량에 따라 실사용이 크게 달라지고, 거치대 타공이 필요할 수 있습니다.',
-      notFor: '카펫용 헤드와 예비 배터리까지 원하는 분'
-    }
-    /* ── 주방 생활가전 ──────────────────────────────────────── */,
-    {
-      id: 'samsung-dishwasher',
-      icon: 'i-kitchen',
-      rank: 25,
-      cat: 'kitchen',
-      brand: '삼성전자',
-      name: "삼성 비스포크 AI 식기세척기 12인용 (DW80F71Y1UEWS)",
-      short: "비스포크 AI 식기세척기 12인용",
-      summary: '김장 그릇까지 들어가는 12인용',
-      price: 850000,
-      listPrice: 1160000,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [
-        ['용량', '12인용'],
-        ['건조', '문 열림 건조'],
-        ['소비전력', '1회 1.2kWh'],
-        ['소음', '44dB'],
-        ['크기', '600×850×600mm'],
-        ['급수', '직수·저수조 선택']
+      [
+        "방식",
+        "가열식(급속가열)"
       ],
-      reasons: '12인용이면 냄비와 김장 통까지 한 번에 들어갑니다. 문 열림 건조라 플라스틱도 마르고, 44dB이라 밤에 돌려도 거실에서 들리지 않습니다. 설거지 시간을 하루 40분 아끼는 계산입니다.',
-      checkpoints: [
-        '설치 공간 폭 60cm, 높이 85cm가 필요합니다. 빌트인은 상판 제거 여부를 확인하세요.',
-        '직수 연결이 어려운 집은 저수조형을 골라야 합니다.',
-        '1회 1.2kWh, 물 12L를 씁니다. 손설거지보다 물은 적게, 전기는 더 씁니다.',
-        '전용 세제와 린스를 쓰세요. 일반 주방세제는 거품이 넘칩니다.'
+      [
+        "물통",
+        "3.8L"
       ],
-      tags: ['식기세척기', '12인용', '삼성', '김장', '빌트인'],
-      pair: ['lg-dishwasher', 'bosch-dishwasher'],
-      image: "images/products/samsung-dishwasher.jpg",
-      imageReady: true,
-      fallback: "images/fallback/kitchen.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmvpoot5wa",
-      affiliateType: "partners",
-      searchQuery: "삼성 비스포크 AI 식기세척기 DW80F71Y1UEWS",
-      season: 'winter',
-      drawback: '폭 60cm·높이 85cm 설치 공간이 필요하고, 1회 1.2kWh로 전기를 더 씁니다.',
-      notFor: '직수 연결이 어려운 집, 설치 폭 60cm 미만'
-    },
-    {
-      id: 'lg-dishwasher',
-      icon: 'i-kitchen',
-      rank: 26,
-      cat: 'kitchen',
-      brand: 'LG전자',
-      name: "LG 디오스 오브제컬렉션 식기세척기 12인용 (DUE4BGE)",
-      short: "디오스 식기세척기 12인용",
-      summary: '문 열림 건조와 적은 물 사용량',
-      price: 840000,
-      listPrice: 1420000,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [
-        ['용량', '12인용'],
-        ['건조', '문 열림 건조'],
-        ['물사용', '9.9L'],
-        ['소비전력', '1회 1.1kWh'],
-        ['소음', '43dB'],
-        ['무게', '52kg']
+      [
+        "재질",
+        "스테인리스"
       ],
-      reasons: '물을 9.9L만 쓰는 모델이라 요금이 적게 나옵니다. 문 열림 건조는 시간이 걸리지만 플라스틱까지 마르고, LG는 설치 기사 방문이 빠릅니다. 12인용인데 폭 60cm 표준이라 교체 설치가 쉽습니다.',
-      checkpoints: [
-        '설치 환경(직수·배수)을 먼저 확인하고 주문하세요.',
-        '문 열림 건조는 끝난 뒤 문이 열려 있어 아이 손이 닿을 수 있습니다.',
-        '식기 넣는 각도가 성능을 좌우합니다. 설명서 그림을 한 번 보세요.',
-        '세척 후 필터를 매주 청소하세요. 냄새는 대부분 필터에서 옵니다.'
+      [
+        "색상",
+        "노블 화이트"
       ],
-      tags: ['식기세척기', '12인용', 'LG', '문열림건조', '절수'],
-      pair: ['samsung-dishwasher', 'bosch-dishwasher'],
-      image: "images/products/lg-dishwasher.jpg",
-      imageReady: true,
-      fallback: "images/fallback/kitchen.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmvqG80rm0",
-      affiliateType: "partners",
-      searchQuery: "LG 디오스 식기세척기 DUE4BGE",
-      season: 'winter',
-      drawback: '문 열림 건조라 문 앞 40cm 여유가 필요하고, 끝난 뒤 문이 열려 있어 아이 손이 닿을 수 있습니다.',
-      notFor: '식탁이 바짝 붙은 주방, 어린 아이가 있는 집'
-    },
-    {
-      id: 'bosch-dishwasher',
-      icon: 'i-kitchen',
-      rank: 27,
-      cat: 'kitchen',
-      brand: '월풀',
-      name: "월풀 자동문열림 프리스탠딩 식기세척기 14인용 (WFO3T123PLXD)",
-      short: "월풀 14인용 식기세척기",
-      summary: "문이 스스로 열리는 14인용, 건조까지 맡기는 수입 가전",
-      price: 665090,
-      listPrice: 2490000,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [["모델", "WFO3T123PLXD"], ["용량", "14인용"], ["건조", "자동 문열림 건조"], ["설치", "프리스탠딩·방문설치"], ["색상", "혼합색상"], ["형태", "프리스탠딩"]],
-      reasons: "식기세척기의 불만은 '그릇이 안 마른다'입니다. 자동 문열림은 세척이 끝나면 문이 열려 수증기를 빼고 플라스틱까지 마릅니다. 14인용이라 냄비와 김장 통까지 들어가고, 66만원대라 12인용 국산과 비슷한 가격입니다.",
-      checkpoints: ["프리스탠딩형은 상판이 노출됩니다. 빌트인 자리에 넣을 계획이면 상판 제거 가능 여부를 확인하세요.", "설치 환경(직수·배수)을 먼저 확인하고 주문하세요.", "전용 세제와 린스를 쓰세요. 일반 주방세제는 거품이 넘칩니다.", "A/S는 수입사 협력업체입니다. 설치 지역과 대기 기간을 확인하세요."],
-      tags: ["식기세척기", "14인용", "월풀", "자동문열림", "수입"],
-      pair: ['lg-dishwasher', 'samsung-dishwasher'],
-      image: "images/products/bosch-dishwasher.jpg",
-      imageReady: true,
-      fallback: "images/fallback/kitchen.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmvr5b5NsG",
-      affiliateType: "partners",
-      searchQuery: "월풀 자동문열림 식기세척기 WFO3T123PLXD",
-      season: 'winter',
-      drawback: '프리스탠딩형이라 상판이 노출되고, AS는 수입사 협력업체라 대기 기간이 있습니다.',
-      notFor: '빌트인 자리에 넣으려는 분'
-    },
-    {
-      id: 'rincl-lnd02',
-      icon: 'i-kitchen',
-      rank: 28,
-      cat: 'kitchen',
-      brand: '린클',
-      name: "린클 프라임300 음식물처리기 (RC-Prime300, 미생물 분해)",
-      short: "린클 프라임300",
-      summary: '미생물로 24시간 안에 사라지는 음식물',
-      price: 568000,
-      listPrice: 990000,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [
-        ['처리방식', '미생물 분해'],
-        ['처리량', '1일 1.5kg'],
-        ['소비전력', '400W'],
-        ['소음', '35dB'],
-        ['무게', '22kg'],
-        ['소모품', '미생물·필터 3~6개월']
+      [
+        "관리",
+        "물통 분리 세척"
+      ]
+    ],
+    "reasons": "물통이 스테인리스라 오래 써도 냄새·물때가 덜 배고, 급속가열이라 전원을 넣으면 몇 분 안에 증기가 나옵니다. 전국 A/S망이 있는 국산이라 필터·부품 걱정이 적고, 18만원대라 가열식 입문으로 무난합니다.",
+    "checkpoints": [
+      "급속가열은 순간 소비전력이 큽니다. 같은 콘센트에 다른 난방기를 꽂지 마세요.",
+      "3.8L는 8시간 안팎입니다. 밤새 켜 두려면 취침 전에 물을 채우세요.",
+      "스테인리스도 석회는 생깁니다. 2주에 한 번 구연산 세척을 권합니다.",
+      "증기구 방향을 조절해 가구·벽지가 젖지 않게 두세요."
+    ],
+    "tags": [
+      "가열식",
+      "스테인리스",
+      "쿠쿠",
+      "3.8L",
+      "국산"
+    ],
+    "pair": [
+      "lg-hydrotower-26",
+      "dyson-am10"
+    ],
+    "image": "images/products/cuckoo-steam100-humidifier.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/climate.svg",
+    "affiliateUrl": "https://link.coupang.com/a/js9UsfD2qG",
+    "affiliateType": "partners",
+    "searchQuery": "쿠쿠 스팀 100 가열식 가습기 CH-MS301FW",
+    "season": "winter",
+    "drawback": "3.8L라 넓은 거실에는 물 보충이 잦고, 급속가열 특성상 순간 전력이 큽니다.",
+    "notFor": "30평 이상 거실을 한 대로 채우려는 분"
+  },
+  {
+    "id": "winix-wju350",
+    "aliases": [
+      "winix-wju350"
+    ],
+    "slug": "winix-wltm750",
+    "icon": "i-air",
+    "rank": 7,
+    "cat": "humid",
+    "brand": "위닉스",
+    "name": "위닉스 올바른 가습기 7.5L (WLTM750-JWK, 복합식)",
+    "short": "위닉스 올바른 가습기 7.5L",
+    "summary": "7.5L 대용량, 물통 세척이 쉬운 복합식",
+    "price": 93980,
+    "listPrice": 179000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "WLTM750-JWK"
       ],
-      reasons: '음식물 쓰레기를 매일 버리는 일이 사라집니다. 미생물이 24시간 안에 90% 이상 분해하고, 겨울에는 냄새와 벌레 걱정이 줄어듭니다. 1.5kg이면 3~4인 가족 하루치가 들어갑니다.',
-      checkpoints: [
-        '뼈·조개껍데기·큰 씨앗은 넣을 수 없습니다. 미리 골라내야 합니다.',
-        '미생물과 필터가 소모품입니다. 3~6개월마다 3만~5만원이 듭니다.',
-        '처리 중 소음 35dB, 24시간 돌아가는 소리를 감수해야 합니다.',
-        '분해 결과물을 퇴비로 쓰려면 전용 건조 코스를 확인하세요.'
+      [
+        "방식",
+        "복합식(가열+초음파)"
       ],
-      tags: ['음식물처리기', '린클', '미생물', '냄새', '주방'],
-      pair: ['smartcara-400pro', 'ecoplanet-cleanup'],
-      image: "images/products/rincl-lnd02.jpg",
-      imageReady: true,
-      fallback: "images/fallback/kitchen.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmvtqZPZTM",
-      affiliateType: "partners",
-      searchQuery: "린클 프라임300",
-      season: 'winter',
-      drawback: '뼈·조개껍데기는 넣을 수 없고, 미생물·필터가 3~6개월마다 3만~5만원 드는 소모품입니다.',
-      notFor: '뼈·껍데기까지 넣고 싶은 분, 소모품비를 줄이려는 분'
-    },
-    {
-      id: 'smartcara-400pro',
-      icon: 'i-kitchen',
-      rank: 29,
-      cat: 'kitchen',
-      brand: '스마트카라',
-      name: "스마트카라 400 프로2 음식물처리기 (400Pro2, 건조·분쇄)",
-      short: "스마트카라 400 프로2",
-      summary: '건조·분쇄로 부피를 줄이는 음식물처리기',
-      price: 539000,
-      listPrice: 740000,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [
-        ['처리방식', '건조 + 분쇄'],
-        ['처리량', '1일 1.5kg'],
-        ['소비전력', '700W'],
-        ['건조시간', '3~4시간'],
-        ['무게', '20kg'],
-        ['필터', '2종']
+      [
+        "물통",
+        "7.5L"
       ],
-      reasons: '미생물 방식이 부담스러우면 건조·분쇄가 답입니다. 3~4시간이면 부피가 10분의 1로 줄어 일반 쓰레기로 버릴 수 있고, 겨울에는 결과물이 마른 상태라 냄새가 적습니다. 400 프로는 필터 2종으로 탈취가 강합니다.',
-      checkpoints: [
-        '전기요금이 미생물 방식보다 큽니다. 1회 2.5kWh, 500원 안팎입니다.',
-        '필터 2종을 3~4개월마다 교체합니다. 연 8만원 안팎을 계산하세요.',
-        '소음은 40dB대지만 3시간 돌아갑니다. 밤에 돌리지 마세요.',
-        '결과물은 일반 쓰레기로 버려야 합니다. 퇴비 사용은 제품별로 다릅니다.'
+      [
+        "색상",
+        "화이트"
       ],
-      tags: ['음식물처리기', '건조분쇄', '스마트카라', '냄새', '주방'],
-      pair: ['rincl-lnd02', 'ecoplanet-cleanup'],
-      image: "images/products/smartcara-400pro.jpg",
-      imageReady: true,
-      fallback: "images/fallback/kitchen.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmvuIetF4m",
-      affiliateType: "partners",
-      searchQuery: "스마트카라 400 프로2",
-      season: 'winter',
-      drawback: '건조식이라 1회 2.5kWh·500원 안팎의 전기요금이 들고, 필터가 연 8만원입니다.',
-      notFor: '전기요금을 아끼려는 분, 밤에 돌리려는 분'
-    },
-    {
-      id: 'ecoplanet-cleanup',
-      icon: 'i-kitchen',
-      rank: 30,
-      cat: 'kitchen',
-      brand: '미닉스',
-      name: "미닉스 더 플렌더 PRO 음식물처리기 (MNFD-120G, 건조분쇄)",
-      short: "미닉스 더 플렌더 PRO",
-      summary: "35만원대, 음식물처리기 입문",
-      price: 354250,
-      listPrice: 639000,
-      priceSource: "쿠팡 판매가 · 2026-12-11 확인",
-      checkedAt: "2026-12-11",
-      specs: [["모델", "MNFD-120G"], ["처리방식", "건조 + 분쇄"], ["색상", "그레이지"], ["부가", "탈취 필터"], ["설치", "거치형"], ["관리", "필터 정기 교체"]],
-      reasons: "음식물처리기를 처음 쓰는 집에 맞는 35만원대 모델입니다. 건조·분쇄로 부피를 줄여 버리는 횟수가 주 1회로 줄고, 미생물 방식과 달리 결과물이 마른 상태라 냄새가 적습니다. 2~3인 가구 하루치를 한 번에 넣을 수 있습니다.",
-      checkpoints: ["4인 이상 가구는 하루 두 번 돌려야 할 수 있습니다. 처리량을 확인하세요.", "필터를 3~4개월마다 갈아야 합니다. 연 4만~6만원을 계산하세요.", "건조 시간이 3~4시간이라 밤에 돌리면 소음이 남습니다.", "결과물을 일반 쓰레기로 버리는 방식인지, 퇴비로 쓰는지 확인하세요."],
-      tags: ["음식물처리기", "입문", "건조분쇄", "미닉스", "주방"],
-      pair: ['smartcara-400pro', 'rincl-lnd02'],
-      image: "images/products/ecoplanet-cleanup.jpg",
-      imageReady: true,
-      fallback: "images/fallback/kitchen.svg",
-      affiliateUrl: "https://link.coupang.com/a/jmvvQKcvuK",
-      affiliateType: "partners",
-      searchQuery: "미닉스 더 플렌더 PRO MNFD-120G",
-      season: 'winter',
-      drawback: '4인 이상이면 하루 두 번 돌려야 할 수 있고, 건조에 3~4시간 걸립니다.',
-      notFor: '처리량이 많은 5인 이상 가구'
-    }
-,
-    {
-      id: 'lg-hydrotower-26',
-      icon: 'i-air',
-      rank: 31,
-      cat: 'climate',
-      brand: 'LG전자',
-      name: 'LG 퓨리케어 오브제컬렉션 하이드로타워 가습기 HY706RSUABM (26년형)',
-      short: '퓨리케어 하이드로타워',
-      summary: '26년형 프리미엄 가습기 + 급수비커',
-      price: 1180070,
-      listPrice: 1578000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
-      specs: [
-        ['모델', 'HY706RSUABM (26년형)'],
-        ['구성', '본체 + 급수비커 + 무빙휠'],
-        ['설치', '방문설치'],
-        ['색상', '카밍베이지']
+      [
+        "사용시간",
+        "최대 20시간 안팎"
       ],
-      reasons: '2026년 LG 퓨리케어 가습 라인의 상위 모델입니다. 급수비커와 무빙휠이 세트로 오고 방문설치까지 포함돼, 물통을 들고 화장실을 오가는 번거로움을 줄이려는 분에게 맞습니다.',
-      checkpoints: ['급수비커·무빙휠이 세트에 포함된 구성인지 확인하세요. 본체 단품과 가격이 다릅니다.', '필터·살균 소모품 주기와 가격을 1년 비용으로 계산하세요.', '방문설치 지역 여부와 배송 일정을 주문 전에 확인하세요.', '가습량(ml/h)과 적용 면적을 상품 페이지에서 확인해 방 크기와 맞는지 보세요.'],
-      tags: ['LG퓨리케어', '하이드로타워', '가습기', '26년형', '방문설치'],
-      pair: ['winix-wju350', 'dyson-am10'],
-      image: 'images/products/lg-hydrotower-26.jpg',
-      affiliateUrl: 'https://link.coupang.com/a/jnSlhfIANg',
-      searchQuery: 'LG 퓨리케어 하이드로타워 HY706RSUABM',
-      drawback: '본체가 크고 무거워 좁은 방에서는 자리를 많이 차지하며, 필터·살균 소모품비가 따로 듭니다.',
-      notFor: '원룸·좁은 방, 30만원 이하 가습기를 찾는 분',
-      season: 'winter',
-      affiliateType: 'partners',
-      imageReady: true
-    },
-    {
-      id: 'daikin-mcz706a-2026',
-      icon: 'i-air',
-      rank: 32,
-      cat: 'climate',
-      brand: '다이킨',
-      name: '다이킨 2026년형 제습·가습·공기청정 3in1 MCZ706A-T (21평형)',
-      short: '다이킨 MCZ706A',
-      summary: '제습+가습+청정 한 대',
-      price: 1790530,
-      listPrice: 2202080,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
-      specs: [
-        ['모델', 'MCZ706A-T (2026년형)'],
-        ['기능', '제습·가습·공기청정'],
-        ['적용', '21평형(표기)'],
-        ['정격', '상품 페이지 표기 확인']
+      [
+        "관리",
+        "물통 분리 세척"
+      ]
+    ],
+    "reasons": "가습기는 성능보다 세척이 오래갑니다. 위닉스 7.5L는 물통 입구가 넓어 손이 들어가고, 부품이 적어 5분이면 씻습니다. 7.5L면 잠든 뒤 아침까지 물을 보충하지 않아도 되고, 10만원 아래라 침실과 아이방에 하나씩 두기 부담이 없습니다.",
+    "checkpoints": [
+      "복합식은 가열 방식이 섞여 초음파 단독보다 전기를 더 씁니다. 야간엔 저출력으로 두세요.",
+      "물통 7.5L는 만수 시 7kg이 넘습니다. 매일 드는 자리면 낮은 선반에 두세요.",
+      "자동 습도 조절이 없으면 습도계를 따로 두고 50%를 넘으면 끄세요.",
+      "3일에 한 번 물을 갈고 주 1회 물통을 세척하세요. 냄새는 물때에서 먼저 시작됩니다."
+    ],
+    "tags": [
+      "가습기",
+      "7.5L",
+      "복합식",
+      "가성비",
+      "아이방"
+    ],
+    "pair": [
+      "balmuda-ern1100",
+      "dyson-am10"
+    ],
+    "image": "images/products/winix-wju350.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/climate.svg",
+    "affiliateUrl": "https://link.coupang.com/a/jmuXb3lZyS",
+    "affiliateType": "partners",
+    "searchQuery": "위닉스 올바른 가습기 7.5L",
+    "season": "winter",
+    "drawback": "복합식이라 초음파 단독보다 전기를 더 쓰고, 만수 시 7kg이 넘습니다.",
+    "notFor": "야간 소비전력을 최소화하려는 분, 물통을 자주 드는 분"
+  },
+  {
+    "id": "hankyung-hd1101p-27",
+    "icon": "i-air",
+    "rank": 8,
+    "cat": "humid",
+    "brand": "한경희생활과학",
+    "name": "한경희 자동습도조절 UV 가열살균 복합식 가습기 4L GF-HD1101P (27년형)",
+    "short": "한경희 4L 복합식",
+    "summary": "9만원대 복합식·자동습도조절",
+    "price": 89900,
+    "listPrice": 139900,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "용량",
+        "4L"
       ],
-      reasons: '한 대로 제습·가습·청정을 모두 하는 일본 다이킨 2026년형입니다. 겨울에는 가습, 장마철에는 제습으로 계절마다 역할이 바뀌어, 기기를 두 대 두기 어려운 집에 맞습니다.',
-      checkpoints: ['제습·가습 동시 운전은 불가능한 경우가 많습니다. 사용 시나리오를 확인하세요.', '21평형 표기는 단열·층고에 따라 달라집니다. 실사용 면적을 함께 보세요.', '국내 A/S 접수 경로(수입사)와 필터 가격을 확인하세요.', '220V 전원과 배수 호스 위치를 설치 전에 확인하세요.'],
-      tags: ['다이킨', '제습가습', '공기청정', '2026년형', '3in1'],
-      pair: ['lg-as183hwwa', 'lg-hydrotower-26'],
-      image: 'images/products/daikin-mcz706a-2026.jpg',
-      affiliateUrl: 'https://link.coupang.com/a/jnSl1zyt0S',
-      searchQuery: '다이킨 MCZ706A 2026 제습가습',
-      drawback: '179만원대로 가격이 높고, 수입 제품이라 A/S·필터 수급이 국산보다 느릴 수 있습니다.',
-      notFor: '예산 50만원 이하, 가습만 필요한 분',
-      season: 'winter',
-      affiliateType: 'partners',
-      imageReady: true
-    },
-    {
-      id: 'shinil-hyperair-27l-27',
-      icon: 'i-air',
-      rank: 33,
-      cat: 'climate',
-      brand: '신일',
-      name: '신일 하이퍼에어 27L 대용량 가습기 SUH-HF270YA (27년형)',
-      short: '신일 하이퍼에어 27L',
-      summary: '27L 대용량·UV살균',
-      price: 258000,
-      listPrice: 390000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
-      specs: [
-        ['용량', '27L'],
-        ['살균', 'UV'],
-        ['모델', 'SUH-HF270YA (27년형)'],
-        ['리뷰', '189건 평점 5.0']
+      [
+        "방식",
+        "복합식(가열+초음파)"
       ],
-      reasons: '물통 27L짜리 대용량 가습기입니다. 한 번 채우면 며칠 가기 때문에 거실·매장처럼 물 보충이 번거로운 공간에 맞고, 27년형으로 나온 최신 모델입니다.',
-      checkpoints: ['27L는 만수 시 무게가 25kg를 넘습니다. 바닥 배수·이동 계획을 먼저 세우세요.', 'UV살균은 물통 안 물의 세균 억제이고, 물때 청소는 따로 필요합니다.', '초음파 방식은 흰 가루가 생길 수 있습니다. 정수 물을 권합니다.', '물통 세척구가 넓은지 확인하세요. 27L는 세척도 부담입니다.'],
-      tags: ['신일', '하이퍼에어', '27L', '대용량가습기', '27년형'],
-      pair: ['hankyung-hd1101p-27', 'winix-wju350'],
-      image: 'images/products/shinil-hyperair-27l-27.jpg',
-      affiliateUrl: 'https://link.coupang.com/a/jnSmX3L4G4',
-      searchQuery: '신일 하이퍼에어 27L 가습기',
-      drawback: '만수 시 무거워 이동이 어렵고, 초음파 방식이라 수돗물을 쓰면 흰 가루가 생길 수 있습니다.',
-      notFor: '원룸·침실 한 칸(4~7L로 충분), 물 보충을 자주 해도 되는 분',
-      season: 'winter',
-      affiliateType: 'partners',
-      imageReady: true
-    },
-    {
-      id: 'hankyung-hd1101p-27',
-      icon: 'i-air',
-      rank: 34,
-      cat: 'climate',
-      brand: '한경희생활과학',
-      name: '한경희 자동습도조절 UV 가열살균 복합식 가습기 4L GF-HD1101P (27년형)',
-      short: '한경희 4L 복합식',
-      summary: '9만원대 복합식·자동습도조절',
-      price: 89900,
-      listPrice: 139900,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
-      specs: [
-        ['용량', '4L'],
-        ['방식', '복합식(가열+초음파)'],
-        ['살균', 'UV 가열살균'],
-        ['모델', 'GF-HD1101P (27년형)'],
-        ['리뷰', '111건 평점 5.0']
+      [
+        "살균",
+        "UV 가열살균"
       ],
-      reasons: '4L 복합식에 자동 습도조절·UV 가열살균을 담은 27년형입니다. 8만 9천원대로 침실 한 칸에 맞는 용량이고, 가열이 섞여 초음파 단독보다 세균·흰 가루 문제가 적습니다.',
-      checkpoints: ['복합식은 가열로 전기를 더 씁니다. 소비전력을 확인하세요.', '4L는 20~30㎡ 기준 하룻밤 분량입니다. 더 넓으면 물 보충이 잦습니다.', '물통 세척은 주 1회, 물은 3일에 한 번 갈아 주세요.', '자동 습도조절 센서의 목표 습도 범위(40~60%)를 확인하세요.'],
-      tags: ['한경희', '복합식가습기', '4L', 'UV살균', '27년형'],
-      pair: ['shinil-hyperair-27l-27', 'dyson-am10'],
-      image: 'images/products/hankyung-hd1101p-27.jpg',
-      affiliateUrl: 'https://link.coupang.com/a/jnSnWMY0PY',
-      searchQuery: '한경희 복합식 가습기 GF-HD1101P',
-      drawback: '복합식이라 전기요금이 초음파 단독보다 높고, 4L는 넓은 거실에는 부족합니다.',
-      notFor: '30평 이상 거실용, 전기요금을 최소화하려는 분',
-      season: 'winter',
-      affiliateType: 'partners',
-      imageReady: true
-    },
-    {
-      id: 'ptc-tower-heater-pro-27',
-      icon: 'i-heat',
-      rank: 35,
-      cat: 'heat',
-      brand: '브랜드 미표기(판매처 확인)',
-      name: '27년형 PTC 타워형 온풍기 PRO (저소음·초강력)',
-      short: 'PTC 타워 온풍기 PRO',
-      summary: '타워형 PTC 12만원대',
-      price: 128900,
-      listPrice: 149000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
-      specs: [
-        ['방식', 'PTC 세라믹'],
-        ['형태', '타워형'],
-        ['소음', '저소음 표기(확인 필요)'],
-        ['리뷰', '203건 평점 5.0'],
-        ['연식', '27년형']
+      [
+        "모델",
+        "GF-HD1101P (27년형)"
       ],
-      reasons: '타워형 PTC 온풍기 가운데 리뷰 203건에 평점 5.0이 붙은 모델입니다. 좁은 폭으로 세워 둘 수 있어 책상 옆·침대 옆처럼 발밑만 데우는 자리에 맞습니다.',
-      checkpoints: ['소비전력(보통 1,500~2,200W)을 확인하세요. 같은 회로에 다른 난방기를 꽂으면 차단기가 내려갑니다.', 'PTC는 바람으로 데우는 방식이라 방 전체를 데우지는 못합니다.', '제조사·A/S 주체를 상품 페이지에서 확인하세요. 브랜드 미표기 제품입니다.', '전원 코드 길이와 타이머·과열 차단 기능을 확인하세요.'],
-      tags: ['PTC온풍기', '타워형', '27년형', '난방기', '저소음'],
-      pair: ['hankyung-ia240fh-27', 'shinil-convection'],
-      image: 'images/products/ptc-tower-heater-pro-27.jpg',
-      affiliateUrl: 'https://link.coupang.com/a/jnSsLPuD4S',
-      searchQuery: '27년형 PTC 타워 온풍기 PRO',
-      drawback: '브랜드가 드러나지 않는 판매처 상품이라 A/S 주체가 불분명하고, PTC 특성상 방 전체 난방에는 한계가 있습니다.',
-      notFor: '거실 전체를 데우려는 분, A/S가 확실한 브랜드를 원하는 분',
-      season: 'winter',
-      affiliateType: 'partners',
-      imageReady: true
-    },
-    {
-      id: 'hankyung-ia240fh-27',
-      icon: 'i-heat',
-      rank: 36,
-      cat: 'heat',
-      brand: '한경희생활과학',
-      name: '한경희 27년형 AI 온도조절 PTC 온풍기 IA-240FH (슬림핏)',
-      short: '한경희 AI 온풍기',
-      summary: 'AI 온도조절 슬림 온풍기',
-      price: 117890,
-      listPrice: 159000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
-      specs: [
-        ['방식', 'PTC'],
-        ['기능', 'AI 온도조절·절전'],
-        ['모델', 'IA-240FH (27년형)'],
-        ['색상', '오브제 화이트'],
-        ['리뷰', '186건 평점 4.5']
+      [
+        "리뷰",
+        "111건 평점 5.0"
+      ]
+    ],
+    "reasons": "4L 복합식에 자동 습도조절·UV 가열살균을 담은 27년형입니다. 8만 9천원대로 침실 한 칸에 맞는 용량이고, 가열이 섞여 초음파 단독보다 세균·흰 가루 문제가 적습니다.",
+    "checkpoints": [
+      "복합식은 가열로 전기를 더 씁니다. 소비전력을 확인하세요.",
+      "4L는 20~30㎡ 기준 하룻밤 분량입니다. 더 넓으면 물 보충이 잦습니다.",
+      "물통 세척은 주 1회, 물은 3일에 한 번 갈아 주세요.",
+      "자동 습도조절 센서의 목표 습도 범위(40~60%)를 확인하세요."
+    ],
+    "tags": [
+      "한경희",
+      "복합식가습기",
+      "4L",
+      "UV살균",
+      "27년형"
+    ],
+    "pair": [
+      "shinil-hyperair-27l-27",
+      "dyson-am10"
+    ],
+    "image": "images/products/hankyung-hd1101p-27.jpg",
+    "affiliateUrl": "https://link.coupang.com/a/jnSnWMY0PY",
+    "searchQuery": "한경희 복합식 가습기 GF-HD1101P",
+    "drawback": "복합식이라 전기요금이 초음파 단독보다 높고, 4L는 넓은 거실에는 부족합니다.",
+    "notFor": "30평 이상 거실용, 전기요금을 최소화하려는 분",
+    "season": "winter",
+    "affiliateType": "partners",
+    "imageReady": true,
+    "fallback": "images/fallback/climate.svg"
+  },
+  {
+    "id": "shinil-heating-humidifier",
+    "aliases": [
+      "shinil-heating-humidifier"
+    ],
+    "slug": "shinil-suh-r3000fr",
+    "icon": "i-air",
+    "rank": 9,
+    "cat": "humid",
+    "brand": "신일",
+    "name": "신일 가열식 가습기 (SUH-R3000FR, 3L급 스팀)",
+    "short": "신일 가열식 R3000FR",
+    "summary": "7만원대 가열식, 위생부터 챙기는 첫 스팀",
+    "price": 71980,
+    "listPrice": 89000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "SUH-R3000FR"
       ],
-      reasons: '27년형 슬림 온풍기로 AI 온도조절과 절전 모드를 넣었습니다. 12만원 안쪽이라 방 하나를 보조 난방할 때 전기요금 부담을 줄이려는 분에게 맞습니다.',
-      checkpoints: ['AI 온도조절은 실내 온도를 감지해 출력을 조절하는 기능입니다. 방 문을 열어 두면 효과가 떨어집니다.', '소비전력과 코드 길이를 확인하세요.', '필터(먼지망) 청소 주기를 지켜야 풍량이 유지됩니다.', '리모컨 포함 여부와 타이머 단위를 확인하세요.'],
-      tags: ['한경희', '온풍기', 'AI온도조절', '27년형', 'PTC'],
-      pair: ['ptc-tower-heater-pro-27', 'unimax-krp2500fg'],
-      image: 'images/products/hankyung-ia240fh-27.jpg',
-      affiliateUrl: 'https://link.coupang.com/a/jnStrs9EWq',
-      searchQuery: '한경희 27년형 AI 온풍기 IA-240FH',
-      drawback: '문을 닫은 방 하나 기준 출력이라 거실+주방을 열어 두면 부족하고, 온도센서 위치에 따라 조절이 둔할 수 있습니다.',
-      notFor: '20평 이상 거실 난방, 석유·가스 난방을 대체하려는 분',
-      season: 'winter',
-      affiliateType: 'partners',
-      imageReady: true
-    },
-    {
-      id: 'unimax-krp2500fg',
-      icon: 'i-heat',
-      rank: 37,
-      cat: 'heat',
-      brand: '유니맥스',
-      name: '유니맥스 플레임 PTC 스탠드 온풍기 KRP-2500FG',
-      short: '유니맥스 KRP-2500FG',
-      summary: '5만원대 입문 온풍기',
-      price: 49900,
-      listPrice: 121900,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
-      specs: [
-        ['방식', 'PTC'],
-        ['모델', 'KRP-2500FG'],
-        ['형태', '스탠드형'],
-        ['색상', '블랙/골드'],
-        ['가격', '121,900원 → 49,900원']
+      [
+        "방식",
+        "가열식(스팀)"
       ],
-      reasons: '5만원 안쪽으로 내려온 스탠드형 PTC 온풍기입니다. 보조 난방을 한 계절만 써 보려는 분, 세컨드 난방기가 필요한 분에게 맞는 가격대입니다.',
-      checkpoints: ['리뷰가 없는 신규 상품입니다. 판매처·제조사 표기를 확인하세요.', '5만원대 제품은 온도조절이 단순(1~2단)한 경우가 많습니다.', '소비전력 2,000W 안팎이면 멀티탭보다 벽 콘센트에 직접 꽂으세요.', '과열 차단·전도 차단 센서가 있는지 확인하세요.'],
-      tags: ['유니맥스', '온풍기', 'PTC', '가성비', '보조난방'],
-      pair: ['hankyung-ia240fh-27', 'hanil-carbon-mat'],
-      image: 'images/products/unimax-krp2500fg.jpg',
-      affiliateUrl: 'https://link.coupang.com/a/jnSuwD2MXQ',
-      searchQuery: '유니맥스 플레임 PTC 온풍기',
-      drawback: '리뷰가 아직 없고, 저가형이라 온도조절 단수와 마감이 단순합니다.',
-      notFor: '세밀한 온도조절이 필요한 분, 리뷰가 쌓인 제품을 원하는 분',
-      season: 'winter',
-      affiliateType: 'partners',
-      imageReady: true
-    },
-    {
-      id: 'kiturami-kmf-27',
-      icon: 'i-heat',
-      rank: 38,
-      cat: 'heat',
-      brand: '귀뚜라미',
-      name: '27년형 귀뚜라미 카본매트 KMF 리모컨 AI 블루투스 (싱글 105×200)',
-      short: '귀뚜라미 카본매트 KMF',
-      summary: 'DC 탄소매트·AI 블루투스',
-      price: 320600,
-      listPrice: 497000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
-      specs: [
-        ['방식', 'DC 탄소(카본) 발열'],
-        ['조절', '리모컨·AI·블루투스'],
-        ['크기', '싱글 105×200cm'],
-        ['리뷰', '245건 평점 4.5'],
-        ['연식', '27년형']
+      [
+        "색상",
+        "백색"
       ],
-      reasons: '27년형 카본매트 상위 모델로 AI 온도조절과 블루투스 제어를 넣었습니다. 귀뚜라미라는 A/S 주체가 분명하고, DC 방식이라 전자파·온도 편차를 줄인 구성입니다.',
-      checkpoints: ['싱글 105×200은 침대 1인용 기준입니다. 퀸 침대에는 부족합니다.', '카본매트는 접어 보관하면 발열선이 꺾입니다. 말아서 보관하세요.', '전기요금은 소비전력과 사용 시간에 따라 다릅니다. 예열 후 저단 사용을 권합니다.', '매트 두께와 침대 위 사용 가능 여부를 확인하세요.'],
-      tags: ['귀뚜라미', '카본매트', 'AI', '27년형', '전기요'],
-      pair: ['hanil-carbon-mat', 'boguk-water-mat'],
-      image: 'images/products/kiturami-kmf-27.jpg',
-      affiliateUrl: 'https://link.coupang.com/a/jnSvFvBfLE',
-      searchQuery: '귀뚜라미 27년형 카본매트 KMF',
-      drawback: '32만원대로 일반 전기요보다 비싸고, 싱글 사이즈라 2인 침대에는 두 장이 필요합니다.',
-      notFor: '2인 침대 한 장으로 쓰려는 분, 10만원 이하 전기요를 찾는 분',
-      season: 'winter',
-      affiliateType: 'partners',
-      imageReady: true
-    },
-    {
-      id: 'samsung-dv21dg8200bv',
-      icon: 'i-dryer',
-      rank: 39,
-      cat: 'laundry',
-      brand: '삼성전자',
-      name: '삼성 AI 건조기 21kg DV21DG8200BV (블랙캐비어, 방문설치)',
-      short: '삼성 AI 건조기 21kg',
-      summary: '21kg 대용량 AI 건조기',
-      price: 992580,
-      listPrice: 1599000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
-      specs: [
-        ['용량', '21kg'],
-        ['모델', 'DV21DG8200BV'],
-        ['색상', '블랙캐비어'],
-        ['설치', '방문설치'],
-        ['리뷰', '3,163건 평점 5.0']
+      [
+        "브랜드",
+        "신일"
       ],
-      reasons: '21kg 대용량 AI 건조기입니다. 이불·패딩까지 한 번에 돌릴 수 있어 겨울철 빨래 적체를 줄이는 용도이고, 리뷰 3,163건으로 사용 후기가 가장 많은 축입니다. 정가 159만 9천원에서 60만원 할인된 상태입니다.',
-      checkpoints: ['설치 폭 70cm·깊이 90cm와 배수 호스 경로를 먼저 재세요.', '21kg는 4~5인 가구 기준입니다. 1~2인이면 10kg대로 충분합니다.', '히트펌프 방식 소비전력과 건조 시간을 확인하세요.', '건조기 필터 2개(응축·먼지) 청소 주기를 함께 확인하세요.'],
-      tags: ['삼성', 'AI건조기', '21kg', '히트펌프', '방문설치'],
-      pair: ['lg-rd20gng-objet', 'samsung-dryer-10kg'],
-      image: 'images/products/samsung-dv21dg8200bv.jpg',
-      affiliateUrl: 'https://link.coupang.com/a/jnSyrU5N3A',
-      searchQuery: '삼성 AI 건조기 21kg DV21DG8200BV',
-      drawback: '21kg는 본체 폭·깊이가 커서 세탁실 문 폭과 통과 치수를 먼저 확인해야 하고, 1~2인 가구에는 과합니다.',
-      notFor: '원룸·1~2인 가구, 설치 공간이 60cm 이하인 집',
-      season: 'winter',
-      affiliateType: 'partners',
-      imageReady: true
-    },
-    {
-      id: 'lg-rd20gng-objet',
-      icon: 'i-dryer',
-      rank: 40,
-      cat: 'laundry',
-      brand: 'LG전자',
-      name: 'LG 트롬 오브제컬렉션 건조기 20kg RD20GNG (네이처그린, 방문설치)',
-      short: 'LG 트롬 오브제 20kg',
-      summary: '20kg 프리미엄 건조기',
-      price: 1312740,
-      listPrice: 1890000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
-      specs: [
-        ['용량', '20kg'],
-        ['모델', 'RD20GNG'],
-        ['색상', '네이처그린'],
-        ['설치', '방문설치'],
-        ['리뷰', '2,835건 평점 5.0']
+      [
+        "전원",
+        "220V"
       ],
-      reasons: 'LG 트롬 20kg 건조기입니다. 배수 펌프와 필터 구조가 안정적이고 A/S망이 넓어, 대용량 건조기를 오래 쓰려는 분에게 맞습니다. 189만원 정가에서 57만원 할인된 가격입니다.',
-      checkpoints: ['배수 방식(직수 연결/물통)과 설치 환경을 확인하세요.', '20kg와 21kg는 실사용 차이가 크지 않습니다. 가격·색상으로 비교하세요.', '필터 청소 주기를 지키지 않으면 건조 시간이 길어집니다.', '오브제 색상이 주방 가전과 맞는지 실물 색을 확인하세요.'],
-      tags: ['LG', '트롬', '오브제', '건조기', '20kg'],
-      pair: ['samsung-dv21dg8200bv', 'lg-dryer-10kg'],
-      image: 'images/products/lg-rd20gng-objet.jpg',
-      affiliateUrl: 'https://link.coupang.com/a/jnSzkCoT92',
-      searchQuery: 'LG 트롬 오브제 건조기 20kg RD20GNG',
-      drawback: '131만원대로 삼성 21kg보다 30만원 비싸고, 오브제 색상은 주방·세탁실 인테리어와 맞춰야 합니다.',
-      notFor: '100만원 이하 예산, 색상 선택이 자유롭지 않은 임대 주택',
-      season: 'winter',
-      affiliateType: 'partners',
-      imageReady: true
-    },
-    {
-      id: 'winix-hs4e400',
-      icon: 'i-dryer',
-      rank: 41,
-      cat: 'laundry',
-      brand: '위닉스',
-      name: '위닉스 인버터 컴팩트건조기 4kg HS4E400-OYK (스페이스그레이)',
-      short: '위닉스 컴팩트 4kg',
-      summary: '30만원대 소형 건조기',
-      price: 309000,
-      listPrice: 399000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
-      specs: [
-        ['용량', '4kg'],
-        ['모델', 'HS4E400-OYK'],
-        ['방식', '인버터 히트펌프(표기 확인)'],
-        ['설치', '고객직접설치'],
-        ['리뷰', '459건 평점 5.0']
+      [
+        "관리",
+        "물통·석회 세척"
+      ]
+    ],
+    "reasons": "가열식은 비싸다는 인식을 깨는 7만원대 모델입니다. 물을 끓여 보내니 흰 가루와 세균 걱정이 적고, 아이방·신생아 방처럼 위생이 먼저인 곳에 맞습니다. 본체가 단순해 물통 세척도 오래 걸리지 않습니다.",
+    "checkpoints": [
+      "저가형은 물통 용량이 2~3L입니다. 밤새 쓰려면 취침 전 물을 채우세요.",
+      "자동 습도 조절이 없으면 습도계를 따로 두고 50%를 넘기면 끄세요.",
+      "증기가 뜨거우니 침대 머리맡보다 1m 이상 떨어뜨려 두세요.",
+      "석회가 끼면 끓는 소리가 커집니다. 월 1회 식초·구연산 세척을 하세요."
+    ],
+    "tags": [
+      "가열식",
+      "가성비",
+      "신일",
+      "아이방",
+      "스팀"
+    ],
+    "pair": [
+      "lg-hydrotower-26",
+      "dyson-am10"
+    ],
+    "image": "images/products/shinil-heating-humidifier.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/climate.svg",
+    "affiliateUrl": "https://link.coupang.com/a/js9SZ9qeA0",
+    "affiliateType": "partners",
+    "searchQuery": "신일 가열식 가습기 SUH-R3000FR",
+    "season": "winter",
+    "drawback": "물통이 작아 밤새 쓰면 물이 모자라고, 자동 습도 조절 같은 편의 기능은 없습니다.",
+    "notFor": "거실처럼 넓은 공간, 자동 습도 조절이 필요한 분"
+  },
+  {
+    "id": "lezen-duwell-signature",
+    "aliases": [
+      "lezen-duwell-signature"
+    ],
+    "slug": "lezen-lzhd-d150",
+    "icon": "i-air",
+    "rank": 10,
+    "cat": "humid",
+    "brand": "르젠",
+    "name": "르젠 듀웰 시그니처 가열식 가습기 1.5L (LZHD-D150)",
+    "short": "르젠 듀웰 1.5L",
+    "summary": "3만원대 가열식, 책상·원룸 한 칸용",
+    "price": 29800,
+    "listPrice": 89800,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "LZHD-D150"
       ],
-      reasons: '4kg 소형 건조기입니다. 1~2인 가구나 아기 옷·속옷만 따로 말리려는 용도에 맞고, 30만원대라 대용량 건조기 부담 없이 시작할 수 있습니다.',
-      checkpoints: ['4kg는 셔츠 5~6장 분량입니다. 이불·패딩은 들어가지 않습니다.', '고객직접설치 상품입니다. 배송 후 혼자 설치할 수 있는지 확인하세요.', '히트펌프 방식인지 히터 방식인지 소비전력을 확인하세요.', '배기 방식(콘덴서/히터)과 실내 습도 영향을 확인하세요.'],
-      tags: ['위닉스', '컴팩트건조기', '4kg', '소형', '1인가구'],
-      pair: ['minix-mnmd200g', 'hail-mini-dryer'],
-      image: 'images/products/winix-hs4e400.jpg',
-      affiliateUrl: 'https://link.coupang.com/a/jnSAkgtIAK',
-      searchQuery: '위닉스 인버터 컴팩트건조기 4kg',
-      drawback: '4kg라 이불·패딩은 불가능하고, 고객직접설치라 배송 후 설치를 직접 해야 합니다.',
-      notFor: '4인 이상 가구, 이불·패딩 건조가 필요한 집',
-      season: 'winter',
-      affiliateType: 'partners',
-      imageReady: true
-    },
-    {
-      id: 'minix-mnmd200g',
-      icon: 'i-dryer',
-      rank: 42,
-      cat: 'laundry',
-      brand: '미닉스',
-      name: '미닉스 더 에어드라이 미니건조기 5kg MNMD-200G (그레이지)',
-      short: '미닉스 미니건조기 5kg',
-      summary: '5kg 미니건조기 32만원대',
-      price: 325000,
-      listPrice: 499000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
-      specs: [
-        ['용량', '5kg'],
-        ['모델', 'MNMD-200G'],
-        ['색상', '그레이지'],
-        ['설치', '고객직접설치'],
-        ['리뷰', '180건 평점 5.0']
+      [
+        "방식",
+        "가열식"
       ],
-      reasons: '2026년에 나온 5kg 미니건조기입니다. 위닉스 4kg보다 1kg 넉넉하고 높이가 낮아 세탁기 위나 좁은 틈에 두기 좋습니다. 49만 9천원 정가에서 17만원 할인된 상태입니다.',
-      checkpoints: ['높이·폭 실측 후 배치하세요. 5kg라도 깊이가 60cm 안팎입니다.', '고객직접설치 상품입니다.', '건조 시간은 2시간 안팎입니다. 전기요금을 월 단위로 계산하세요.', '문 열림 방향과 앞 공간(문 반경)을 실측하세요.'],
-      tags: ['미닉스', '미니건조기', '5kg', '2026', '1인가구'],
-      pair: ['winix-hs4e400', 'hail-mini-dryer'],
-      image: 'images/products/minix-mnmd200g.jpg',
-      affiliateUrl: 'https://link.coupang.com/a/jnSBlopb2G',
-      searchQuery: '미닉스 더 에어드라이 미니건조기 5kg',
-      drawback: '5kg라 이불은 어렵고, 건조 시간이 2시간 안팎이라 대기 시간이 필요합니다.',
-      notFor: '이불·패딩 건조, 4인 이상 가구',
-      season: 'winter',
-      affiliateType: 'partners',
-      imageReady: true
-    },
-    {
-      id: 'dreame-l10s-ultra-g-2026',
-      icon: 'i-robot',
-      rank: 43,
-      cat: 'clean',
-      brand: '드리미',
-      name: '드리미 2026년형 스마트 물걸레 올인원 로봇청소기 L10s Ultra G (10000pa)',
-      short: '드리미 L10s Ultra G',
-      summary: '올인원 로봇청소기 60만원대',
-      price: 609000,
-      listPrice: 1110000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
-      specs: [
-        ['흡입', '10,000Pa'],
-        ['모델', 'L10s Ultra G (2026년형)'],
-        ['구성', '올인원 도크'],
-        ['색상', '화이트']
+      [
+        "물통",
+        "1.5L"
       ],
-      reasons: '2026년형 올인원 로봇청소기입니다. 10,000Pa 흡입과 물걸레 세척·건조 도크를 갖추고 111만원 정가에서 60만원으로 내려왔습니다. 올인원을 60만원대로 시작하는 진입점입니다.',
-      checkpoints: ['도크 급배수 연결 가능 여부(호스/물통형)를 확인하세요.', '10,000Pa는 최대 흡입력 기준입니다. 실사용은 소음 때문에 낮은 단을 씁니다.', '소모품(브러시·필터·물걸레) 연 비용을 확인하세요.', '앱 지원 언어와 국내 A/S 창구를 확인하세요.'],
-      tags: ['드리미', '로봇청소기', '올인원', '2026년형', '물걸레'],
-      pair: ['narwal-flow2-roller', 'dyson-r2-neuroby'],
-      image: 'images/products/dreame-l10s-ultra-g-2026.jpg',
-      affiliateUrl: 'https://link.coupang.com/a/jnSD30fPum',
-      searchQuery: '드리미 2026 L10s Ultra G',
-      drawback: '리뷰가 아직 없는 신규 등록 상품이고, 올인원 도크는 폭 45cm·높이 60cm 자리를 차지합니다.',
-      notFor: '도크 놓을 자리가 없는 원룸, 리뷰가 쌓인 제품을 원하는 분',
-      season: 'winter',
-      affiliateType: 'partners',
-      imageReady: true
-    },
-    {
-      id: 'everybot-trispin-pro-ts800',
-      icon: 'i-robot',
-      rank: 44,
-      cat: 'clean',
-      brand: '에브리봇',
-      name: '에브리봇 쓰리스핀 PRO 물걸레 로봇청소기 TS800',
-      short: '에브리봇 쓰리스핀 PRO',
-      summary: '국산 물걸레 로봇 60만원',
-      price: 599000,
-      listPrice: 699000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
-      specs: [
-        ['방식', '물걸레 전용(회전)'],
-        ['모델', 'TS800'],
-        ['색상', '화이트'],
-        ['리뷰', '16건 평점 5.0']
+      [
+        "색상",
+        "바크그레이"
       ],
-      reasons: '국산(에브리봇) 물걸레 전용 로봇청소기 PRO 모델입니다. 회전 걸레판으로 바닥을 닦는 방식이라 마루·타일 청소에 맞고, A/S를 국내에서 받을 수 있습니다.',
-      checkpoints: ['물걸레 전용이라 카펫·먼지는 별도 진공청소기가 필요합니다.', '물통 용량과 걸레 세척 방식(자동/수동)을 확인하세요.', '리뷰가 16건으로 적습니다. 초기 불량 대응 정책을 확인하세요.', '물통 분리·세척이 쉬운 구조인지 확인하세요.'],
-      tags: ['에브리봇', '쓰리스핀', '물걸레로봇', '국산', 'TS800'],
-      pair: ['dreame-l10s-ultra-g-2026', 'samsung-jetbot-ai'],
-      image: 'images/products/everybot-trispin-pro-ts800.jpg',
-      affiliateUrl: 'https://link.coupang.com/a/jnSEU94kLs',
-      searchQuery: '에브리봇 쓰리스핀 PRO TS800',
-      drawback: '물걸레 전용이라 진공 청소를 따로 해야 하고, 리뷰가 적어 장기 내구성 데이터가 부족합니다.',
-      notFor: '카펫이 많은 집, 진공+물걸레를 한 대로 끝내려는 분',
-      season: 'winter',
-      affiliateType: 'partners',
-      imageReady: true
-    },
-    {
-      id: 'narwal-flow2-roller',
-      icon: 'i-robot',
-      rank: 45,
-      cat: 'clean',
-      brand: '나르왈',
-      name: '나르왈 플로우 2 롤러블 2세대 와이드 물걸레 로봇청소기 YJCC036',
-      short: '나르왈 플로우 2',
-      summary: '롤러형 물걸레 프리미엄',
-      price: 1890000,
-      listPrice: 1890000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
-      specs: [
-        ['방식', '롤러형 물걸레'],
-        ['세대', '플로우 2 (2세대)'],
-        ['모델', 'YJCC036'],
-        ['리뷰', '14건 평점 5.0']
+      [
+        "특징",
+        "간편 세척·저소음"
       ],
-      reasons: '롤러형 물걸레를 쓰는 나르왈 2세대 모델입니다. 회전 걸레판이 아니라 롤러로 닦아 물자국이 적고, 도크에서 롤러를 씻습니다. 189만원으로 이 사이트 로봇청소기 중 가장 비싼 축입니다.',
-      checkpoints: ['가격이 189만원으로, 동급 기능의 다른 브랜드와 40만~60만원 차이가 납니다.', '도크 크기(급배수·전원)와 설치 위치를 먼저 정하세요.', '리뷰가 14건으로 적어 장기 사용 후기가 부족합니다.', '롤러 교체 주기와 소모품 가격을 확인하세요.'],
-      tags: ['나르왈', '플로우2', '롤러물걸레', '프리미엄', '로봇청소기'],
-      pair: ['dyson-r2-neuroby', 'dreame-l10s-ultra-g-2026'],
-      image: 'images/products/narwal-flow2-roller.jpg',
-      affiliateUrl: 'https://link.coupang.com/a/jnSFW9caE8',
-      searchQuery: '나르왈 플로우 2 롤러블',
-      drawback: '189만원은 같은 기능의 타 브랜드보다 40만~60만원 비싸고, 리뷰가 적어 판단 근거가 부족합니다.',
-      notFor: '100만원 이하 로봇청소기를 찾는 분, 리뷰가 많은 제품을 원하는 분',
-      season: 'winter',
-      affiliateType: 'partners',
-      imageReady: true
-    },
-    {
-      id: 'dyson-r2-neuroby',
-      icon: 'i-robot',
-      rank: 46,
-      cat: 'clean',
-      brand: '다이슨',
-      name: '다이슨 r2 뉴로비 워시 앤 드라이 로봇청소기 (664877-01)',
-      short: '다이슨 r2 뉴로비',
-      summary: '다이슨 로봇 100만원대',
-      price: 1018500,
-      listPrice: 1369000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
-      specs: [
-        ['모델', '664877-01'],
-        ['기능', '물걸레 워시 앤 드라이'],
-        ['브랜드', '다이슨'],
-        ['리뷰', '41건 평점 5.0']
+      [
+        "관리",
+        "물통 분리 세척"
+      ]
+    ],
+    "reasons": "1.5L 소형 가열식이라 책상·원룸·서재 한 칸에 맞습니다. 3만원대라 방마다 하나씩 두거나, 아이방에 첫 가습기로 들이기 부담이 없습니다. 물통이 통째로 빠져 세척이 간단합니다.",
+    "checkpoints": [
+      "1.5L는 4~6시간이면 비웁니다. 밤새 쓰기엔 부족합니다.",
+      "책상 위에 두면 증기가 모니터·노트북 쪽으로 가지 않게 방향을 돌리세요.",
+      "소형이라 가습량이 적습니다. 10㎡ 안쪽 방 기준으로 보세요.",
+      "물은 매일 갈고, 주 1회 물통을 식초물로 헹구세요."
+    ],
+    "tags": [
+      "가열식",
+      "소형",
+      "르젠",
+      "원룸",
+      "책상"
+    ],
+    "pair": [
+      "lg-hydrotower-26",
+      "dyson-am10"
+    ],
+    "image": "images/products/lezen-duwell-signature.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/climate.svg",
+    "affiliateUrl": "https://link.coupang.com/a/js9VQW9WDI",
+    "affiliateType": "partners",
+    "searchQuery": "르젠 듀웰 시그니처 가열식 가습기 LZHD-D150",
+    "season": "winter",
+    "drawback": "1.5L라 하루 두세 번 물을 채워야 하고, 가습량이 좁은 방에 맞춰져 있습니다.",
+    "notFor": "거실·침실처럼 넓은 방, 밤새 무인 운전이 필요한 분"
+  },
+  {
+    "id": "kiturami-kmf-27",
+    "icon": "i-heat",
+    "rank": 11,
+    "cat": "mat",
+    "brand": "귀뚜라미",
+    "name": "27년형 귀뚜라미 카본매트 KMF 리모컨 AI 블루투스 (싱글 105×200)",
+    "short": "귀뚜라미 카본매트 KMF",
+    "summary": "DC 탄소매트·AI 블루투스",
+    "price": 323840,
+    "listPrice": 497000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "방식",
+        "DC 탄소(카본) 발열"
       ],
-      reasons: '다이슨 r2 뉴로비 워시 앤 드라이입니다. 다이슨 A/S망과 부품 수급이 안정적이고, 136만 9천원 정가에서 35만원 할인된 가격입니다. 브랜드 A/S를 중시하는 분에게 맞습니다.',
-      checkpoints: ['다이슨 로봇은 소모품 가격이 높은 편입니다. 브러시·필터 가격을 확인하세요.', '도크 급배수 연결 조건과 설치 공간을 확인하세요.', '국내 정품(다이슨코리아)인지 확인하세요.', '다이슨 앱 연동과 국내 A/S 등록 방식을 확인하세요.'],
-      tags: ['다이슨', '뉴로비', '로봇청소기', '물걸레', '프리미엄'],
-      pair: ['narwal-flow2-roller', 'dyson-v15'],
-      image: 'images/products/dyson-r2-neuroby.jpg',
-      affiliateUrl: 'https://link.coupang.com/a/jnSG4ew9sG',
-      searchQuery: '다이슨 r2 뉴로비 워시 앤 드라이',
-      drawback: '소모품·수리비가 타 브랜드보다 비싸고, 100만원대라 가성비 로봇(50만원대)과 기능 차이를 따져야 합니다.',
-      notFor: '소모품비를 낮추려는 분, 50만원대 가성비 로봇을 찾는 분',
-      season: 'winter',
-      affiliateType: 'partners',
-      imageReady: true
-    },
-    {
-      id: 'cuckoo-crp-lhtr1010f',
-      icon: 'i-dish',
-      rank: 47,
-      cat: 'kitchen',
-      brand: '쿠쿠',
-      name: '쿠쿠 트윈프레셔 마스터셰프 IH 전기압력밥솥 10인용 (CRP-LHTR1010FGBM, 그레이스 브라운)',
-      short: '쿠쿠 트윈프레셔 10인용',
-      summary: '김장·손님상에 맞는 10인용 IH 압력밥솥',
-      price: 359400,
-      listPrice: null,
-      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
-      checkedAt: '2026-12-13',
-      specs: [
-        ['용량', '10인용'],
-        ['가열', 'IH (전기압력)'],
-        ['모델', 'CRP-LHTR1010FGBM'],
-        ['크기', '425 × 301 × 289 mm'],
-        ['무게', '8.7kg'],
-        ['소비전력', '1455W'],
-        ['음성안내', '지원']
+      [
+        "조절",
+        "리모컨·AI·블루투스"
       ],
-      reasons: '겨울에는 김장·손님상처럼 한 번에 많은 밥을 해야 하는 날이 늘어납니다. 10인용 IH 압력 방식이라 성인 8~10인분을 한 번에 잡고, 8.7kg·1455W로 4~5인 가구 주방에 무리 없는 크기입니다. 2026-12-13 쿠팡 판매가 359,400원이고, 같은 날 기준 와우 쿠폰 적용가 340,400원이 표시됩니다.',
-      checkpoints: [
-        '10인용은 1~2인 가구에는 큽니다. 하루 2끼 이상 밥을 하고 냉동 보관을 하는 집에 맞습니다.',
-        'IH 방식은 인덕션용이 아니라 밥솥 내부 가열 방식 이름입니다. 전원은 220V 일반 콘센트를 씁니다.',
-        '쿠폰·와우 할인가는 가입 조건이 붙습니다. 결제 화면의 최종 금액을 확인하세요.',
-        '425 × 301 × 289 mm는 밥솥 본체 기준입니다. 뚜껑을 열 여유(위쪽 30cm 안팎)를 두고 자리를 재세요.'
+      [
+        "크기",
+        "싱글 105×200cm"
       ],
-      tags: ['쿠쿠', '전기밥솥', '10인용', 'IH압력', '김장'],
-      pair: ['cuckoo-cdw-bs1410uwe', 'minix-mndw110g'],
-      image: 'images/products/cuckoo-crp-lhtr1010f.jpg',
-      affiliateUrl: 'https://link.coupang.com/a/jrjK1tvDrg',
-      searchQuery: '쿠쿠 트윈프레셔 마스터셰프 IH 전기압력밥솥 10인용 CRP-LHTR1010FGBM',
-      drawback: '10인용이라 1~2인 가구에는 크고, 8.7kg은 매일 싱크대 위아래로 옮기기 부담스러운 무게입니다.',
-      notFor: '1~2인 가구, 밥을 하루 한 번만 하는 집',
-      season: 'winter',
-      affiliateType: 'partners',
-      imageReady: true
-    },    {
-      id: 'lg-due4bgl1e',
-      icon: 'i-dish',
-      rank: 48,
-      cat: 'kitchen',
-      brand: 'LG전자',
-      name: 'LG 디오스 AI 식기세척기 DUE4BGL1E (네이처 베이지, 방문설치)',
-      short: 'LG 디오스 AI DUE4BGL1E',
-      summary: '오브제 프리미엄 식기세척기',
-      price: 999000,
-      listPrice: 999000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
-      specs: [
-        ['모델', 'DUE4BGL1E'],
-        ['색상', '네이처 베이지'],
-        ['설치', '방문설치'],
-        ['브랜드', 'LG전자 디오스']
+      [
+        "리뷰",
+        "245건 평점 4.5"
       ],
-      reasons: 'LG 디오스 AI 라인의 오브제 색상 모델입니다. 주방 인테리어와 색을 맞추려는 분에게 맞고, 트롬·디오스 A/S망을 그대로 씁니다. 정가와 같은 99만 9천원에 올라와 있습니다.',
-      checkpoints: ['용량(12·14인용)과 설치 형태(빌트인/프리스탠딩)를 상품 페이지에서 확인하세요.', '오브제 색상은 주방 마감과 조명에 따라 다르게 보입니다.', '할인 없이 정가 판매 중입니다. 다른 판매처 가격과 비교하세요.', '설치 형태(빌트인/프리스탠딩)와 인용수를 다시 확인하세요.'],
-      tags: ['LG', '디오스', 'AI식기세척기', '오브제', '방문설치'],
-      pair: ['cuckoo-crp-lhtr1010f', 'lg-dishwasher'],
-      image: 'images/products/lg-due4bgl1e.jpg',
-      affiliateUrl: 'https://link.coupang.com/a/jnSLe9qotE',
-      searchQuery: 'LG 디오스 AI 식기세척기 DUE4BGL1E',
-      drawback: '정가(99만 9천원) 그대로 판매 중이라 할인 폭이 없고, 오브제 색상은 실물 확인이 어렵습니다.',
-      notFor: '가격 할인을 기다리는 분, 흰색·스테인리스로 통일하려는 분',
-      season: 'winter',
-      affiliateType: 'partners',
-      imageReady: true
-    },
-    {
-      id: 'cuckoo-cdw-bs1410uwe',
-      icon: 'i-dish',
-      rank: 49,
-      cat: 'kitchen',
-      brand: '쿠쿠',
-      name: '쿠쿠 스팀샷 프리스탠딩 식기세척기 14인용 CDW-BS1410UWE (방문설치)',
-      short: '쿠쿠 스팀샷 14인용',
-      summary: '프리스탠딩 14인용 57만원',
-      price: 569050,
-      listPrice: 599000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
-      specs: [
-        ['용량', '14인용'],
-        ['형태', '프리스탠딩'],
-        ['모델', 'CDW-BS1410UWE'],
-        ['설치', '방문설치'],
-        ['리뷰', '110건 평점 4.5']
+      [
+        "연식",
+        "27년형"
+      ]
+    ],
+    "reasons": "27년형 카본매트 상위 모델로 AI 온도조절과 블루투스 제어를 넣었습니다. 귀뚜라미라는 A/S 주체가 분명하고, DC 방식이라 전자파·온도 편차를 줄인 구성입니다.",
+    "checkpoints": [
+      "싱글 105×200은 침대 1인용 기준입니다. 퀸 침대에는 부족합니다.",
+      "카본매트는 접어 보관하면 발열선이 꺾입니다. 말아서 보관하세요.",
+      "전기요금은 소비전력과 사용 시간에 따라 다릅니다. 예열 후 저단 사용을 권합니다.",
+      "매트 두께와 침대 위 사용 가능 여부를 확인하세요."
+    ],
+    "tags": [
+      "귀뚜라미",
+      "카본매트",
+      "AI",
+      "27년형",
+      "전기요"
+    ],
+    "pair": [
+      "hanil-carbon-mat",
+      "boguk-water-mat"
+    ],
+    "image": "images/products/kiturami-kmf-27.jpg",
+    "affiliateUrl": "https://link.coupang.com/a/jnSvFvBfLE",
+    "searchQuery": "귀뚜라미 27년형 카본매트 KMF",
+    "drawback": "32만원대로 일반 전기요보다 비싸고, 싱글 사이즈라 2인 침대에는 두 장이 필요합니다.",
+    "notFor": "2인 침대 한 장으로 쓰려는 분, 10만원 이하 전기요를 찾는 분",
+    "season": "winter",
+    "affiliateType": "partners",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg"
+  },
+  {
+    "id": "navien-sleep-dc-carbon-mat",
+    "aliases": [
+      "navien-sleep-dc-carbon-mat"
+    ],
+    "slug": "navien-eme510-sp",
+    "icon": "i-heat",
+    "rank": 12,
+    "cat": "mat",
+    "brand": "경동나비엔",
+    "name": "나비엔 숙면 DC 카본매트 (EME510-SP, 싱글 950×1800)",
+    "short": "나비엔 숙면 DC 카본",
+    "summary": "DC 전원에 3단 조절, 보일러 회사의 매트",
+    "price": 221000,
+    "listPrice": 393000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "EME510-SP"
       ],
-      reasons: '14인용 프리스탠딩 식기세척기입니다. 빌트인 공사 없이 세워 두는 방식이라 임대 주택·원룸에서도 설치가 쉽고, 59만 9천원 정가에서 5% 할인된 가격입니다.',
-      checkpoints: ['프리스탠딩은 상판 위 공간을 차지합니다. 폭·높이를 실측하세요.', '급수는 직수 연결 또는 물통형인지 확인하세요.', '급배수 호스 길이와 배수 높이(최소 40cm)를 확인하세요.', '상판 위 배치 시 상부장과의 간격을 확인하세요.'],
-      tags: ['쿠쿠', '스팀샷', '식기세척기', '14인용', '프리스탠딩'],
-      pair: ['minix-mndw110g', 'samsung-dishwasher'],
-      image: 'images/products/cuckoo-cdw-bs1410uwe.jpg',
-      affiliateUrl: 'https://link.coupang.com/a/jnSMhfEcCW',
-      searchQuery: '쿠쿠 스팀샷 프리스탠딩 14인용',
-      drawback: '프리스탠딩이라 주방 동선을 차지하고, 14인용은 2인 가구에는 과합니다.',
-      notFor: '주방이 좁은 원룸, 1~2인 가구',
-      season: 'winter',
-      affiliateType: 'partners',
-      imageReady: true
-    },
-    {
-      id: 'minix-mndw110g',
-      icon: 'i-dish',
-      rank: 50,
-      cat: 'kitchen',
-      brand: '미닉스',
-      name: '미닉스 미니 식기세척기 PRO 3인용 MNDW-110G (그레이지)',
-      short: '미닉스 미니 식기세척기 PRO',
-      summary: '3인용 31만원대',
-      price: 318000,
-      listPrice: 619000,
-      priceSource: '쿠팡 판매가 · 2026-12-11 확인',
-      checkedAt: '2026-12-11',
-      specs: [
-        ['용량', '3인용'],
-        ['모델', 'MNDW-110G'],
-        ['색상', '그레이지'],
-        ['설치', '고객직접설치'],
-        ['리뷰', '1,218건 평점 4.5']
+      [
+        "방식",
+        "DC 탄소(카본) 면상발열"
       ],
-      reasons: '3인용 미니 식기세척기 PRO입니다. 61만 9천원 정가에서 31만 8천원으로 내려왔고, 설치 공사 없이 상판에 올려 쓰는 방식이라 원룸·오피스텔에서도 쓸 수 있습니다. 리뷰 1,218건으로 후기가 많은 편입니다.',
-      checkpoints: ['3인용은 냄비·프라이팬이 잘 안 들어갑니다. 내부 치수를 확인하세요.', '급수는 물통형인지 직수 연결인지 확인하세요.', '고객직접설치 상품입니다. 무게(20kg 안팎)를 확인하세요.', '내부 바구니 구성과 냄비 수납 가능 여부를 확인하세요.'],
-      tags: ['미닉스', '미니식기세척기', '3인용', '원룸', '가성비'],
-      pair: ['cuckoo-cdw-bs1410uwe', 'lg-dishwasher'],
-      image: 'images/products/minix-mndw110g.jpg',
-      affiliateUrl: 'https://link.coupang.com/a/jnSNafQ3j2',
-      searchQuery: '미닉스 미니 식기세척기 PRO 3인용',
-      drawback: '3인용이라 냄비·프라이팬은 잘 들어가지 않고, 물통형이면 물을 직접 채워야 합니다.',
-      notFor: '4인 이상 가구, 냄비까지 한 번에 씻으려는 분',
-      season: 'winter',
-      affiliateType: 'partners',
-      imageReady: true
-    }
-  ];
+      [
+        "크기",
+        "950×1800mm(싱글)"
+      ],
+      [
+        "온도",
+        "3단 조절"
+      ],
+      [
+        "전원",
+        "DC(어댑터)"
+      ],
+      [
+        "세탁",
+        "컨트롤러 분리 세탁"
+      ]
+    ],
+    "reasons": "보일러로 유명한 나비엔이 만든 매트라 온도 편차와 안전 설계를 믿고 고르는 쪽이 많습니다. DC 전원이라 전자파·미세전류가 적고, 3단 조절로 잠들 때와 새벽 온도를 나눌 수 있습니다. 22만원대라 10년 넘게 쓰는 계산으로 보면 1년에 2만원꼴입니다.",
+    "checkpoints": [
+      "싱글 950mm는 성인 한 명 기준입니다. 둘이 쓰려면 더블(1400mm)로 가세요.",
+      "DC 어댑터가 있는 모델이라 접지 콘센트와 전용 멀티탭을 쓰세요.",
+      "접어 보관하면 열선이 상합니다. 말아서 보관하세요.",
+      "세탁은 컨트롤러·어댑터를 분리한 단독 세탁만 가능합니다."
+    ],
+    "tags": [
+      "카본매트",
+      "DC",
+      "나비엔",
+      "싱글",
+      "침실"
+    ],
+    "pair": [
+      "kiturami-kmf-27",
+      "boguk-water-mat"
+    ],
+    "image": "images/products/navien-sleep-dc-carbon-mat.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg",
+    "affiliateUrl": "https://link.coupang.com/a/js9FZk5RgO",
+    "affiliateType": "partners",
+    "searchQuery": "나비엔 숙면 DC 카본매트 EME510-SP",
+    "season": "winter",
+    "drawback": "싱글 사이즈라 두 사람이 쓰기엔 좁고, 전용 어댑터가 있어 보관이 조금 번거롭습니다.",
+    "notFor": "부부가 함께 쓰려는 분, 10만원 아래 매트를 찾는 분"
+  },
+  {
+    "id": "boguk-water-mat",
+    "aliases": [
+      "boguk-water-mat"
+    ],
+    "slug": "foremong-water-mat",
+    "icon": "i-heat",
+    "rank": 13,
+    "cat": "mat",
+    "brand": "포레몽",
+    "name": "포레몽 프리미엄 온수매트 (퀸 1500×1900, 분리난방)",
+    "short": "포레몽 온수매트 퀸",
+    "summary": "물로 데우는 매트, 건조함이 없다",
+    "price": 349000,
+    "listPrice": 582000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "프리미엄 퀸 분리난방"
+      ],
+      [
+        "방식",
+        "온수 순환"
+      ],
+      [
+        "크기",
+        "1500×1900mm (퀸)"
+      ],
+      [
+        "난방",
+        "좌우 분리난방"
+      ],
+      [
+        "설치",
+        "침대·바닥 겸용"
+      ],
+      [
+        "관리",
+        "물 3개월마다 교체"
+      ]
+    ],
+    "reasons": "전기매트의 건조함이 신경 쓰이는 사람에게 온수매트가 답입니다. 보일러로 물을 데워 순환시켜 습도가 떨어지지 않고, 열이 고르게 퍼집니다. 퀸 사이즈에 분리난방이라 두 사람이 각자 온도를 맞출 수 있습니다.",
+    "checkpoints": [
+      "물을 채우고 공기를 빼는 초기 작업이 필요합니다. 설명서 순서를 지키세요.",
+      "호스와 보일러 소음이 약간 있습니다. 머리맡이 아니라 발치에 두세요.",
+      "물을 3개월마다 갈고, 시즌이 끝나면 완전히 비워 보관하세요.",
+      "침대 위에 올릴지 바닥에 깔지 먼저 정하세요. 두께와 매트리스 재질에 따라 체감이 다릅니다."
+    ],
+    "tags": [
+      "온수매트",
+      "퀸",
+      "분리난방",
+      "부부",
+      "겨울"
+    ],
+    "pair": [
+      "hanil-carbon-mat",
+      "shinil-convection"
+    ],
+    "image": "images/products/boguk-water-mat.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg",
+    "affiliateUrl": "https://link.coupang.com/a/jmu5laxXmS",
+    "affiliateType": "partners",
+    "searchQuery": "포레몽 프리미엄 온수매트 퀸",
+    "season": "winter",
+    "drawback": "물을 채우고 공기를 빼는 초기 작업이 필요하고, 호스·보일러 소음이 약간 있습니다.",
+    "notFor": "설치·관리를 최소화하려는 분, 머리맡에 두려는 분"
+  },
+  {
+    "id": "ilwon-supsokae-water-mat",
+    "aliases": [
+      "ilwon-supsokae-water-mat"
+    ],
+    "slug": "ilwon-supsokae-water",
+    "icon": "i-heat",
+    "rank": 14,
+    "cat": "mat",
+    "brand": "일월",
+    "name": "일월 숲속애 온수매트 (더블 150×200)",
+    "short": "일월 숲속애 온수매트",
+    "summary": "물로 데우는 13만원대, 건조함이 없다",
+    "price": 139000,
+    "listPrice": 237700,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "숲속애"
+      ],
+      [
+        "방식",
+        "온수 순환"
+      ],
+      [
+        "크기",
+        "150×200cm(더블)"
+      ],
+      [
+        "설치",
+        "침대·바닥 겸용"
+      ],
+      [
+        "구성",
+        "매트+보일러+호스"
+      ],
+      [
+        "관리",
+        "물 3개월마다 교체"
+      ]
+    ],
+    "reasons": "전기매트의 건조함이 싫은 사람에게 온수매트가 답입니다. 보일러로 물을 데워 순환시켜 습도가 떨어지지 않고, 열이 고르게 퍼집니다. 13만원대라 30만원대 프리미엄 온수매트를 처음부터 사기 부담스러울 때 무난한 선택입니다.",
+    "checkpoints": [
+      "초기 설치 때 물을 채우고 공기를 빼야 합니다. 설명서 순서를 지키세요.",
+      "보일러 소음이 약간 있습니다. 머리맡이 아니라 발치에 두세요.",
+      "물을 3개월마다 갈고, 시즌이 끝나면 완전히 비워 보관하세요.",
+      "150×200cm는 퀸 침대보다 작습니다. 침대 폭을 먼저 재세요."
+    ],
+    "tags": [
+      "온수매트",
+      "더블",
+      "일월",
+      "건조함없음",
+      "침대"
+    ],
+    "pair": [
+      "kiturami-kmf-27",
+      "navien-sleep-dc-carbon-mat"
+    ],
+    "image": "images/products/ilwon-supsokae-water-mat.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg",
+    "affiliateUrl": "https://link.coupang.com/a/js9KzMeZJA",
+    "affiliateType": "partners",
+    "searchQuery": "일월 숲속애 온수매트 더블",
+    "season": "winter",
+    "drawback": "보일러·호스가 있어 설치가 번거롭고, 물을 갈아 주지 않으면 냄새가 납니다.",
+    "notFor": "설치 없이 바로 깔아 쓰려는 분, 원룸 바닥난방"
+  },
+  {
+    "id": "gomyo-hanil-emf-carbon-mat",
+    "aliases": [
+      "gomyo-hanil-emf-carbon-mat"
+    ],
+    "slug": "gomyo-yk-two-a40",
+    "icon": "i-heat",
+    "rank": 15,
+    "cat": "mat",
+    "brand": "곰표한일",
+    "name": "곰표한일 EMF 카본 탄소매트 전기장판 (퀸더블 150×200, 분리난방)",
+    "short": "곰표한일 EMF 카본",
+    "summary": "8만원대 퀸더블, 좌우 분리난방",
+    "price": 85400,
+    "listPrice": 179800,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "YK-TWO-A40"
+      ],
+      [
+        "방식",
+        "탄소(카본) 면상발열"
+      ],
+      [
+        "크기",
+        "150×200cm(퀸더블)"
+      ],
+      [
+        "난방",
+        "좌우 분리난방"
+      ],
+      [
+        "색상",
+        "베이지그레이"
+      ],
+      [
+        "안전",
+        "EMF 전자파 저감"
+      ]
+    ],
+    "reasons": "퀸더블 150×200cm에 좌우 분리난방을 넣고 8만원대에 맞췄습니다. 두 사람이 각자 온도를 맞출 수 있어 부부 침대에 맞고, EMF 저감 설계를 내세웁니다. 이 가격대에 이 사이즈는 드물어 가성비 쪽으로는 가장 무난합니다.",
+    "checkpoints": [
+      "분리난방은 컨트롤러가 두 개입니다. 콘센트 두 자리를 확보하세요.",
+      "150×200cm는 퀸 침대보다 조금 작습니다. 침대 위에 깔지, 바닥에 깔지 먼저 정하세요.",
+      "EMF 저감은 제품 표기 기준입니다. 민감하면 차단 어댑터를 함께 쓰세요.",
+      "접어 보관하지 말고 말아서 보관하세요."
+    ],
+    "tags": [
+      "카본매트",
+      "퀸더블",
+      "분리난방",
+      "곰표한일",
+      "부부"
+    ],
+    "pair": [
+      "kiturami-kmf-27",
+      "navien-sleep-dc-carbon-mat"
+    ],
+    "image": "images/products/gomyo-hanil-emf-carbon-mat.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg",
+    "affiliateUrl": "https://link.coupang.com/a/js9IPprGUu",
+    "affiliateType": "partners",
+    "searchQuery": "곰표한일 EMF 카본 탄소매트 YK-TWO-A40",
+    "season": "winter",
+    "drawback": "컨트롤러가 두 개라 콘센트·선 정리가 번거롭고, 본체 두께가 얇아 쿠션감은 없습니다.",
+    "notFor": "싱글 침대 한 명, 콘센트가 하나뿐인 자리"
+  },
+  {
+    "id": "shinil-carbon-mat",
+    "aliases": [
+      "shinil-carbon-mat"
+    ],
+    "slug": "shinil-carbon-mat-27",
+    "icon": "i-heat",
+    "rank": 16,
+    "cat": "mat",
+    "brand": "신일",
+    "name": "신일 전자파 없는 카본매트 (27년형, 슈퍼싱글 105×180)",
+    "short": "신일 카본매트 슈퍼싱글",
+    "summary": "7만원대 국산 카본, 보관 가방까지",
+    "price": 79000,
+    "listPrice": 289000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "27년형 카본매트"
+      ],
+      [
+        "방식",
+        "탄소(카본) 면상발열"
+      ],
+      [
+        "크기",
+        "105×180cm(슈퍼싱글)"
+      ],
+      [
+        "색상",
+        "그레이"
+      ],
+      [
+        "안전",
+        "전자파 저감 설계"
+      ],
+      [
+        "구성",
+        "보관 가방 포함"
+      ]
+    ],
+    "reasons": "국산 카본매트를 7만원대에 맞춘 모델입니다. 면상발열이라 열이 고르고, 전자파 저감 설계와 7중 안전장치를 내세웁니다. 슈퍼싱글 105×180cm면 성인 한 명이 넓게 쓸 수 있고, 보관 가방이 함께 와 시즌이 끝난 뒤 정리에 편합니다.",
+    "checkpoints": [
+      "면상발열은 예열에 10~20분 걸립니다. 잠들기 30분 전에 켜 두세요.",
+      "접지 콘센트에 단독으로 꽂으세요. 멀티탭 문어발은 금지입니다.",
+      "컨트롤러를 분리해야 세탁할 수 있습니다. 건조기는 안 됩니다.",
+      "전자파 저감은 제품 표기 기준입니다. 민감하면 차단형 어댑터를 함께 쓰세요."
+    ],
+    "tags": [
+      "카본매트",
+      "신일",
+      "슈퍼싱글",
+      "국산",
+      "전자파"
+    ],
+    "pair": [
+      "kiturami-kmf-27",
+      "navien-sleep-dc-carbon-mat"
+    ],
+    "image": "images/products/shinil-carbon-mat.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg",
+    "affiliateUrl": "https://link.coupang.com/a/js9A8HCjUi",
+    "affiliateType": "partners",
+    "searchQuery": "신일 카본매트 27년형 슈퍼싱글",
+    "season": "winter",
+    "drawback": "예열이 10~20분 걸리고, 저가형이라 타이머·리모컨 기능은 단순합니다.",
+    "notFor": "켜자마자 바로 따뜻해야 하는 분, 스마트 기능이 필요한 분"
+  },
+  {
+    "id": "hanil-carbon-mat",
+    "icon": "i-heat",
+    "rank": 17,
+    "cat": "mat",
+    "brand": "한일의료기",
+    "name": "한일의료기 프리미엄 탄소 전기매트 더블 (135×180cm)",
+    "short": "한일의료기 탄소 전기매트",
+    "summary": "하루 200원대, 이불 속 난방",
+    "price": 36900,
+    "listPrice": 82000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "브랜드",
+        "한일의료기"
+      ],
+      [
+        "방식",
+        "탄소 면상 발열"
+      ],
+      [
+        "크기",
+        "135×180cm (더블)"
+      ],
+      [
+        "온도",
+        "단계 조절"
+      ],
+      [
+        "타이머",
+        "자동 꺼짐"
+      ],
+      [
+        "세탁",
+        "컨트롤러 분리 세탁"
+      ]
+    ],
+    "reasons": "몸에 닿는 면만 데우니 난방비가 가장 적게 듭니다. 전기매트를 깔고 실내 온도를 2도만 낮춰도 전체 난방비가 줄어듭니다. 더블 135×180cm면 두 사람이 쓰거나 혼자 넓게 쓸 수 있고, 3만원대라 방마다 하나씩 두기 부담이 없습니다.",
+    "checkpoints": [
+      "접지 콘센트와 전용 멀티탭을 쓰세요. 다른 기기와 문어발 연결은 금지입니다.",
+      "탄소 소재는 구부리면 단선됩니다. 접어 보관하지 말고 말아서 보관하세요.",
+      "세탁은 컨트롤러를 분리한 뒤 단독 세탁만. 건조기는 안 됩니다.",
+      "제품마다 소비전력이 다릅니다. 판매 페이지의 소비전력으로 요금을 계산하세요."
+    ],
+    "tags": [
+      "전기매트",
+      "탄소",
+      "전기요금",
+      "더블",
+      "침실"
+    ],
+    "pair": [
+      "boguk-water-mat",
+      "shinil-convection"
+    ],
+    "image": "images/products/hanil-carbon-mat.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg",
+    "affiliateUrl": "https://link.coupang.com/a/jmu3Xw0uY0",
+    "affiliateType": "partners",
+    "searchQuery": "한일의료기 탄소 전기매트 더블",
+    "season": "winter",
+    "drawback": "접어 보관하면 단선되고, 컨트롤러를 분리한 단독 세탁만 됩니다.",
+    "notFor": "매트를 접어 보관하거나 건조기에 넣으려는 분"
+  },
+  {
+    "id": "gomyo-electric-blanket",
+    "aliases": [
+      "gomyo-electric-blanket"
+    ],
+    "slug": "gomyo-nonmagnetic-electric-blanket",
+    "icon": "i-heat",
+    "rank": 18,
+    "cat": "mat",
+    "brand": "곰표한일",
+    "name": "곰표한일 프리미엄 무자계 카본 탄소 전기요 (슈퍼싱글 110×190)",
+    "short": "곰표한일 전기요",
+    "summary": "3만원대 전기요, 이불 안 난방비 절약",
+    "price": 37900,
+    "listPrice": 60900,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "곰표한일 전기요"
+      ],
+      [
+        "방식",
+        "탄소(카본) 면상발열"
+      ],
+      [
+        "크기",
+        "110×190cm(슈퍼싱글)"
+      ],
+      [
+        "색상",
+        "퓨어그레이"
+      ],
+      [
+        "안전",
+        "무자계 설계"
+      ],
+      [
+        "세탁",
+        "컨트롤러 분리 세탁"
+      ]
+    ],
+    "reasons": "3만원대 전기요는 난방비를 가장 크게 줄이는 물건입니다. 이불 안을 데우고 실내 온도를 2도만 낮춰도 전체 난방비가 줄어듭니다. 무자계 설계와 슈퍼싱글 사이즈라 성인 한 명이 이불 위에 깔아 쓰기 좋습니다.",
+    "checkpoints": [
+      "전기요는 이불 아래가 아니라 등받이·요 위에 깔아야 화상 위험이 적습니다.",
+      "접지 콘센트에 단독으로 꽂고, 취침 중에는 낮은 단으로 두세요.",
+      "컨트롤러를 분리해야 세탁할 수 있습니다. 건조기는 안 됩니다.",
+      "3만원대는 온도 단수가 2~3단입니다. 자동 꺼짐 시간을 확인하세요."
+    ],
+    "tags": [
+      "전기요",
+      "카본",
+      "곰표한일",
+      "난방비",
+      "이불"
+    ],
+    "pair": [
+      "kiturami-kmf-27",
+      "navien-sleep-dc-carbon-mat"
+    ],
+    "image": "images/products/gomyo-electric-blanket.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg",
+    "affiliateUrl": "https://link.coupang.com/a/js9X9fXCFM",
+    "affiliateType": "partners",
+    "searchQuery": "곰표한일 프리미엄 무자계 카본 전기요",
+    "season": "winter",
+    "drawback": "3만원대 전기요는 온도 단수와 타이머가 단순하고, 이불과 함께 쓰면 온도가 잘 안 보입니다.",
+    "notFor": "원격 제어·세밀한 온도 조절이 필요한 분"
+  },
+  {
+    "id": "ilwon-diamond-carbon-mat",
+    "aliases": [
+      "ilwon-diamond-carbon-mat"
+    ],
+    "slug": "ilwon-diamond-carbon",
+    "icon": "i-heat",
+    "rank": 19,
+    "cat": "mat",
+    "brand": "일월",
+    "name": "일월 다이아 탄소 카본매트 (27년형, 90×180)",
+    "short": "일월 다이아 카본매트",
+    "summary": "5만원대 7중 안전장치, 1인용 기본기",
+    "price": 50440,
+    "listPrice": 82800,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "27년형 다이아"
+      ],
+      [
+        "방식",
+        "탄소(카본) 면상발열"
+      ],
+      [
+        "크기",
+        "90×180cm"
+      ],
+      [
+        "색상",
+        "그레이"
+      ],
+      [
+        "안전",
+        "7중 안전장치"
+      ],
+      [
+        "세탁",
+        "컨트롤러 분리 세탁"
+      ]
+    ],
+    "reasons": "5만원대에 7중 안전장치를 갖춘 1인용 카본매트입니다. 90×180cm는 싱글 침대·바닥 모두에 맞고, 탄소 면상발열이라 열이 고르게 퍼집니다. 원룸·기숙사처럼 매트 하나로 겨울을 나는 집에 맞습니다.",
+    "checkpoints": [
+      "90cm 폭은 성인 한 명이 딱 맞는 사이즈입니다.",
+      "7중 안전장치는 과열·단선 차단 표기입니다. 접어 쓰지 마세요.",
+      "세탁은 컨트롤러 분리 후 단독 세탁만. 물기 많은 상태로 쓰지 마세요.",
+      "저가형은 온도 단수가 적습니다. 취침용은 1~2단으로 두세요."
+    ],
+    "tags": [
+      "카본매트",
+      "일월",
+      "1인용",
+      "가성비",
+      "원룸"
+    ],
+    "pair": [
+      "kiturami-kmf-27",
+      "navien-sleep-dc-carbon-mat"
+    ],
+    "image": "images/products/ilwon-diamond-carbon-mat.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg",
+    "affiliateUrl": "https://link.coupang.com/a/js9DExCJKS",
+    "affiliateType": "partners",
+    "searchQuery": "일월 다이아 탄소 카본매트 90x180",
+    "season": "winter",
+    "drawback": "폭 90cm라 둘이 쓰기엔 좁고, 온도 단수와 타이머가 단순합니다.",
+    "notFor": "부부용, 리모컨·타이머 세밀 조절이 필요한 분"
+  },
+  {
+    "id": "ilwon-washable-carbon-mat",
+    "aliases": [
+      "ilwon-washable-carbon-mat"
+    ],
+    "slug": "ilwon-washable-carbon",
+    "icon": "i-heat",
+    "rank": 20,
+    "cat": "mat",
+    "brand": "일월",
+    "name": "일월 워셔블 카본 온열 전기매트 (싱글 90×180, 체크그레이)",
+    "short": "일월 워셔블 카본",
+    "summary": "4만원대, 통째로 빨 수 있는 카본매트",
+    "price": 39900,
+    "listPrice": 81000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "워셔블 카본"
+      ],
+      [
+        "방식",
+        "탄소(카본) 면상발열"
+      ],
+      [
+        "크기",
+        "90×180cm(싱글)"
+      ],
+      [
+        "색상",
+        "체크그레이"
+      ],
+      [
+        "세탁",
+        "물세탁 가능(컨트롤러 분리)"
+      ],
+      [
+        "전원",
+        "220V"
+      ]
+    ],
+    "reasons": "4만원대에 물세탁이 되는 카본매트입니다. 아이·반려동물이 있는 집은 매트를 자주 빨아야 하는데, 컨트롤러만 분리하면 세탁기에 넣을 수 있습니다. 체크 패턴이라 거실 바닥에 깔아도 이불처럼 보입니다.",
+    "checkpoints": [
+      "물세탁은 찬물·울코스로, 건조는 그늘에서 완전히 말리세요.",
+      "완전히 마르기 전에 전원을 넣으면 절대 안 됩니다.",
+      "4만원대라 온도 조절 단수가 적습니다. 취침은 낮은 단으로.",
+      "접지 콘센트에 단독으로 꽂아 쓰세요."
+    ],
+    "tags": [
+      "카본매트",
+      "워셔블",
+      "일월",
+      "가성비",
+      "반려동물"
+    ],
+    "pair": [
+      "kiturami-kmf-27",
+      "navien-sleep-dc-carbon-mat"
+    ],
+    "image": "images/products/ilwon-washable-carbon-mat.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg",
+    "affiliateUrl": "https://link.coupang.com/a/js9HbriS1k",
+    "affiliateType": "partners",
+    "searchQuery": "일월 워셔블 카본 온열 전기매트",
+    "season": "winter",
+    "drawback": "물세탁이 가능한 대신 발열체가 얇아 열이 오르는 시간이 길고, 온도 단수가 적습니다.",
+    "notFor": "즉시 따뜻해야 하는 분, 30만원대 프리미엄 매트를 찾는 분"
+  },
+  {
+    "id": "paseco-fanheater",
+    "icon": "i-heat",
+    "rank": 21,
+    "cat": "heater",
+    "brand": "파세코",
+    "name": "파세코 석유 팬히터 (19L급, 5.2kW)",
+    "short": "파세코 석유 팬히터",
+    "summary": "기름으로 데우는 강한 난방, 환기는 필수",
+    "price": 429000,
+    "listPrice": 436000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "방식",
+        "석유 팬히터"
+      ],
+      [
+        "출력",
+        "5.2kW"
+      ],
+      [
+        "탱크",
+        "19L"
+      ],
+      [
+        "난방면적",
+        "60㎡"
+      ],
+      [
+        "연소시간",
+        "최대 20시간"
+      ],
+      [
+        "무게",
+        "15kg"
+      ]
+    ],
+    "reasons": "전기 2000W로는 20㎡가 한계지만, 석유 팬히터 5.2kW는 60㎡ 거실을 데웁니다. 전기요금 부담이 큰 집이나 정전이 잦은 지역의 대안입니다. 기름값은 리터당 1,600원 안팎, 최대 출력으로 하루 8시간이면 4~5L, 7천~9천원입니다.",
+    "checkpoints": [
+      "반드시 창을 5cm 이상 열고 쓰세요. 일산화탄소와 질소산화물이 나옵니다. CO 경보기를 함께 두세요.",
+      "석유를 넣고 빼는 냄새가 있습니다. 베란다나 현관에서 주유하세요.",
+      "아파트 관리 규정이 석유 난로를 금지하는 경우가 있습니다. 입주민 안내를 확인하세요.",
+      "기름값과 전기요금을 비교하세요. 5.2kW 최대 출력 8시간이면 4~5L, 7천~9천원입니다."
+    ],
+    "tags": [
+      "난방기",
+      "석유",
+      "팬히터",
+      "거실",
+      "한파"
+    ],
+    "pair": [
+      "shinil-convection",
+      "boguk-water-mat"
+    ],
+    "image": "images/products/paseco-fanheater.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg",
+    "affiliateUrl": "https://link.coupang.com/a/jmu7VsN9jw",
+    "affiliateType": "partners",
+    "searchQuery": "파세코 석유 팬히터 19L",
+    "season": "winter",
+    "drawback": "창을 5cm 이상 열어야 하고 CO 경보기가 필요하며, 기름 냄새와 주유 번거로움이 따릅니다.",
+    "notFor": "환기 없이 밀폐해서 쓰려는 분, 석유 난로가 금지된 아파트"
+  },
+  {
+    "id": "shinil-carbon-tower-heater",
+    "aliases": [
+      "shinil-carbon-tower-heater"
+    ],
+    "slug": "shinil-seh-cb1000m",
+    "icon": "i-heat",
+    "rank": 22,
+    "cat": "heater",
+    "brand": "신일",
+    "name": "신일 카본 타워형 전기히터 (SEH-CB1000M, 절전형)",
+    "short": "신일 카본 타워 히터",
+    "summary": "카본 열선 타워형, 소리 없이 은은하게",
+    "price": 118000,
+    "listPrice": 199000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "SEH-CB1000M"
+      ],
+      [
+        "방식",
+        "카본(탄소) 열선 + 자연대류"
+      ],
+      [
+        "형태",
+        "타워형"
+      ],
+      [
+        "색상",
+        "아이보리"
+      ],
+      [
+        "특징",
+        "절전형"
+      ],
+      [
+        "안전",
+        "과열·전도 차단"
+      ]
+    ],
+    "reasons": "카본 열선은 팬 없이 열을 내뿜어 소리가 거의 없습니다. 타워형이라 바닥을 적게 차지하고, 아이보리 컬러가 거실 인테리어와 어긋나지 않습니다. 11만원대라 침실·서재 보조 난방으로 방마다 두기 부담이 없습니다.",
+    "checkpoints": [
+      "카본 히터는 전면이 뜨겁습니다. 아이·반려동물이 있으면 가드를 두세요.",
+      "팬이 없어 20~30분 걸립니다. 즉시 난방에는 온풍기가 맞습니다.",
+      "절전형이라도 1000W 안팎입니다. 같은 회로 다른 난방기와 함께 쓰지 마세요.",
+      "문을 닫은 10㎡ 안쪽 방 기준입니다."
+    ],
+    "tags": [
+      "카본히터",
+      "타워형",
+      "신일",
+      "저소음",
+      "침실"
+    ],
+    "pair": [
+      "paseco-fanheater",
+      "hanhee-ceramic"
+    ],
+    "image": "images/products/shinil-carbon-tower-heater.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg",
+    "affiliateUrl": "https://link.coupang.com/a/js9MXI3qge",
+    "affiliateType": "partners",
+    "searchQuery": "신일 카본 타워 히터 SEH-CB1000M",
+    "season": "winter",
+    "drawback": "팬이 없어 방 전체를 빨리 데우지 못하고, 전면이 뜨거워 아이 손이 닿는 자리에는 두기 어렵습니다.",
+    "notFor": "거실 전체를 빠르게 데우려는 분, 아이가 있는 거실"
+  },
+  {
+    "id": "hanhee-ceramic",
+    "aliases": [
+      "hanhee-ceramic"
+    ],
+    "slug": "hankyung-ptc-ia-fh5300",
+    "icon": "i-heat",
+    "rank": 23,
+    "cat": "heater",
+    "brand": "한경희생활과학",
+    "name": "한경희 가정용 PTC 온풍기 타워형 (IA-FH5300)",
+    "short": "한경희 PTC 타워 온풍기",
+    "summary": "작은 방·서재에 맞는 타워형 PTC",
+    "price": 149000,
+    "listPrice": 199000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "IA-FH5300"
+      ],
+      [
+        "방식",
+        "PTC 세라믹"
+      ],
+      [
+        "형태",
+        "타워형"
+      ],
+      [
+        "색상",
+        "화이트"
+      ],
+      [
+        "부가",
+        "무드등"
+      ],
+      [
+        "안전장치",
+        "과열·전도 차단"
+      ]
+    ],
+    "reasons": "타워형은 바닥 자리를 적게 차지해 서재·드레스룸처럼 좁은 곳에 맞습니다. PTC는 전원을 넣으면 바로 따뜻한 바람이 나오고, 무드등이 있어 밤에는 은은한 조명으로도 쓸 수 있습니다. 15만원 안팎이라 방 하나 보조 난방으로 부담이 적습니다.",
+    "checkpoints": [
+      "욕실에서 쓰려면 방수 등급(IPX4 이상)인지 확인하세요. 일반 온풍기는 습기에 약합니다.",
+      "같은 회로에 다른 난방기를 꽂으면 차단기가 내려갑니다. 콘센트를 나눠 쓰세요.",
+      "장시간 켜 두면 팬 소음이 누적됩니다. 취침용은 저출력으로.",
+      "타워형은 바닥 가까운 곳이 덜 따뜻합니다. 발치 난방은 별도로 보세요."
+    ],
+    "tags": [
+      "온풍기",
+      "PTC",
+      "타워형",
+      "서재",
+      "한경희"
+    ],
+    "pair": [
+      "xiaomi-heater",
+      "shinil-convection"
+    ],
+    "image": "images/products/hanhee-ceramic.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg",
+    "affiliateUrl": "https://link.coupang.com/a/jmu6IivnWu",
+    "affiliateType": "partners",
+    "searchQuery": "한경희 PTC 온풍기 IA-FH5300",
+    "season": "winter",
+    "drawback": "타워형이라 바닥 가까운 곳이 덜 따뜻하고, 같은 회로에 다른 난방기를 꽂으면 차단기가 내려갑니다.",
+    "notFor": "발치 난방을 원하는 분, 욕실에서 쓰려는 분"
+  },
+  {
+    "id": "shinil-radiator-dj15",
+    "aliases": [
+      "shinil-radiator-dj15"
+    ],
+    "slug": "shinil-ser-dj15cm",
+    "icon": "i-heat",
+    "rank": 24,
+    "cat": "heater",
+    "brand": "신일",
+    "name": "신일 전기 라디에이터 (SER-DJ15CM, 15핀)",
+    "short": "신일 라디에이터 15핀",
+    "summary": "기름 대신 전기로, 젖은 빨래도 함께",
+    "price": 89000,
+    "listPrice": 129000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "SER-DJ15CM"
+      ],
+      [
+        "방식",
+        "전기 라디에이터(오일식 열전달)"
+      ],
+      [
+        "핀",
+        "15핀"
+      ],
+      [
+        "색상",
+        "화이트"
+      ],
+      [
+        "부가",
+        "빨래 건조대 겸용"
+      ],
+      [
+        "안전",
+        "과열 차단·전도 방지"
+      ]
+    ],
+    "reasons": "라디에이터는 데우는 데 시간이 걸리지만 한 번 데워지면 열이 오래 갑니다. 팬이 없어 소리가 없고, 젖은 빨래를 걸어 두면 실내 건조까지 같이 됩니다. 8만원대 15핀이라 침실·드레스룸에 맞습니다.",
+    "checkpoints": [
+      "데우는 데 30분 이상 걸립니다. 귀가 전에 켜 두는 용도로 보세요.",
+      "본체가 뜨거워 벽·가구와 15cm 이상 띄워 두세요.",
+      "빨래를 걸면 습도가 올라갑니다. 환기를 하루 한 번 하세요.",
+      "핀 수가 많을수록 소비전력이 큽니다. 15핀은 1500~2000W급입니다."
+    ],
+    "tags": [
+      "라디에이터",
+      "신일",
+      "빨래건조",
+      "저소음",
+      "침실"
+    ],
+    "pair": [
+      "paseco-fanheater",
+      "shinil-carbon-tower-heater"
+    ],
+    "image": "images/products/shinil-radiator-dj15.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg",
+    "affiliateUrl": "https://link.coupang.com/a/js9LDJ6p2W",
+    "affiliateType": "partners",
+    "searchQuery": "신일 라디에이터 SER-DJ15CM",
+    "season": "winter",
+    "drawback": "소비전력이 크고 데우는 시간이 길어, 짧게 쓰는 방에는 효율이 떨어집니다.",
+    "notFor": "켜자마자 따뜻해야 하는 분, 전기요금을 최소화하려는 분"
+  },
+  {
+    "id": "shinil-convection",
+    "icon": "i-heat",
+    "rank": 25,
+    "cat": "heater",
+    "brand": "신일",
+    "name": "신일 프리미엄 컨벡터 히터 (SEH-PA4001WS, 스탠드·벽걸이 겸용)",
+    "short": "신일 컨벡터 히터",
+    "summary": "소리 없이 천천히 데우는 복사 난방, 벽걸이도 가능",
+    "price": 115500,
+    "listPrice": 198000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "SEH-PA4001WS"
+      ],
+      [
+        "방식",
+        "컨벡션(자연대류)"
+      ],
+      [
+        "설치",
+        "스탠드·벽걸이 겸용"
+      ],
+      [
+        "출력",
+        "3단"
+      ],
+      [
+        "안전장치",
+        "과열·전도 차단"
+      ],
+      [
+        "색상",
+        "화이트"
+      ]
+    ],
+    "reasons": "팬이 없어 소리가 거의 없고 공기를 태우지 않습니다. 침실에서 밤새 켜도 건조함이 덜하고 바닥 냉기를 잡습니다. 벽걸이로도 달 수 있어 좁은 방에서 바닥 자리를 비우고 싶을 때 유리하고, 11만원대라 방마다 하나씩 두기 부담이 없습니다.",
+    "checkpoints": [
+      "컨벡터는 데우는 데 20~30분 걸립니다. 금방 따뜻해지는 걸 원하면 온풍기 쪽입니다.",
+      "본체 표면이 뜨겁습니다. 아이·반려동물이 있는 집은 가드가 필요합니다.",
+      "벽걸이 설치는 벽 재질과 콘센트 위치를 먼저 확인하세요.",
+      "문을 닫은 방 기준입니다. 거실과 주방을 열어 두면 출력이 부족합니다."
+    ],
+    "tags": [
+      "난방기",
+      "컨벡터",
+      "저소음",
+      "벽걸이",
+      "침실"
+    ],
+    "pair": [
+      "hanil-carbon-mat",
+      "xiaomi-heater"
+    ],
+    "image": "images/products/shinil-convection.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg",
+    "affiliateUrl": "https://link.coupang.com/a/jmuZ0tzO4O",
+    "affiliateType": "partners",
+    "searchQuery": "신일 프리미엄 컨벡터 SEH-PA4001WS",
+    "season": "winter",
+    "drawback": "데우는 데 20~30분 걸리고, 본체 표면이 뜨거워 아이·반려동물이 있으면 가드가 필요합니다.",
+    "notFor": "켜자마자 따뜻해지길 원하는 분, 아이가 있는 거실"
+  },
+  {
+    "id": "hankyung-ia240fh-27",
+    "icon": "i-heat",
+    "rank": 26,
+    "cat": "heater",
+    "brand": "한경희생활과학",
+    "name": "한경희 27년형 AI 온도조절 PTC 온풍기 IA-240FH (슬림핏)",
+    "short": "한경희 AI 온풍기",
+    "summary": "AI 온도조절 슬림 온풍기",
+    "price": 87890,
+    "listPrice": 159000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "방식",
+        "PTC"
+      ],
+      [
+        "기능",
+        "AI 온도조절·절전"
+      ],
+      [
+        "모델",
+        "IA-240FH (27년형)"
+      ],
+      [
+        "색상",
+        "오브제 화이트"
+      ],
+      [
+        "리뷰",
+        "186건 평점 4.5"
+      ]
+    ],
+    "reasons": "27년형 슬림 온풍기로 AI 온도조절과 절전 모드를 넣었습니다. 12만원 안쪽이라 방 하나를 보조 난방할 때 전기요금 부담을 줄이려는 분에게 맞습니다.",
+    "checkpoints": [
+      "AI 온도조절은 실내 온도를 감지해 출력을 조절하는 기능입니다. 방 문을 열어 두면 효과가 떨어집니다.",
+      "소비전력과 코드 길이를 확인하세요.",
+      "필터(먼지망) 청소 주기를 지켜야 풍량이 유지됩니다.",
+      "리모컨 포함 여부와 타이머 단위를 확인하세요."
+    ],
+    "tags": [
+      "한경희",
+      "온풍기",
+      "AI온도조절",
+      "27년형",
+      "PTC"
+    ],
+    "pair": [
+      "ptc-tower-heater-pro-27",
+      "unimax-krp2500fg"
+    ],
+    "image": "images/products/hankyung-ia240fh-27.jpg",
+    "affiliateUrl": "https://link.coupang.com/a/jnStrs9EWq",
+    "searchQuery": "한경희 27년형 AI 온풍기 IA-240FH",
+    "drawback": "문을 닫은 방 하나 기준 출력이라 거실+주방을 열어 두면 부족하고, 온도센서 위치에 따라 조절이 둔할 수 있습니다.",
+    "notFor": "20평 이상 거실 난방, 석유·가스 난방을 대체하려는 분",
+    "season": "winter",
+    "affiliateType": "partners",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg"
+  },
+  {
+    "id": "xiaomi-heater",
+    "icon": "i-heat",
+    "rank": 27,
+    "cat": "heater",
+    "brand": "샤오미",
+    "name": "샤오미 미지아 스마트 그래핀 온풍기 Pro (LSNFJ06ZM)",
+    "short": "미지아 그래핀 온풍기 Pro",
+    "summary": "앱으로 켜는 그래핀 온풍기, 전원 넣으면 바로 바람",
+    "price": 92280,
+    "listPrice": 107500,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "LSNFJ06ZM"
+      ],
+      [
+        "방식",
+        "그래핀 발열 + 팬 온풍"
+      ],
+      [
+        "제어",
+        "앱·음성 (2.4GHz Wi-Fi)"
+      ],
+      [
+        "색상",
+        "화이트"
+      ],
+      [
+        "안전장치",
+        "과열·전도 차단"
+      ],
+      [
+        "구성",
+        "본체 + 리모컨"
+      ]
+    ],
+    "reasons": "전원을 넣으면 바로 따뜻한 바람이 나오는 온풍형입니다. 앱과 음성으로 집에 도착하기 전에 켜 둘 수 있고, 샤오미 생태계를 쓰면 다른 기기와 묶어 자동화하기 쉽습니다. 9만원대라 방 하나 보조 난방으로 부담이 적습니다.",
+    "checkpoints": [
+      "해외직구 상품이 많습니다. 국내 전압·플러그와 A/S 창구를 판매 페이지에서 확인하세요.",
+      "앱 제어는 2.4GHz 와이파이만 됩니다.",
+      "온풍은 공기를 건조하게 만듭니다. 가습기와 같이 쓰세요.",
+      "최대 출력으로 오래 켜면 전기요금이 빠르게 늘어납니다. 설정 온도에서 멈추는지 확인하세요."
+    ],
+    "tags": [
+      "온풍기",
+      "그래핀",
+      "스마트",
+      "샤오미",
+      "즉시난방"
+    ],
+    "pair": [
+      "shinil-convection",
+      "paseco-fanheater"
+    ],
+    "image": "images/products/xiaomi-heater.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg",
+    "affiliateUrl": "https://link.coupang.com/a/jmu2zAS6AS",
+    "affiliateType": "partners",
+    "searchQuery": "샤오미 미지아 그래핀 온풍기 Pro",
+    "season": "winter",
+    "drawback": "해외직구가 많아 국내 전압·플러그와 AS 창구를 확인해야 하고, 2.4GHz 와이파이만 됩니다.",
+    "notFor": "국내 AS를 중시하는 분, 5GHz 공유기만 쓰는 집"
+  },
+  {
+    "id": "shinil-retro-stove",
+    "aliases": [
+      "shinil-retro-stove"
+    ],
+    "slug": "shinil-seh-ca1600",
+    "icon": "i-heat",
+    "rank": 28,
+    "cat": "heater",
+    "brand": "신일",
+    "name": "신일 레트로 카본 전기 스토브 (SEH-CA1600, 민트)",
+    "short": "신일 레트로 스토브",
+    "summary": "책상 위 불멍, 5만원대 감성 난로",
+    "price": 58960,
+    "listPrice": 67440,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "SEH-CA1600"
+      ],
+      [
+        "방식",
+        "카본 열선(스토브형)"
+      ],
+      [
+        "색상",
+        "민트"
+      ],
+      [
+        "크기",
+        "소형(책상·테이블)"
+      ],
+      [
+        "특징",
+        "레트로 디자인"
+      ],
+      [
+        "안전",
+        "과열 차단"
+      ]
+    ],
+    "reasons": "전기 스토브는 작은 불빛과 함께 은은한 열을 내는 난로입니다. 책상·테이블 위에 올려 두고 손과 발치를 데우기 좋고, 민트 컬러 레트로 디자인이라 인테리어 소품처럼 보입니다. 5만원대라 선물용으로도 부담이 없습니다.",
+    "checkpoints": [
+      "소형 스토브는 방 전체를 데우지 못합니다. 몸 가까이 두는 용도입니다.",
+      "전면 석영관이 뜨거워 만지면 화상 위험이 있습니다.",
+      "카본 열선은 1~2년 쓰면 수명이 줄어듭니다. 예비관 가격을 확인하세요.",
+      "책상 위에 두면 종이·컵을 20cm 이상 떨어뜨리세요."
+    ],
+    "tags": [
+      "전기난로",
+      "레트로",
+      "카본",
+      "신일",
+      "책상"
+    ],
+    "pair": [
+      "paseco-fanheater",
+      "shinil-carbon-tower-heater"
+    ],
+    "image": "images/products/shinil-retro-stove.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg",
+    "affiliateUrl": "https://link.coupang.com/a/js9Otyy1Aa",
+    "affiliateType": "partners",
+    "searchQuery": "신일 레트로 카본 전기 스토브 SEH-CA1600",
+    "season": "winter",
+    "drawback": "방 난방 능력은 거의 없고, 석영관이 뜨거워 어린아이·반려동물이 있는 집에는 위험합니다.",
+    "notFor": "방 전체를 데우려는 분, 아이가 있는 거실"
+  },
+  {
+    "id": "ptc-tower-heater-pro-27",
+    "icon": "i-heat",
+    "rank": 29,
+    "cat": "heater",
+    "brand": "브랜드 미표기(판매처 확인)",
+    "name": "27년형 PTC 타워형 온풍기 PRO (저소음·초강력)",
+    "short": "PTC 타워 온풍기 PRO",
+    "summary": "타워형 PTC 12만원대",
+    "price": 98900,
+    "listPrice": 149000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "방식",
+        "PTC 세라믹"
+      ],
+      [
+        "형태",
+        "타워형"
+      ],
+      [
+        "소음",
+        "저소음 표기(확인 필요)"
+      ],
+      [
+        "리뷰",
+        "203건 평점 5.0"
+      ],
+      [
+        "연식",
+        "27년형"
+      ]
+    ],
+    "reasons": "타워형 PTC 온풍기 가운데 리뷰 203건에 평점 5.0이 붙은 모델입니다. 좁은 폭으로 세워 둘 수 있어 책상 옆·침대 옆처럼 발밑만 데우는 자리에 맞습니다.",
+    "checkpoints": [
+      "소비전력(보통 1,500~2,200W)을 확인하세요. 같은 회로에 다른 난방기를 꽂으면 차단기가 내려갑니다.",
+      "PTC는 바람으로 데우는 방식이라 방 전체를 데우지는 못합니다.",
+      "제조사·A/S 주체를 상품 페이지에서 확인하세요. 브랜드 미표기 제품입니다.",
+      "전원 코드 길이와 타이머·과열 차단 기능을 확인하세요."
+    ],
+    "tags": [
+      "PTC온풍기",
+      "타워형",
+      "27년형",
+      "난방기",
+      "저소음"
+    ],
+    "pair": [
+      "hankyung-ia240fh-27",
+      "shinil-convection"
+    ],
+    "image": "images/products/ptc-tower-heater-pro-27.jpg",
+    "affiliateUrl": "https://link.coupang.com/a/jnSsLPuD4S",
+    "searchQuery": "27년형 PTC 타워 온풍기 PRO",
+    "drawback": "브랜드가 드러나지 않는 판매처 상품이라 A/S 주체가 불분명하고, PTC 특성상 방 전체 난방에는 한계가 있습니다.",
+    "notFor": "거실 전체를 데우려는 분, A/S가 확실한 브랜드를 원하는 분",
+    "season": "winter",
+    "affiliateType": "partners",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg"
+  },
+  {
+    "id": "unimax-krp2500fg",
+    "icon": "i-heat",
+    "rank": 30,
+    "cat": "heater",
+    "brand": "유니맥스",
+    "name": "유니맥스 플레임 PTC 스탠드 온풍기 KRP-2500FG",
+    "short": "유니맥스 KRP-2500FG",
+    "summary": "5만원대 입문 온풍기",
+    "price": 49900,
+    "listPrice": 121900,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "방식",
+        "PTC"
+      ],
+      [
+        "모델",
+        "KRP-2500FG"
+      ],
+      [
+        "형태",
+        "스탠드형"
+      ],
+      [
+        "색상",
+        "블랙/골드"
+      ],
+      [
+        "가격",
+        "121,900원 → 49,900원"
+      ]
+    ],
+    "reasons": "5만원 안쪽으로 내려온 스탠드형 PTC 온풍기입니다. 보조 난방을 한 계절만 써 보려는 분, 세컨드 난방기가 필요한 분에게 맞는 가격대입니다.",
+    "checkpoints": [
+      "리뷰가 없는 신규 상품입니다. 판매처·제조사 표기를 확인하세요.",
+      "5만원대 제품은 온도조절이 단순(1~2단)한 경우가 많습니다.",
+      "소비전력 2,000W 안팎이면 멀티탭보다 벽 콘센트에 직접 꽂으세요.",
+      "과열 차단·전도 차단 센서가 있는지 확인하세요."
+    ],
+    "tags": [
+      "유니맥스",
+      "온풍기",
+      "PTC",
+      "가성비",
+      "보조난방"
+    ],
+    "pair": [
+      "hankyung-ia240fh-27",
+      "hanil-carbon-mat"
+    ],
+    "image": "images/products/unimax-krp2500fg.jpg",
+    "affiliateUrl": "https://link.coupang.com/a/jnSuwD2MXQ",
+    "searchQuery": "유니맥스 플레임 PTC 온풍기",
+    "drawback": "리뷰가 아직 없고, 저가형이라 온도조절 단수와 마감이 단순합니다.",
+    "notFor": "세밀한 온도조절이 필요한 분, 리뷰가 쌓인 제품을 원하는 분",
+    "season": "winter",
+    "affiliateType": "partners",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg"
+  },
+  {
+    "id": "lg-styler",
+    "icon": "i-dry",
+    "rank": 31,
+    "cat": "dry",
+    "brand": "LG전자",
+    "name": "LG 스타일러 오브제컬렉션 5벌 (SC5MBR42)",
+    "short": "LG 스타일러 5벌",
+    "summary": "바지 주름까지 잡는 5벌 스타일러",
+    "price": 1429000,
+    "listPrice": 1693000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "수용량",
+        "5벌"
+      ],
+      [
+        "방식",
+        "히트펌프"
+      ],
+      [
+        "살균",
+        "99.9%"
+      ],
+      [
+        "코스",
+        "20여 종"
+      ],
+      [
+        "부가",
+        "팬츠 크리저 내장"
+      ],
+      [
+        "무게",
+        "83kg"
+      ]
+    ],
+    "reasons": "LG 스타일러는 팬츠 크리저가 기본이라 정장 바지 주름을 잡습니다. 5벌이라 가족 셋이 외투를 동시에 넣을 수 있고, 오브제 컬러라 거실에 두어도 인테리어를 해치지 않습니다.",
+    "checkpoints": [
+      "5벌은 셔츠 기준입니다. 두꺼운 코트는 3벌이 한계입니다.",
+      "설치 후 좌우 5cm 이상 여유가 필요합니다. 문 열림 방향을 미리 정하세요.",
+      "스팀 물통은 정수수만 사용하세요. 수돗물은 노즐이 막힙니다.",
+      "1회 40분 기준 0.6kWh 정도입니다. 건조기보다 전기요금이 적습니다."
+    ],
+    "tags": [
+      "스타일러",
+      "5벌",
+      "LG",
+      "팬츠크리저",
+      "정장"
+    ],
+    "pair": [
+      "samsung-airdresser",
+      "lg-dryer-10kg"
+    ],
+    "image": "images/products/lg-styler.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/laundry.svg",
+    "affiliateUrl": "https://link.coupang.com/a/jmvdwgEeuO",
+    "affiliateType": "partners",
+    "searchQuery": "LG 스타일러 SC5MBR42",
+    "season": "winter",
+    "drawback": "5벌은 셔츠 기준이고, 두꺼운 코트는 3벌이 한계입니다.",
+    "notFor": "패딩·코트 위주로 관리하려는 분"
+  },
+  {
+    "id": "samsung-airdresser",
+    "icon": "i-dry",
+    "rank": 32,
+    "cat": "dry",
+    "brand": "삼성전자",
+    "name": "삼성 비스포크 에어드레서 (DF18CB8600ER, 상의 3~5벌)",
+    "short": "비스포크 에어드레서",
+    "summary": "코트와 정장을 씻지 않고 관리",
+    "price": 902500,
+    "listPrice": 1605400,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "수용량",
+        "4벌"
+      ],
+      [
+        "방식",
+        "히트펌프 건조"
+      ],
+      [
+        "코스",
+        "20여 종"
+      ],
+      [
+        "살균",
+        "99.9%"
+      ],
+      [
+        "소비전력",
+        "1000W"
+      ],
+      [
+        "무게",
+        "80kg"
+      ]
+    ],
+    "reasons": "겨울 외투는 세탁이 어렵고 드라이클리닝은 비쌉니다. 에어드레서는 40분 먼지 제거와 탈취로 코트를 되살립니다. 4벌이면 가족 외투를 돌아가며 관리할 수 있고, 팬츠 크리저 기능도 됩니다.",
+    "checkpoints": [
+      "4벌은 성인 외투 기준입니다. 겨울 코트 4벌이면 꽉 찹니다.",
+      "1000W라 1회 40분이면 0.7kWh, 140원 수준입니다.",
+      "모든 옷이 되는 건 아닙니다. 가죽·모피·실크는 전용 코스만 쓰세요.",
+      "필터와 물통(스팀) 청소가 필요합니다. 2주에 한 번 물을 비우세요."
+    ],
+    "tags": [
+      "스타일러",
+      "에어드레서",
+      "외투",
+      "탈취",
+      "삼성"
+    ],
+    "pair": [
+      "lg-styler",
+      "samsung-dryer-10kg"
+    ],
+    "image": "images/products/samsung-airdresser.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/laundry.svg",
+    "affiliateUrl": "https://link.coupang.com/a/jmvb1ygU1c",
+    "affiliateType": "partners",
+    "searchQuery": "삼성 비스포크 에어드레서 DF18CB8600ER",
+    "season": "winter",
+    "drawback": "4벌은 겨울 코트 기준이면 금방 차고, 가죽·모피는 전용 코스만 가능합니다.",
+    "notFor": "겨울 코트를 여러 벌 상시 관리하려는 분"
+  },
+  {
+    "id": "lg-rd20gng-objet",
+    "icon": "i-dry",
+    "rank": 33,
+    "cat": "dry",
+    "brand": "LG전자",
+    "name": "LG 트롬 오브제컬렉션 건조기 20kg RD20GNG (네이처그린, 방문설치)",
+    "short": "LG 트롬 오브제 20kg",
+    "summary": "20kg 프리미엄 건조기",
+    "price": 1350000,
+    "listPrice": 1890000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "용량",
+        "20kg"
+      ],
+      [
+        "모델",
+        "RD20GNG"
+      ],
+      [
+        "색상",
+        "네이처그린"
+      ],
+      [
+        "설치",
+        "방문설치"
+      ],
+      [
+        "리뷰",
+        "2,835건 평점 5.0"
+      ]
+    ],
+    "reasons": "LG 트롬 20kg 건조기입니다. 배수 펌프와 필터 구조가 안정적이고 A/S망이 넓어, 대용량 건조기를 오래 쓰려는 분에게 맞습니다. 189만원 정가에서 57만원 할인된 가격입니다.",
+    "checkpoints": [
+      "배수 방식(직수 연결/물통)과 설치 환경을 확인하세요.",
+      "20kg와 21kg는 실사용 차이가 크지 않습니다. 가격·색상으로 비교하세요.",
+      "필터 청소 주기를 지키지 않으면 건조 시간이 길어집니다.",
+      "오브제 색상이 주방 가전과 맞는지 실물 색을 확인하세요."
+    ],
+    "tags": [
+      "LG",
+      "트롬",
+      "오브제",
+      "건조기",
+      "20kg"
+    ],
+    "pair": [
+      "samsung-dv21dg8200bv",
+      "lg-dryer-10kg"
+    ],
+    "image": "images/products/lg-rd20gng-objet.jpg",
+    "affiliateUrl": "https://link.coupang.com/a/jnSzkCoT92",
+    "searchQuery": "LG 트롬 오브제 건조기 20kg RD20GNG",
+    "drawback": "131만원대로 삼성 21kg보다 30만원 비싸고, 오브제 색상은 주방·세탁실 인테리어와 맞춰야 합니다.",
+    "notFor": "100만원 이하 예산, 색상 선택이 자유롭지 않은 임대 주택",
+    "season": "winter",
+    "affiliateType": "partners",
+    "imageReady": true,
+    "fallback": "images/fallback/laundry.svg"
+  },
+  {
+    "id": "samsung-dv21dg8200bv",
+    "icon": "i-dry",
+    "rank": 34,
+    "cat": "dry",
+    "brand": "삼성전자",
+    "name": "삼성 AI 건조기 21kg DV21DG8200BV (블랙캐비어, 방문설치)",
+    "short": "삼성 AI 건조기 21kg",
+    "summary": "21kg 대용량 AI 건조기",
+    "price": 934000,
+    "listPrice": 1599000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "용량",
+        "21kg"
+      ],
+      [
+        "모델",
+        "DV21DG8200BV"
+      ],
+      [
+        "색상",
+        "블랙캐비어"
+      ],
+      [
+        "설치",
+        "방문설치"
+      ],
+      [
+        "리뷰",
+        "3,163건 평점 5.0"
+      ]
+    ],
+    "reasons": "21kg 대용량 AI 건조기입니다. 이불·패딩까지 한 번에 돌릴 수 있어 겨울철 빨래 적체를 줄이는 용도이고, 리뷰 3,163건으로 사용 후기가 가장 많은 축입니다. 정가 159만 9천원에서 60만원 할인된 상태입니다.",
+    "checkpoints": [
+      "설치 폭 70cm·깊이 90cm와 배수 호스 경로를 먼저 재세요.",
+      "21kg는 4~5인 가구 기준입니다. 1~2인이면 10kg대로 충분합니다.",
+      "히트펌프 방식 소비전력과 건조 시간을 확인하세요.",
+      "건조기 필터 2개(응축·먼지) 청소 주기를 함께 확인하세요."
+    ],
+    "tags": [
+      "삼성",
+      "AI건조기",
+      "21kg",
+      "히트펌프",
+      "방문설치"
+    ],
+    "pair": [
+      "lg-rd20gng-objet",
+      "samsung-dryer-10kg"
+    ],
+    "image": "images/products/samsung-dv21dg8200bv.jpg",
+    "affiliateUrl": "https://link.coupang.com/a/jnSyrU5N3A",
+    "searchQuery": "삼성 AI 건조기 21kg DV21DG8200BV",
+    "drawback": "21kg는 본체 폭·깊이가 커서 세탁실 문 폭과 통과 치수를 먼저 확인해야 하고, 1~2인 가구에는 과합니다.",
+    "notFor": "원룸·1~2인 가구, 설치 공간이 60cm 이하인 집",
+    "season": "winter",
+    "affiliateType": "partners",
+    "imageReady": true,
+    "fallback": "images/fallback/laundry.svg"
+  },
+  {
+    "id": "samsung-dryer-10kg",
+    "icon": "i-dry",
+    "rank": 35,
+    "cat": "dry",
+    "brand": "삼성전자",
+    "name": "삼성 비스포크 그랑데 AI 슬림 건조기 10kg (DV10BB8440GH)",
+    "short": "비스포크 그랑데 AI 10kg",
+    "summary": "10kg 히트펌프, 겨울 빨래를 당일 끝",
+    "price": 915000,
+    "listPrice": 1298000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "용량",
+        "10kg"
+      ],
+      [
+        "방식",
+        "히트펌프"
+      ],
+      [
+        "에너지등급",
+        "1등급"
+      ],
+      [
+        "코스",
+        "40여 종"
+      ],
+      [
+        "소음",
+        "62dB"
+      ],
+      [
+        "크기",
+        "686×984×846mm"
+      ]
+    ],
+    "reasons": "겨울에는 실내 건조가 습도와 곰팡이를 만듭니다. 10kg 히트펌프면 이불 한 장과 수건 10장을 한 번에 말립니다. AI 건조는 옷감 무게와 습도로 시간을 정해 과건조를 줄입니다.",
+    "checkpoints": [
+      "설치 공간이 폭 70cm, 깊이 90cm 필요합니다. 문 열림 여유까지 보세요.",
+      "히트펌프는 건조에 2~3시간 걸립니다. 히터식 1시간보다 느립니다.",
+      "필터를 매번 비우고, 열교환기 청소는 3개월에 한 번입니다.",
+      "배수 호스를 연결하면 물통을 비우지 않아도 됩니다. 설치 기사에게 요청하세요."
+    ],
+    "tags": [
+      "건조기",
+      "10kg",
+      "히트펌프",
+      "삼성",
+      "겨울빨래"
+    ],
+    "pair": [
+      "lg-dryer-10kg",
+      "samsung-airdresser"
+    ],
+    "image": "images/products/samsung-dryer-10kg.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/laundry.svg",
+    "affiliateUrl": "https://link.coupang.com/a/jmu9tL1Zg4",
+    "affiliateType": "partners",
+    "searchQuery": "삼성 비스포크 그랑데 AI 슬림 건조기 DV10BB8440GH",
+    "season": "winter",
+    "drawback": "설치 공간이 폭 70cm·깊이 90cm 필요하고, 건조에 2~3시간 걸립니다.",
+    "notFor": "설치 폭이 60cm로 한정된 집"
+  },
+  {
+    "id": "lg-dryer-10kg",
+    "icon": "i-dry",
+    "rank": 36,
+    "cat": "dry",
+    "brand": "LG전자",
+    "name": "LG 트롬 건조기 10kg (RH10WTA, 히트펌프)",
+    "short": "트롬 건조기 10kg",
+    "summary": "LG 서비스망과 10kg 히트펌프의 안정판",
+    "price": 869130,
+    "listPrice": 1190000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "용량",
+        "10kg"
+      ],
+      [
+        "방식",
+        "히트펌프"
+      ],
+      [
+        "에너지등급",
+        "1등급"
+      ],
+      [
+        "코스",
+        "30여 종"
+      ],
+      [
+        "소음",
+        "63dB"
+      ],
+      [
+        "무게",
+        "76kg"
+      ]
+    ],
+    "reasons": "LG는 건조기 A/S 기사 방문이 빠른 편이고 부품 값도 삼성과 비슷합니다. 10kg 히트펌프라 1회 1.5kWh 안팎으로 전기요금 부담이 적습니다. 세탁기 위에 올리는 직렬 설치도 됩니다.",
+    "checkpoints": [
+      "직렬 설치 키트가 별도입니다. 세탁기 모델과 호환되는지 확인하세요.",
+      "히트펌프 건조기는 겨울 실내 온도를 2~3도 올립니다. 좁은 공간은 환기가 필요합니다.",
+      "보증은 본체 2년, 모터 10년입니다. 연장 보증 가입 여부를 보세요.",
+      "설치 시 배수 호스 연결과 수평 조절을 요청하세요."
+    ],
+    "tags": [
+      "건조기",
+      "10kg",
+      "LG",
+      "히트펌프",
+      "직렬설치"
+    ],
+    "pair": [
+      "samsung-dryer-10kg",
+      "lg-styler"
+    ],
+    "image": "images/products/lg-dryer-10kg.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/laundry.svg",
+    "affiliateUrl": "https://link.coupang.com/a/jmvaF1WG6e",
+    "affiliateType": "partners",
+    "searchQuery": "LG 트롬 건조기 RH10WTA",
+    "season": "winter",
+    "drawback": "직렬 설치 키트가 별도이고, 히트펌프 건조라 실내 온도를 2~3도 올립니다.",
+    "notFor": "세탁기 위에 올려야 하는데 키트 호환을 확인하지 않은 분"
+  },
+  {
+    "id": "samsung-airdresser-compact",
+    "aliases": [
+      "samsung-airdresser-compact"
+    ],
+    "slug": "lg-styler-slim-s3bf",
+    "icon": "i-dry",
+    "rank": 37,
+    "cat": "dry",
+    "brand": "LG전자",
+    "name": "LG 스타일러 슬림 3벌 (S3BF, 린넨블랙)",
+    "short": "LG 스타일러 슬림 3벌",
+    "summary": "폭이 좁은 3벌 스타일러, 현관 옆에 세워 두는 관리",
+    "price": 599000,
+    "listPrice": 1420000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "S3BF"
+      ],
+      [
+        "수용량",
+        "3벌"
+      ],
+      [
+        "색상",
+        "린넨블랙"
+      ],
+      [
+        "설치",
+        "방문설치"
+      ],
+      [
+        "방식",
+        "히트펌프 건조"
+      ],
+      [
+        "부가",
+        "미세먼지 제거·탈취"
+      ]
+    ],
+    "reasons": "스타일러를 두고 싶지만 자리가 없는 집을 위한 슬림 모델입니다. 3벌이라 셔츠·니트를 돌아가며 관리하고, 현관 옆에 세워 두면 외투를 바로 넣을 수 있습니다. 정가 142만원에서 59만원대로 내려와 있어 지금 사는 쪽이 유리합니다.",
+    "checkpoints": [
+      "3벌은 셔츠 기준입니다. 두꺼운 코트는 2벌이 한계입니다.",
+      "높이가 180cm 안팎입니다. 천장 높이와 문 통과 폭을 확인하세요.",
+      "건조 기능은 제한적입니다. 젖은 옷을 말리는 용도가 아닙니다.",
+      "전용 물통이 필요하고 2주마다 비워야 합니다."
+    ],
+    "tags": [
+      "스타일러",
+      "슬림",
+      "3벌",
+      "오피스텔",
+      "LG"
+    ],
+    "pair": [
+      "lg-styler",
+      "hail-mini-dryer"
+    ],
+    "image": "images/products/samsung-airdresser-compact.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/laundry.svg",
+    "affiliateUrl": "https://link.coupang.com/a/jmvgfBB95g",
+    "affiliateType": "partners",
+    "searchQuery": "LG 스타일러 슬림 S3BF",
+    "season": "winter",
+    "drawback": "높이 180cm라 천장 높이와 문 통과 폭을 확인해야 하고, 건조 기능은 제한적입니다.",
+    "notFor": "젖은 옷을 말리는 용도로 쓰려는 분"
+  },
+  {
+    "id": "iris-futon-dryer",
+    "aliases": [
+      "iris-futon-dryer"
+    ],
+    "slug": "iris-kfk-w1-wp",
+    "icon": "i-dry",
+    "rank": 38,
+    "cat": "dry",
+    "brand": "아이리스",
+    "name": "아이리스 오야마 이불 건조기 칼라리에 트윈 노즐 (KFK-W1-WP)",
+    "short": "아이리스 이불건조기",
+    "summary": "노즐 두 개로 이불 속까지, 겨울 결로 대비",
+    "price": 157690,
+    "listPrice": 178090,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "KFK-W1-WP"
+      ],
+      [
+        "방식",
+        "온풍 노즐 이불 건조"
+      ],
+      [
+        "노즐",
+        "트윈(2구)"
+      ],
+      [
+        "색상",
+        "화이트"
+      ],
+      [
+        "부가",
+        "진드기·습기 제거 모드"
+      ],
+      [
+        "설치",
+        "바닥 거치형"
+      ]
+    ],
+    "reasons": "겨울 이불은 세탁보다 '습기'가 문제입니다. 노즐 두 개를 이불 속에 넣고 1~2시간 돌리면 속까지 마릅니다. 건조기 살 돈·자리 없이 이불·요를 관리하는 쪽이고, 장마철 없이도 결로가 심한 집에 맞습니다.",
+    "checkpoints": [
+      "이불 전체가 아니라 노즐이 닿는 부분부터 마릅니다. 중간에 한 번 뒤집으세요.",
+      "1회 1~2시간, 소비전력은 600W 안팎입니다.",
+      "노즐과 호스가 부피를 차지합니다. 보관 자리를 먼저 정하세요.",
+      "이불 외에 신발·옷장에도 쓸 수 있지만, 한 번에 한 곳만 두세요."
+    ],
+    "tags": [
+      "이불건조기",
+      "결로",
+      "아이리스",
+      "노즐",
+      "겨울"
+    ],
+    "pair": [
+      "lg-styler",
+      "samsung-airdresser"
+    ],
+    "image": "images/products/iris-futon-dryer.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/laundry.svg",
+    "affiliateUrl": "https://link.coupang.com/a/js9PZEXMc0",
+    "affiliateType": "partners",
+    "searchQuery": "아이리스 이불 건조기 KFK-W1-WP",
+    "season": "winter",
+    "drawback": "이불 전체를 한 번에 말리지는 못하고, 호스·노즐을 둘 자리가 필요합니다.",
+    "notFor": "두꺼운 이불을 통째로 말리려는 분, 보관 공간이 없는 원룸"
+  },
+  {
+    "id": "shinil-shoe-dryer",
+    "aliases": [
+      "shinil-shoe-dryer"
+    ],
+    "slug": "shinil-scd-c500ja",
+    "icon": "i-dry",
+    "rank": 39,
+    "cat": "dry",
+    "brand": "신일",
+    "name": "신일전자 신발건조기 다용도건조기 (SCD-C500JA)",
+    "short": "신일 신발건조기",
+    "summary": "젖은 신발·장갑을 다음 날 아침에",
+    "price": 95160,
+    "listPrice": 150000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "SCD-C500JA"
+      ],
+      [
+        "방식",
+        "온풍 건조"
+      ],
+      [
+        "색상",
+        "화이트·블랙"
+      ],
+      [
+        "용도",
+        "신발·장갑·모자"
+      ],
+      [
+        "타이머",
+        "자동 꺼짐"
+      ],
+      [
+        "설치",
+        "바닥 거치형"
+      ]
+    ],
+    "reasons": "겨울에는 눈·비에 젖은 신발이 다음 날까지 축축합니다. 신발 두 켤레를 세워 넣고 1~2시간 돌리면 아침에 바로 신을 수 있습니다. 장갑·모자·헬멧 안감까지 말릴 수 있어 현관에 하나 두면 겨울 내내 씁니다.",
+    "checkpoints": [
+      "가죽 신발은 저온으로 오래 말리세요. 고온은 가죽을 상하게 합니다.",
+      "신발 두 켤레 이상은 한 번에 안 들어갑니다.",
+      "냄새가 심한 신발은 건조 전에 탈취제를 뿌리세요.",
+      "필터·히터에 먼지가 쌓이면 화재 위험이 있습니다. 시즌 전 청소하세요."
+    ],
+    "tags": [
+      "신발건조기",
+      "신일",
+      "장갑",
+      "결로",
+      "현관"
+    ],
+    "pair": [
+      "lg-styler",
+      "samsung-airdresser"
+    ],
+    "image": "images/products/shinil-shoe-dryer.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/laundry.svg",
+    "affiliateUrl": "https://link.coupang.com/a/js9RffPV0e",
+    "affiliateType": "partners",
+    "searchQuery": "신일 신발건조기 SCD-C500JA",
+    "season": "winter",
+    "drawback": "신발 두 켤레가 한계이고, 가죽·등산화는 고온 건조에 약해 저온으로 오래 돌려야 합니다.",
+    "notFor": "등산화·가죽 부츠 여러 켤레를 한 번에 말리려는 분"
+  },
+  {
+    "id": "hail-mini-dryer",
+    "aliases": [
+      "hail-mini-dryer"
+    ],
+    "slug": "cuckoo-minicare-ccd-a0310aw",
+    "icon": "i-dry",
+    "rank": 40,
+    "cat": "dry",
+    "brand": "쿠쿠",
+    "name": "쿠쿠 스테인리스 드럼 미니케어 건조기 3kg (CCD-A0310AW)",
+    "short": "쿠쿠 미니케어 3kg",
+    "summary": "1인 가구·아기 옷만 골라 말리는 3kg",
+    "price": 235350,
+    "listPrice": null,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "CCD-A0310AW"
+      ],
+      [
+        "용량",
+        "3kg"
+      ],
+      [
+        "드럼",
+        "스테인리스"
+      ],
+      [
+        "색상",
+        "화이트"
+      ],
+      [
+        "설치",
+        "고객 직접설치"
+      ],
+      [
+        "형태",
+        "소형(베란다 설치 가능)"
+      ]
+    ],
+    "reasons": "10kg 건조기는 1인 가구에 과합니다. 3kg 미니 건조기는 속옷·수건·아기 옷을 매일 돌리기 좋고, 폭이 좁아 베란다에 들어갑니다. 스테인리스 드럼이라 냄새가 덜 배고, 24만원대라 본전을 뽑는 시간이 짧습니다.",
+    "checkpoints": [
+      "히터식인지 히트펌프인지 확인하세요. 히터식은 전기요금이 2배 이상입니다.",
+      "3kg은 셔츠 5장 정도입니다. 이불은 안 됩니다.",
+      "배기형이면 습한 공기를 내보낼 구멍이 필요합니다. 창문이나 배기구를 확인하세요.",
+      "고객 직접설치 상품입니다. 혼자 옮길 수 있는 무게인지 확인하세요."
+    ],
+    "tags": [
+      "미니건조기",
+      "3kg",
+      "1인가구",
+      "아기옷",
+      "쿠쿠"
+    ],
+    "pair": [
+      "samsung-dryer-10kg",
+      "samsung-airdresser-compact"
+    ],
+    "image": "images/products/hail-mini-dryer.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/laundry.svg",
+    "affiliateUrl": "https://link.coupang.com/a/jmveSIA1OS",
+    "affiliateType": "partners",
+    "searchQuery": "쿠쿠 미니케어 건조기 CCD-A0310AW",
+    "season": "winter",
+    "drawback": "3kg은 셔츠 5장 정도로 이불은 안 되고, 고객 직접설치 상품입니다.",
+    "notFor": "이불 건조가 필요한 집, 설치를 직접 하기 어려운 분"
+  },
+  {
+    "id": "lumenar-bath-wall-heater",
+    "aliases": [
+      "lumenar-bath-wall-heater"
+    ],
+    "slug": "lumenar-warmer-frame",
+    "icon": "i-spark",
+    "rank": 41,
+    "cat": "bath",
+    "brand": "루메나",
+    "name": "루메나 벽걸이 욕실 온풍기 (WARMER FRAME, 그레이시 베이지)",
+    "short": "루메나 욕실 온풍기",
+    "summary": "벽에 붙이는 3초 온풍, 샤워 전 3분",
+    "price": 129000,
+    "listPrice": 189000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "WARMER FRAME"
+      ],
+      [
+        "방식",
+        "PTC 온풍"
+      ],
+      [
+        "설치",
+        "벽걸이(무타공 옵션)"
+      ],
+      [
+        "색상",
+        "그레이시 베이지"
+      ],
+      [
+        "부가",
+        "리모컨·타이머"
+      ],
+      [
+        "안전",
+        "생활방수·과열 차단"
+      ]
+    ],
+    "reasons": "욕실 난방은 샤워 전 3~5분이면 충분합니다. 벽에 붙는 프레임형이라 바닥 자리를 차지하지 않고, 무타공으로도 달 수 있어 전세·오피스텔에서도 설치가 됩니다. 13만원대라 욕실 하나에 제대로 된 난방을 넣는 가격입니다.",
+    "checkpoints": [
+      "욕실용은 생활방수(IPX4 안팎) 등급을 꼭 확인하세요. 일반 온풍기는 습기에 약합니다.",
+      "무타공 설치는 접착력이 떨어지면 떨어질 수 있습니다. 타일 상태를 확인하세요.",
+      "콘센트 위치가 욕실 밖이면 연장선이 물에 닿지 않게 하세요.",
+      "샤워 중에는 물이 직접 닿지 않는 자리에 두세요."
+    ],
+    "tags": [
+      "욕실난방",
+      "온풍기",
+      "루메나",
+      "벽걸이",
+      "샤워"
+    ],
+    "pair": [
+      "hankyung-bath-heater",
+      "emtech-foot-warmer"
+    ],
+    "image": "images/products/lumenar-bath-wall-heater.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg",
+    "affiliateUrl": "https://link.coupang.com/a/js95nX3eou",
+    "affiliateType": "partners",
+    "searchQuery": "루메나 벽걸이 욕실 온풍기 WARMER FRAME",
+    "season": "winter",
+    "drawback": "욕실 한 칸만 데우는 용도라 거실·방에는 부족하고, 무타공 접착은 벽 상태에 따라 약합니다.",
+    "notFor": "욕실 전체를 오래 데우려는 분, 타일 벽이 아닌 자리"
+  },
+  {
+    "id": "hankyung-bath-heater",
+    "aliases": [
+      "hankyung-bath-heater"
+    ],
+    "slug": "hankyung-bath-heater-27",
+    "icon": "i-spark",
+    "rank": 42,
+    "cat": "bath",
+    "brand": "한경희생활과학",
+    "name": "한경희 3초발열 IP24 욕실 온풍기 (벽걸이형, 리모컨)",
+    "short": "한경희 욕실 온풍기",
+    "summary": "IP24 방수에 리모컨, 7만원대",
+    "price": 79900,
+    "listPrice": 129900,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "27년형 욕실온풍기"
+      ],
+      [
+        "방식",
+        "PTC 온풍"
+      ],
+      [
+        "방수",
+        "IP24"
+      ],
+      [
+        "설치",
+        "무타공 벽걸이"
+      ],
+      [
+        "조작",
+        "리모컨·전자식"
+      ],
+      [
+        "색상",
+        "화이트"
+      ]
+    ],
+    "reasons": "IP24 생활방수에 리모컨까지 넣고 7만원대입니다. 샤워 전에 리모컨으로 켜 두면 들어갈 때 따뜻하고, 전자식이라 온도·타이머 설정이 세밀합니다. 무타공 벽걸이라 전세에서도 설치 부담이 적습니다.",
+    "checkpoints": [
+      "IP24는 물보라 방수입니다. 물을 직접 뿌리거나 담그면 안 됩니다.",
+      "PTC 3초 발열이라도 욕실 전체가 데워지려면 5분은 걸립니다.",
+      "리모컨은 욕실 밖에 두면 습기로 고장이 줄어듭니다.",
+      "같은 회로에 드라이어·전기요를 함께 꽂지 마세요."
+    ],
+    "tags": [
+      "욕실난방",
+      "IP24",
+      "한경희",
+      "리모컨",
+      "무타공"
+    ],
+    "pair": [
+      "lumenar-bath-wall-heater",
+      "emtech-foot-warmer"
+    ],
+    "image": "images/products/hankyung-bath-heater.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg",
+    "affiliateUrl": "https://link.coupang.com/a/js9Zh3ZwM8",
+    "affiliateType": "partners",
+    "searchQuery": "한경희 욕실 온풍기 IP24 무타공",
+    "season": "winter",
+    "drawback": "7만원대라 출력이 크지 않아 넓은 욕실(2평 이상)에서는 효과가 약합니다.",
+    "notFor": "넓은 욕실·드레스룸을 한 번에 데우려는 분"
+  },
+  {
+    "id": "emtech-foot-warmer",
+    "aliases": [
+      "emtech-foot-warmer"
+    ],
+    "slug": "emtech-ihp-919",
+    "icon": "i-spark",
+    "rank": 43,
+    "cat": "bath",
+    "brand": "이메텍",
+    "name": "이메텍 프리미엄 풋워머 (IHP-919, 54×52cm)",
+    "short": "이메텍 풋워머",
+    "summary": "발만 데우는 8만원대, 난방비 가장 적게",
+    "price": 84000,
+    "listPrice": 109000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "IHP-919"
+      ],
+      [
+        "크기",
+        "54×52cm"
+      ],
+      [
+        "방식",
+        "전기 온열(발 난방)"
+      ],
+      [
+        "색상",
+        "그레이"
+      ],
+      [
+        "특징",
+        "저전력·타이머"
+      ],
+      [
+        "관리",
+        "커버 분리 세척"
+      ]
+    ],
+    "reasons": "발은 체온의 중심입니다. 발만 데우면 방 전체를 데우지 않고도 훨씬 덜 춥고, 소비전력도 난방기의 10분의 1 수준입니다. 이메텍은 전기요·풋워머를 오래 만들어 온 브랜드로, 8만원대면 10년 쓰는 계산이 맞습니다.",
+    "checkpoints": [
+      "발이 들어가는 구조라 신발을 신은 채로는 쓰기 어렵습니다.",
+      "커버를 세탁할 수 있는지 확인하세요. 땀이 차면 냄새가 납니다.",
+      "장시간 쓰면 발이 저릴 수 있습니다. 1~2시간마다 쉬세요.",
+      "전원선이 발에 걸리지 않게 바닥에 고정하세요."
+    ],
+    "tags": [
+      "풋워머",
+      "이메텍",
+      "발난방",
+      "저전력",
+      "재택"
+    ],
+    "pair": [
+      "lumenar-bath-wall-heater",
+      "hankyung-bath-heater"
+    ],
+    "image": "images/products/emtech-foot-warmer.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg",
+    "affiliateUrl": "https://link.coupang.com/a/js96GtPIkK",
+    "affiliateType": "partners",
+    "searchQuery": "이메텍 프리미엄 풋워머 IHP-919",
+    "season": "winter",
+    "drawback": "발만 따뜻해져 상체가 추우면 결국 다른 난방기를 켜게 되고, 발을 넣고 빼는 구조라 이동이 불편합니다.",
+    "notFor": "거실에서 여럿이 함께 쓰려는 분, 서서 일하는 자리"
+  },
+  {
+    "id": "hanil-mini-heater",
+    "aliases": [
+      "hanil-mini-heater"
+    ],
+    "slug": "hanil-hef-1000ue",
+    "icon": "i-spark",
+    "rank": 44,
+    "cat": "bath",
+    "brand": "한일",
+    "name": "한일 PTC 미니 온풍기 (HEF-1000UE, 화이트)",
+    "short": "한일 미니 온풍기",
+    "summary": "책상 위 6만원대, 손끝 난방",
+    "price": 59900,
+    "listPrice": 79900,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "HEF-1000UE"
+      ],
+      [
+        "방식",
+        "PTC 온풍"
+      ],
+      [
+        "색상",
+        "화이트"
+      ],
+      [
+        "크기",
+        "탁상형"
+      ],
+      [
+        "특징",
+        "저소음·과열 차단"
+      ],
+      [
+        "전원",
+        "220V"
+      ]
+    ],
+    "reasons": "재택·사무실 책상 위에 두는 미니 온풍기입니다. PTC라 전원을 넣으면 바로 따뜻한 바람이 나오고, 6만원대라 사무실 책상에 하나 두기 부담이 없습니다. 한일 브랜드라 A/S도 국내에서 받습니다.",
+    "checkpoints": [
+      "미니 온풍기는 손·발 가까이 대는 용도입니다. 방을 데우지 못합니다.",
+      "사무실에서 쓰면 같은 멀티탭에 모니터·노트북을 함께 꽂지 마세요.",
+      "필터가 없어 먼지가 들어가기 쉽습니다. 시즌마다 흡입구를 청소하세요.",
+      "소음이 40dB 안팎입니다. 회의 중에는 끄는 편이 좋습니다."
+    ],
+    "tags": [
+      "미니온풍기",
+      "한일",
+      "책상",
+      "사무실",
+      "PTC"
+    ],
+    "pair": [
+      "lumenar-bath-wall-heater",
+      "hankyung-bath-heater"
+    ],
+    "image": "images/products/hanil-mini-heater.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg",
+    "affiliateUrl": "https://link.coupang.com/a/js99iC6fD2",
+    "affiliateType": "partners",
+    "searchQuery": "한일 PTC 미니 온풍기 HEF-1000UE",
+    "season": "winter",
+    "drawback": "출력이 작아 상체·손만 데우는 수준이고, 방 전체 난방에는 쓸 수 없습니다.",
+    "notFor": "방 하나를 데우려는 분, 침실 취침용"
+  },
+  {
+    "id": "zespa-heating-pad",
+    "aliases": [
+      "zespa-heating-pad"
+    ],
+    "slug": "zespa-shp6751",
+    "icon": "i-spark",
+    "rank": 45,
+    "cat": "bath",
+    "brand": "제스파",
+    "name": "제스파 전기 온열 찜질기 (SHP6751, 곰돌이네이비)",
+    "short": "제스파 온열 찜질기",
+    "summary": "3만원대 국내제조, 어깨·허리·배",
+    "price": 35400,
+    "listPrice": 76000,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "SHP6751"
+      ],
+      [
+        "방식",
+        "전기 온열(면상발열)"
+      ],
+      [
+        "색상",
+        "곰돌이네이비"
+      ],
+      [
+        "용도",
+        "어깨·허리·배 찜질"
+      ],
+      [
+        "제조",
+        "국내제조"
+      ],
+      [
+        "관리",
+        "커버 분리 세척"
+      ]
+    ],
+    "reasons": "겨울철 어깨·허리 결림은 추위와 함께 옵니다. 전기 찜질기는 3만원대로, 온도 조절과 타이머가 있어 20분씩 쓰기 좋습니다. 국내제조라 안전 인증과 A/S가 확실하고, 커버를 벗겨 세탁할 수 있습니다.",
+    "checkpoints": [
+      "찜질은 20분을 넘기지 마세요. 화상 위험이 있습니다.",
+      "잠들면 자동 꺼짐이 되는지 확인하세요.",
+      "당뇨·혈액순환 질환이 있으면 사용 전에 의사와 상의하세요.",
+      "커버 세탁 후 완전히 말린 뒤 사용하세요."
+    ],
+    "tags": [
+      "찜질기",
+      "제스파",
+      "어깨",
+      "허리",
+      "국내제조"
+    ],
+    "pair": [
+      "lumenar-bath-wall-heater",
+      "hankyung-bath-heater"
+    ],
+    "image": "images/products/zespa-heating-pad.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg",
+    "affiliateUrl": "https://link.coupang.com/a/js9295xA7w",
+    "affiliateType": "partners",
+    "searchQuery": "제스파 전기 온열 찜질기 SHP6751",
+    "season": "winter",
+    "drawback": "찜질은 일시적 온감이라 난방을 대신하지 못하고, 20분 이상 쓰면 화상 위험이 있습니다.",
+    "notFor": "방을 데우려는 분, 잠들 때 켜 두려는 분"
+  },
+  {
+    "id": "hanil-electric-knee-blanket",
+    "aliases": [
+      "hanil-electric-knee-blanket"
+    ],
+    "slug": "hanil-sj-033",
+    "icon": "i-spark",
+    "rank": 46,
+    "cat": "bath",
+    "brand": "성진의료기",
+    "name": "한일전기 전기 무릎담요 (SJ-033, 80×100)",
+    "short": "한일전기 무릎담요",
+    "summary": "3만원대 무릎담요, 앉아 있는 시간을 데운다",
+    "price": 35000,
+    "listPrice": null,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "SJ-033"
+      ],
+      [
+        "크기",
+        "80×100cm"
+      ],
+      [
+        "방식",
+        "전기 온열(면상발열)"
+      ],
+      [
+        "색상",
+        "그레이"
+      ],
+      [
+        "특징",
+        "USB·저전력"
+      ],
+      [
+        "관리",
+        "컨트롤러 분리 세탁"
+      ]
+    ],
+    "reasons": "재택·독서·TV 볼 때 무릎에 덮는 전기 담요입니다. 80×100cm라 무릎과 발을 함께 덮고, 소비전력이 낮아 하루 종일 켜 둬도 부담이 적습니다. 3만원대라 소파·침대에 하나씩 두는 선택이 됩니다.",
+    "checkpoints": [
+      "무릎담요는 상체를 덮지 못합니다. 어깨가 추우면 별도 담요를 겹치세요.",
+      "USB 전원은 보조배터리 용량에 따라 사용 시간이 짧습니다.",
+      "접어서 보관할 때 열선이 꺾이지 않게 하세요.",
+      "세탁은 컨트롤러·케이블을 분리한 단독 세탁만."
+    ],
+    "tags": [
+      "무릎담요",
+      "전기담요",
+      "한일전기",
+      "재택",
+      "저전력"
+    ],
+    "pair": [
+      "lumenar-bath-wall-heater",
+      "hankyung-bath-heater"
+    ],
+    "image": "images/products/hanil-electric-knee-blanket.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg",
+    "affiliateUrl": "https://link.coupang.com/a/js974p7F2y",
+    "affiliateType": "partners",
+    "searchQuery": "한일전기 전기 무릎담요 SJ-033",
+    "season": "winter",
+    "drawback": "덮는 면적이 좁아 상체는 따뜻하지 않고, USB 전원은 출력이 낮아 금방 따뜻해지지 않습니다.",
+    "notFor": "침대에서 밤새 쓰려는 분, 넓은 면적을 덮으려는 분"
+  },
+  {
+    "id": "lounis-foot-heater",
+    "aliases": [
+      "lounis-foot-heater"
+    ],
+    "slug": "lounis-partition-foot-heater",
+    "icon": "i-spark",
+    "rank": 47,
+    "cat": "bath",
+    "brand": "루니스",
+    "name": "루니스 발난로 파티션 히터 (3면, 무릎담요 포함)",
+    "short": "루니스 발난로",
+    "summary": "3면 파티션으로 발·다리를 감싸는 난방",
+    "price": 33310,
+    "listPrice": 59900,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "3면 파티션"
+      ],
+      [
+        "방식",
+        "히팅패드(면상발열)"
+      ],
+      [
+        "구성",
+        "무릎담요 포함"
+      ],
+      [
+        "색상",
+        "그레이"
+      ],
+      [
+        "형태",
+        "발 들어가는 파티션형"
+      ],
+      [
+        "안전",
+        "과열 차단"
+      ]
+    ],
+    "reasons": "발난로는 세 면을 세워 발과 다리를 감싸는 방식이라, 같은 전력으로 온풍기보다 몸이 따뜻하게 느껴집니다. 무릎담요가 함께 와 다리까지 덮이고, 3만원대라 책상 아래·소파 앞에 두기 좋습니다.",
+    "checkpoints": [
+      "발을 넣고 나오는 구조라 의자 높이와 간격을 확인하세요.",
+      "열판에 직접 피부가 닿으면 화상 위험이 있습니다. 양말을 신으세요.",
+      "무릎담요는 세탁 가능 여부를 확인하세요.",
+      "3면이 열리므로 벽과 10cm 이상 띄워 두세요."
+    ],
+    "tags": [
+      "발난로",
+      "파티션",
+      "루니스",
+      "무릎담요",
+      "책상"
+    ],
+    "pair": [
+      "lumenar-bath-wall-heater",
+      "hankyung-bath-heater"
+    ],
+    "image": "images/products/lounis-foot-heater.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg",
+    "affiliateUrl": "https://link.coupang.com/a/js90IZuJNY",
+    "affiliateType": "partners",
+    "searchQuery": "루니스 발난로 파티션 히터",
+    "season": "winter",
+    "drawback": "발을 넣고 있어야 효과가 있고, 열판이 뜨거워 맨발로 오래 두면 화상 위험이 있습니다.",
+    "notFor": "서서 일하는 자리, 거실 전체 난방"
+  },
+  {
+    "id": "hankyung-heated-cushion",
+    "aliases": [
+      "hankyung-heated-cushion"
+    ],
+    "slug": "hankyung-hp-400r",
+    "icon": "i-spark",
+    "rank": 48,
+    "cat": "bath",
+    "brand": "한경희생활과학",
+    "name": "한경희 실리콘 양면 발열 USB 온열 방석 (HP-400R)",
+    "short": "한경희 온열 방석",
+    "summary": "USB로 데우는 40cm 방석, 의자 한 자리",
+    "price": 29900,
+    "listPrice": 69900,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "HP-400R"
+      ],
+      [
+        "크기",
+        "400×400×20mm"
+      ],
+      [
+        "방식",
+        "실리콘 면상발열(USB)"
+      ],
+      [
+        "색상",
+        "그레이"
+      ],
+      [
+        "전원",
+        "USB"
+      ],
+      [
+        "관리",
+        "커버 분리 세탁"
+      ]
+    ],
+    "reasons": "의자에 앉아 있는 시간이 긴 사람에게 방석 하나가 난방기보다 실효가 있습니다. 실리콘 발열체라 접혀도 무리가 없고, USB 전원이라 사무실·차 안에서도 씁니다. 3만원대라 하나 사 두면 겨울 내내 씁니다.",
+    "checkpoints": [
+      "USB 전원은 5V·2A 이상 포트에서 제대로 작동합니다.",
+      "40cm 방석이라 엉덩이만 덮습니다. 허리는 별도로 보세요.",
+      "보조배터리로 쓰면 용량에 따라 2~4시간입니다.",
+      "커버 세탁 후 발열부가 완전히 마르도록 하세요."
+    ],
+    "tags": [
+      "온열방석",
+      "USB",
+      "한경희",
+      "사무실",
+      "의자"
+    ],
+    "pair": [
+      "lumenar-bath-wall-heater",
+      "hankyung-bath-heater"
+    ],
+    "image": "images/products/hankyung-heated-cushion.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg",
+    "affiliateUrl": "https://link.coupang.com/a/js94iEd8hw",
+    "affiliateType": "partners",
+    "searchQuery": "한경희 USB 온열 방석 HP-400R",
+    "season": "winter",
+    "drawback": "엉덩이만 따뜻해지고, USB 출력이 낮아 최고 온도까지 오래 걸립니다.",
+    "notFor": "방 전체를 데우려는 분, 허리·어깨까지 따뜻하게 하려는 분"
+  },
+  {
+    "id": "alocoria-hand-warmer",
+    "aliases": [
+      "alocoria-hand-warmer"
+    ],
+    "slug": "alocoria-wm503",
+    "icon": "i-spark",
+    "rank": 49,
+    "cat": "bath",
+    "brand": "알로코리아",
+    "name": "알로코리아 충전식 손난로 보조배터리 알밤 (WM503)",
+    "short": "알로코리아 손난로",
+    "summary": "손난로 겸 보조배터리, 2만원대",
+    "price": 25300,
+    "listPrice": 86330,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "WM503"
+      ],
+      [
+        "방식",
+        "충전식 전기 손난로"
+      ],
+      [
+        "부가",
+        "보조배터리 겸용"
+      ],
+      [
+        "색상",
+        "베이지"
+      ],
+      [
+        "구성",
+        "C타입 케이블 포함"
+      ],
+      [
+        "특징",
+        "3단 온도"
+      ]
+    ],
+    "reasons": "충전식 손난로는 출퇴근·등하교길에 가장 실용적인 방한템입니다. 알밤은 손난로로 쓰다가 보조배터리로도 쓸 수 있고, 3단 온도 조절에 C타입 충전이라 케이블을 따로 살 필요가 없습니다. 2만원대라 하나씩 들고 다니기 좋습니다.",
+    "checkpoints": [
+      "충전식은 2~3년 쓰면 배터리가 줄어듭니다. 교체가 안 되는 제품입니다.",
+      "최고 온도는 50도 안팎입니다. 얇은 장갑 위로 쥐세요.",
+      "비행기 기내 반입 용량 기준을 확인하세요.",
+      "여름에는 보조배터리로만 쓰게 되니 방전 상태로 보관하지 마세요."
+    ],
+    "tags": [
+      "손난로",
+      "충전식",
+      "알로코리아",
+      "보조배터리",
+      "출퇴근"
+    ],
+    "pair": [
+      "lumenar-bath-wall-heater",
+      "hankyung-bath-heater"
+    ],
+    "image": "images/products/alocoria-hand-warmer.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg",
+    "affiliateUrl": "https://link.coupang.com/a/js9105R8Fw",
+    "affiliateType": "partners",
+    "searchQuery": "알로코리아 충전식 손난로 알밤 WM503",
+    "season": "winter",
+    "drawback": "배터리 일체형이라 수명이 다하면 교체가 안 되고, 최고 온도는 난방기만큼 뜨겁지 않습니다.",
+    "notFor": "장시간 야외 작업, 온열이 오래 지속되어야 하는 분"
+  },
+  {
+    "id": "glenfield-heated-scarf",
+    "aliases": [
+      "glenfield-heated-scarf"
+    ],
+    "slug": "glenfield-shs-01",
+    "icon": "i-spark",
+    "rank": 50,
+    "cat": "bath",
+    "brand": "글랜필드",
+    "name": "글랜필드 발열목도리 (SHS-01, 보조배터리 포함)",
+    "short": "글랜필드 발열목도리",
+    "summary": "목만 데우는 2만원대, 출근길 필수",
+    "price": 25100,
+    "listPrice": 58500,
+    "priceSource": "쿠팡 판매가 · 2026-12-14 확인",
+    "checkedAt": "2026-12-14",
+    "specs": [
+      [
+        "모델",
+        "SHS-01"
+      ],
+      [
+        "방식",
+        "나노그래핀 열선"
+      ],
+      [
+        "구성",
+        "목도리+보조배터리"
+      ],
+      [
+        "색상",
+        "아이보리"
+      ],
+      [
+        "온도",
+        "3단 조절"
+      ],
+      [
+        "관리",
+        "열선부 분리 후 손세탁"
+      ]
+    ],
+    "reasons": "목을 데우면 같은 기온에서 훨씬 덜 춥습니다. 발열목도리는 보조배터리를 넣고 3단으로 온도를 조절하는 방식이라, 자전거·오토바이·새벽 배달처럼 바람을 맞는 이동에 특히 유용합니다. 2만원대라 하나 사 두면 겨울 내내 씁니다.",
+    "checkpoints": [
+      "보조배터리 포함 여부를 확인하세요. 없는 제품이 더 많습니다.",
+      "열선이 들어 있어 세탁은 손세탁만, 완전히 말린 뒤 전원을 넣으세요.",
+      "3단 최고 온도는 45~50도입니다. 목에 직접 대면 오래 쓰지 마세요.",
+      "배터리 무게가 목에 걸립니다. 주머니형인지 확인하세요."
+    ],
+    "tags": [
+      "발열목도리",
+      "글랜필드",
+      "방한",
+      "출퇴근",
+      "보조배터리"
+    ],
+    "pair": [
+      "lumenar-bath-wall-heater",
+      "hankyung-bath-heater"
+    ],
+    "image": "images/products/glenfield-heated-scarf.jpg",
+    "imageReady": true,
+    "fallback": "images/fallback/heat.svg",
+    "affiliateUrl": "https://link.coupang.com/a/jtaaBImAQm",
+    "affiliateType": "partners",
+    "searchQuery": "글랜필드 발열목도리 SHS-01",
+    "season": "winter",
+    "drawback": "열선·배터리 무게가 목에 걸리고, 세탁이 자유롭지 않아 땀·냄새 관리가 번거롭습니다.",
+    "notFor": "세탁을 자주 해야 하는 분, 목에 무게가 부담인 분"
+  }
+];
 })();
