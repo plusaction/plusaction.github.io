@@ -2,7 +2,7 @@
 > 쇼츠·릴스에서 반복해 본 일본 주방·홈 아이템 30가지를 실제 쿠팡 판매가와 사진으로 정리한 큐레이션. 가격 기준 2026-12-11, 5개 분류 각 10개, 세트 6가지, 비교 가이드 5편.
 
 - 사이트: https://plusaction.github.io/japan-shorts-30/
-- 상품 수: 50개 / 가격 범위 7,800원~151,190원 / 합계 1,788,190원
+- 상품 수: 50개 / 가격 범위 7,800원~151,190원 / 합계 1,791,050원
 - 링크: 쿠팡 파트너스(AF8029035) 상품 단축 링크 50개(전 상품 개별 상품 페이지).
 - 가격·재고는 쿠팡 쿠폰과 재고에 따라 달라집니다. 매일 아침 점검에서 갱신합니다.
 
@@ -41,9 +41,9 @@
 - 이와노 반달 도마 D형 — 49,500원 · 반달형 고무 도마, 싱크대에 세워 보관 · https://plusaction.github.io/japan-shorts-30/#p=jp-iwano-elastomer-board
 - 이와키 팩&레인지 3종 — 46,900원 · 200ml 4개 + 500ml 2개 + 1.2L · https://plusaction.github.io/japan-shorts-30/#p=iwaki-pack3
 - 이와키 내열유리 7개 세트 — 45,620원 · 반찬·국·소분까지 한 번에 · https://plusaction.github.io/japan-shorts-30/#p=iwaki-7set
+- 무인양품 스테인리스 트레이 S — 43,560원 · 주방·욕실 공통으로 쓰는 스텐 트레이 · https://plusaction.github.io/japan-shorts-30/#p=jp-muji-steel-tray-s
 - 야마자키 자석 우산꽂이 — 41,290원 · 현관 철제 문에 붙이는 우산꽂이 · https://plusaction.github.io/japan-shorts-30/#p=yamazaki-umbrella-stand
 - 야마자키 세로형 티슈케이스 — 40,900원 · 각티슈를 세워 두는 스틸 케이스 · https://plusaction.github.io/japan-shorts-30/#p=yamazaki-tissue-case
-- 무인양품 스테인리스 트레이 S — 40,700원 · 주방·욕실 공통으로 쓰는 스텐 트레이 · https://plusaction.github.io/japan-shorts-30/#p=jp-muji-steel-tray-s
 - 이와키 내열유리 4P — 40,010원 · 4개 구성으로 반찬·국을 나눕니다 · https://plusaction.github.io/japan-shorts-30/#p=iwaki-4p
 - 야마자키 케이블 박스 — 39,420원 · 멀티탭과 선을 한 상자에 숨깁니다 · https://plusaction.github.io/japan-shorts-30/#p=yamazaki-cable-box
 - 야마자키 자석 조미료통 타워 — 39,200원 · 냉장고 옆면에 붙여 조리대를 비웁니다 · https://plusaction.github.io/japan-shorts-30/#p=yamazaki-magnet-spice-rack
