@@ -198,7 +198,7 @@
     { id: 'shimomura-slicer', cat: 'tools', rank: 9, icon: 'i-knife',
       brand: '시모무라', name: '시모무라 야채공방 채칼 4종 + 케이스 + 안전홀더 세트',
       short: '시모무라 야채공방 채칼 세트', summary: '무채·채썰기를 3초에',
-      price: 13500, listPrice: 0, priceSource: '쿠팡 판매가 · 2026-12-16 확인',
+      price: 15900, listPrice: 20000, priceSource: '쿠팡 판매가 · 2026-12-16 확인',
       checkedAt: '2026-12-16', shipping: '로켓직구', badge: 'shorts', hot: 4,
       hotNote: '당근 무채 쇼츠에서 반복 등장', keywords: ['채칼', '시모무라', '야채손질'],
       specs: [['재질', 'ABS + 스테인리스 날'], ['구성', '날 4종·케이스·홀더'], ['세척', '손세척'], ['색상', '화이트']],
