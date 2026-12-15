@@ -210,3 +210,17 @@ footer .small{font-size:12px;color:var(--faint)}
   body.has-sticky{padding-bottom:84px}
   .sticky-cta{display:block;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:50;background:var(--accent);color:#fff;text-align:center;font-weight:800;font-size:16px;padding:16px;border-radius:16px;box-shadow:0 10px 28px rgba(0,0,0,.25)}
 }
+
+/* 2026-12-15 개선 5가지 */
+.trust-strip{margin:14px 0 0;padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:var(--cream-soft);color:var(--muted);font-size:13.5px;line-height:1.7}
+.trust-strip a,.trust-note a,.return-box a{color:var(--accent);font-weight:700;border-bottom:1px solid var(--accent-soft)}
+.trust-note{margin:12px 0 0;color:var(--muted);font-size:13px;line-height:1.7}
+.rep-grid{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.rep-grid a{display:block;height:100%;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px;transition:transform .2s,box-shadow .2s}
+.rep-grid a:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(120,90,50,.10)}
+.rep-cat{display:inline-block;margin-bottom:8px;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:12px;font-weight:700}
+.rep-title{display:block;font-size:16.5px;font-weight:800;line-height:1.4;letter-spacing:-.02em;word-break:keep-all}
+.return-box{margin:2.2em 0;padding:20px 24px;border-radius:20px;background:linear-gradient(135deg,var(--cream-soft),#fbf3e4);border:1px solid var(--line)}
+.return-box h2{margin:0 0 8px;font-size:17px;font-weight:800}
+.return-box p{margin:0;color:var(--muted);font-size:15px}
+@media (max-width:720px){.rep-grid{grid-template-columns:1fr}}
