@@ -106,12 +106,18 @@
     return out;
   }
 
-  function cardHTML(p) {
+  /* 첫 화면에서 바로 보이는 카드 4개는 즉시 로드(LCP), 나머지는 화면에 가까워질 때 로드 */
+  function imgLoad(i) {
+    return i < 4 ? 'loading="eager" fetchpriority="high" decoding="async"'
+                 : 'loading="lazy" decoding="async"';
+  }
+
+  function cardHTML(p, i) {
     var inCm = state.compare.indexOf(p.id) > -1;
     var s = spec(p), off = offRate(p), f = featTxt(p), u = unit(p);
     return '<article class="card" data-card="' + p.id + '">' +
       '<div class="ph"><a href="#p=' + p.id + '" aria-label="' + esc(p.short) + '">' +
-      '<img src="' + p.image + '" alt="' + esc(p.short) + '" loading="lazy" width="492" height="492"></a>' +
+      '<img src="' + p.image + '" alt="' + esc(p.short) + '" ' + imgLoad(i) + ' width="492" height="492"></a>' +
       '<span class="badge">' + esc((p.keywords && p.keywords[0]) || catName(p.cat)) + '</span>' +
       (s.perSheetTxt ? '<span class="psheet" title="1매당 단가">매당 ' + esc(s.perSheetTxt) + '</span>' : '') +
       '</div>' +
@@ -238,14 +244,16 @@
       }).concat(rest.map(function (x) { return '<tr><th>' + esc(x[0]) + '</th><td>' + esc(x[1]) + '</td></tr>'; })).join('') + '</table></div>' +
       '<div class="m-sec"><h4>함께 보면 좋은 상품</h4><div class="m-pair">' + (p.pair || []).map(function (id) {
         var q = byId(id); if (!q) return '';
-        return '<button type="button" data-detail="' + q.id + '"><img src="' + q.image + '" alt="' + esc(q.short) + '"><span>' + esc(q.short) + '<br>' + won(q.price) + '</span></button>';
+        return '<button type="button" data-detail="' + q.id + '"><img src="' + q.image + '" alt="' + esc(q.short) +
+          '" width="492" height="492" loading="lazy" decoding="async"><span>' + esc(q.short) + '<br>' + won(q.price) + '</span></button>';
       }).join('') + '</div></div>';
   }
 
   function cmpHTML() {
     var ps = state.compare.map(byId).filter(Boolean);
     var pics = '<tr class="cmp-pics"><th></th>' + ps.map(function (p) {
-      return '<td>' + (p.image ? '<img class="cmp-pic" src="' + esc(p.image) + '" alt="' + esc(p.short) + '" loading="lazy" decoding="async" onerror="this.remove();">' : '') + '</td>';
+      return '<td>' + (p.image ? '<img class="cmp-pic" src="' + esc(p.image) + '" alt="' + esc(p.short) +
+        '" width="492" height="492" loading="lazy" decoding="async" onerror="this.remove();">' : '') + '</td>';
     }).join('') + '</tr>';
     var rows = [
       ['확인 판매가', function (p) { return won(p.price); }],
@@ -329,7 +337,7 @@
     }
     var chip = t.closest('button.chip[data-cat]');
     if (chip) {
-      state.cat = chip.getAttribute('data-cat'); state.q = ''; var s = $('search'); if (s) s.value = '';
+      state.cat = chip.getAttribute('data-cat'); setSearch('', true); var s = $('search'); if (s) s.value = '';
       render(); if (window.trackEvent && chip.hasAttribute('data-from')) {
         window.trackEvent('guide_pick', { target_cat: state.cat, source: chip.getAttribute('data-from') || 'front' });
       }
@@ -340,7 +348,7 @@
     var jp = t.closest('[data-jump]');
     if (jp) {
       e.preventDefault();
-      state.cat = jp.getAttribute('data-jump'); state.mode = modeOf(state.cat); state.price = 'all'; state.q = '';
+      state.cat = jp.getAttribute('data-jump'); state.mode = modeOf(state.cat); state.price = 'all'; setSearch('', true);
       var s2 = $('search'); if (s2) s2.value = '';
       render(); scrollToGrid();
       if (window.trackEvent) window.trackEvent('guide_pick', { target_cat: state.cat, source: jp.getAttribute('data-from') || 'question' });
@@ -373,7 +381,18 @@
     if (q) { state.q = q.slice(0, 60); var s = $('search'); if (s) s.value = state.q; }
   }
 
-  $('search').addEventListener('input', function (e) { state.q = e.target.value; render(); });
+  /* 검색은 120ms 디바운스 — 타이핑 중 47개 카드를 매 글자마다 다시 그리지 않는다 */
+  var searchT = null;
+  function setSearch(v, now) {
+    if (searchT) { clearTimeout(searchT); searchT = null; }
+    if (now) { state.q = v; return; }
+    searchT = setTimeout(function () { searchT = null; state.q = v; render(); }, 120);
+  }
+  $('search').addEventListener('input', function (e) { setSearch(e.target.value, false); });
+  $('search').addEventListener('search', function (e) { setSearch(e.target.value, true); render(); });
+  $('search').addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') { e.preventDefault(); setSearch(e.target.value, true); render(); }
+  });
   $('sort').addEventListener('change', function (e) { state.sort = e.target.value; render(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeModal(); });
   window.addEventListener('hashchange', route);

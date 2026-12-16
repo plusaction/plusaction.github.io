@@ -55,7 +55,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/lottien-blue-40.jpg",
+  "image": "images/lottien-blue-40.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsV7AZlnuC",
   "searchQuery": "로띠앙 센시티브 플러셔블 블루 40매 (10팩)",
   "rank": 1
@@ -111,7 +111,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/lottien-green-60.jpg",
+  "image": "images/lottien-green-60.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsVQwQRYBM",
   "searchQuery": "로띠앙 센시티브 플러셔블 그린 60매 (10팩)",
   "rank": 2
@@ -167,7 +167,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/lottien-beige-80.jpg",
+  "image": "images/lottien-beige-80.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsV8CdUZ3I",
   "searchQuery": "로띠앙 비데 물티슈 베이지 80매 캡형 (10팩)",
   "rank": 3
@@ -223,7 +223,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/lottien-beige-25.jpg",
+  "image": "images/lottien-beige-25.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsV9FYtwQu",
   "searchQuery": "로띠앙 센시티브 플러셔블 베이지 25매 휴대용 캡형 (20팩)",
   "rank": 4
@@ -279,7 +279,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/lottien-green-20.jpg",
+  "image": "images/lottien-green-20.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWax97wNE",
   "searchQuery": "로띠앙 센시티브 플러셔블 그린 20매 휴대용 캡형 (20팩)",
   "rank": 5
@@ -335,7 +335,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/lottien-blue-10.jpg",
+  "image": "images/lottien-blue-10.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWbiVUj6q",
   "searchQuery": "로띠앙 센시티브 플러셔블 블루 10매 휴대용 (40팩)",
   "rank": 6
@@ -391,7 +391,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/lottien-beige-30.jpg",
+  "image": "images/lottien-beige-30.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWb2CY4ES",
   "searchQuery": "로띠앙 센시티브 플러셔블 베이지 30매 휴대용 캡형 (20팩)",
   "rank": 7
@@ -447,7 +447,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/econic-green-emboss-80.jpg",
+  "image": "images/econic-green-emboss-80.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWdcBuxeC",
   "searchQuery": "에코닉 그린 엠보싱 80매 60gsm (10팩)",
   "rank": 8
@@ -503,7 +503,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/econic-green-embossplus-80.jpg",
+  "image": "images/econic-green-embossplus-80.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWdTCCOU8",
   "searchQuery": "에코닉 그린 엠보싱플러스 80매 60gsm (10팩)",
   "rank": 9
@@ -559,7 +559,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/econic-green-80.jpg",
+  "image": "images/econic-green-80.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWeSWuPAW",
   "searchQuery": "에코닉 그린 80매 40gsm (10팩)",
   "rank": 10
@@ -615,7 +615,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/econic-green-100.jpg",
+  "image": "images/econic-green-100.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWfGahP7k",
   "searchQuery": "에코닉 그린 100매 40gsm (10팩)",
   "rank": 11
@@ -671,7 +671,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/econic-green-cap-30.jpg",
+  "image": "images/econic-green-cap-30.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWgyyJ2vQ",
   "searchQuery": "에코닉 그린 30매 40gsm 캡형 휴대용 (20팩)",
   "rank": 12
@@ -727,7 +727,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/econic-green-cap-20.jpg",
+  "image": "images/econic-green-cap-20.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWhjswSYK",
   "searchQuery": "에코닉 그린 20매 40gsm 캡형 휴대용 (10팩)",
   "rank": 13
@@ -783,7 +783,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/econic-green-cap-40.jpg",
+  "image": "images/econic-green-cap-40.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWh52oY4y",
   "searchQuery": "에코닉 그린 40매 40gsm 캡형 휴대용 (20팩)",
   "rank": 14
@@ -839,7 +839,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/econic-brown-80.jpg",
+  "image": "images/econic-brown-80.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWjtioIoK",
   "searchQuery": "에코닉 브라운 80매 40gsm (10팩)",
   "rank": 15
@@ -895,7 +895,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/econic-brown-emboss-80.jpg",
+  "image": "images/econic-brown-emboss-80.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWkdo2HL2",
   "searchQuery": "에코닉 브라운 엠보싱 80매 60gsm (10팩)",
   "rank": 16
@@ -951,7 +951,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/econic-brown-embossplus-80.jpg",
+  "image": "images/econic-brown-embossplus-80.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWkYaujfg",
   "searchQuery": "에코닉 브라운 엠보싱플러스 80매 60gsm (10팩)",
   "rank": 17
@@ -1007,7 +1007,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/econic-brown-cap-20.jpg",
+  "image": "images/econic-brown-cap-20.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWlJ1jILA",
   "searchQuery": "에코닉 브라운 20매 40gsm 캡형 휴대용 (10팩)",
   "rank": 18
@@ -1063,7 +1063,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/econic-brown-cap-30-60.jpg",
+  "image": "images/econic-brown-cap-30-60.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWmskJcJ2",
   "searchQuery": "에코닉 브라운 엠보싱 30매 60gsm 캡형 (10팩)",
   "rank": 19
@@ -1119,7 +1119,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/econic-brown-cap-40.jpg",
+  "image": "images/econic-brown-cap-40.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWnch6g68",
   "searchQuery": "에코닉 브라운 40매 40gsm 캡형 휴대용 (10팩)",
   "rank": 20
@@ -1175,7 +1175,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/econic-brown-cap-30-40.jpg",
+  "image": "images/econic-brown-cap-30-40.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWnZx7O5A",
   "searchQuery": "에코닉 브라운 30매 40gsm 캡형 휴대용 (10팩)",
   "rank": 21
@@ -1231,7 +1231,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/lottieen-pure-purple-100.jpg",
+  "image": "images/lottieen-pure-purple-100.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWo1OaIzk",
   "searchQuery": "로티엔 퓨어 퍼플 100매 40g (10팩)",
   "rank": 22
@@ -1287,7 +1287,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/lottieen-white-blue-80.jpg",
+  "image": "images/lottieen-white-blue-80.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWpI7HEbI",
   "searchQuery": "로티엔 화이트 블루 80매 55g (10팩)",
   "rank": 23
@@ -1343,7 +1343,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/lottieen-daily-blue-100.jpg",
+  "image": "images/lottieen-daily-blue-100.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWqsNfgS4",
   "searchQuery": "로티엔 데일리 블루 100매 35g (10팩)",
   "rank": 24
@@ -1399,7 +1399,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/lottieen-white-grey-100.jpg",
+  "image": "images/lottieen-white-grey-100.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWrb1WrCe",
   "searchQuery": "로티엔 화이트 그레이 100매 55g (10팩)",
   "rank": 25
@@ -1455,7 +1455,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/lottieen-origin-mint-80.jpg",
+  "image": "images/lottieen-origin-mint-80.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWrW0BKOy",
   "searchQuery": "로티엔 오리진 민트 80매 45g (10팩)",
   "rank": 26
@@ -1511,7 +1511,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/lottieen-origin-beige-100.jpg",
+  "image": "images/lottieen-origin-beige-100.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWsHJTrs4",
   "searchQuery": "로티엔 오리진 베이지 100매 45g (10팩)",
   "rank": 27
@@ -1567,7 +1567,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/lottieen-pure-green-80.jpg",
+  "image": "images/lottieen-pure-green-80.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWtnt6c3M",
   "searchQuery": "로티엔 퓨어 그린 80매 40g (10팩)",
   "rank": 28
@@ -1623,7 +1623,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/lottieen-daily-blue-100-30.jpg",
+  "image": "images/lottieen-daily-blue-100-30.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWt6tIoi4",
   "searchQuery": "로티엔 데일리 블루 100매 35g (30팩)",
   "rank": 29
@@ -1679,7 +1679,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/bulk-pure-pink-40-1000.jpg",
+  "image": "images/bulk-pure-pink-40-1000.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWz9KmF52",
   "searchQuery": "로티엔 퓨어 핑크 40매 1,000개 판촉용",
   "rank": 30
@@ -1735,7 +1735,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/bulk-pure-pink-cap-35-300.jpg",
+  "image": "images/bulk-pure-pink-cap-35-300.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWzn51Ciy",
   "searchQuery": "로티엔 퓨어 핑크 캡형 35매 300개 판촉용",
   "rank": 31
@@ -1791,7 +1791,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/bulk-pure-yellow-30-1000.jpg",
+  "image": "images/bulk-pure-yellow-30-1000.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWyHhhP2W",
   "searchQuery": "로티엔 퓨어 옐로우 30매 1,000개 판촉용",
   "rank": 32
@@ -1847,7 +1847,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/bulk-pure-green-cap-20-300.jpg",
+  "image": "images/bulk-pure-green-cap-20-300.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWximr7PU",
   "searchQuery": "로티엔 퓨어 그린 캡형 20매 300개 판촉용",
   "rank": 33
@@ -1903,7 +1903,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/bulk-pure-green-20-1000.jpg",
+  "image": "images/bulk-pure-green-20-1000.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWxZlIEZU",
   "searchQuery": "로티엔 퓨어 그린 20매 1,000개 판촉용",
   "rank": 34
@@ -1959,7 +1959,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/bulk-pure-beige-10-1000.jpg",
+  "image": "images/bulk-pure-beige-10-1000.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWvfuBMn6",
   "searchQuery": "로티엔 퓨어 베이지 10매 1,000개 판촉용",
   "rank": 35
@@ -2015,7 +2015,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/bulk-pure-green-10-1000.jpg",
+  "image": "images/bulk-pure-green-10-1000.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWv0q7JVR",
   "searchQuery": "로티엔 퓨어 그린 10매 1,000개 판촉용",
   "rank": 36
@@ -2071,7 +2071,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/bulk-white-10-1000.jpg",
+  "image": "images/bulk-white-10-1000.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWwH8dnlA",
   "searchQuery": "그린페이퍼에코 판촉 물티슈 화이트 10매 1,000개",
   "rank": 37
@@ -2127,7 +2127,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/bulk-lottien-beige-30-1000.jpg",
+  "image": "images/bulk-lottien-beige-30-1000.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWATkSIfI",
   "searchQuery": "로띠앙 센시티브 플러셔블 베이지 30매 1,000개 판촉용",
   "rank": 38
@@ -2183,7 +2183,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/bulk-white-blue-80-125.jpg",
+  "image": "images/bulk-white-blue-80-125.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWBQlszLg",
   "searchQuery": "로티엔 화이트 블루 80매 125개 업소용",
   "rank": 39
@@ -2239,7 +2239,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/bulk-origin-mint-80-120.jpg",
+  "image": "images/bulk-origin-mint-80-120.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWCyOzHGe",
   "searchQuery": "로티엔 오리진 민트 80매 120개 업소용",
   "rank": 40
@@ -2295,7 +2295,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/bulk-origin-beige-100-125.jpg",
+  "image": "images/bulk-origin-beige-100-125.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWDhsm1u0",
   "searchQuery": "로티엔 오리진 베이지 100매 125개 업소용",
   "rank": 41
@@ -2351,7 +2351,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/bulk-daily-blue-100-120.jpg",
+  "image": "images/bulk-daily-blue-100-120.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWDX28RFY",
   "searchQuery": "로티엔 데일리 블루 100매 120개 업소용",
   "rank": 42
@@ -2407,7 +2407,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/bulk-white-brown-100-120.jpg",
+  "image": "images/bulk-white-brown-100-120.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWEKLCsMu",
   "searchQuery": "로티엔 화이트 브라운 100매 120개 업소용",
   "rank": 43
@@ -2463,7 +2463,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/bulk-pure-green-80-120.jpg",
+  "image": "images/bulk-pure-green-80-120.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWFt8jGFM",
   "searchQuery": "로티엔 퓨어 그린 80매 120개 업소용",
   "rank": 44
@@ -2519,7 +2519,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/bulk-pure-purple-100-120.jpg",
+  "image": "images/bulk-pure-purple-100-120.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWGecz0MK",
   "searchQuery": "로티엔 퓨어 퍼플 100매 120개 업소용",
   "rank": 45
@@ -2575,7 +2575,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/bulk-white-navy-80-120.jpg",
+  "image": "images/bulk-white-navy-80-120.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWGXX1VG8",
   "searchQuery": "로티엔 화이트 네이비 80매 120개 업소용",
   "rank": 46
@@ -2631,7 +2631,7 @@ window.PRODUCTS=[
   "shipping": "배송비는 상품 페이지 확인",
   "reviews": 0,
   "rating": null,
-  "image": "images/bulk-white-grey-100-125.jpg",
+  "image": "images/bulk-white-grey-100-125.webp",
   "affiliateUrl": "https://link.coupang.com/a/jsWHFO6Obs",
   "searchQuery": "로티엔 화이트 그레이 100매 125개 업소용",
   "rank": 47
