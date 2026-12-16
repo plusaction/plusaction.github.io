@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""IndexNow 일괄 전송 — plusaction.github.io 제휴 사이트 9개.
+"""IndexNow 일괄 전송 — plusaction.github.io 제휴 사이트 10개 + 로띠앙 별도 사이트 1개.
 
 사용법
-  python3 projects/plusaction-root/scripts/notify_indexnow.py                  # 9개 사이트 전체
+  python3 projects/plusaction-root/scripts/notify_indexnow.py                  # 11개 사이트 전체
   python3 projects/plusaction-root/scripts/notify_indexnow.py season-home-30    # 한 사이트만
+  python3 projects/plusaction-root/scripts/notify_indexnow.py lottien-curation  # 로띠앙 사이트만
   python3 projects/plusaction-root/scripts/notify_indexnow.py --dry-run         # 전송 없이 URL만 확인
 
 동작
@@ -45,6 +46,8 @@ SITES = {
     "car-gear-50": REPO_ROOT / "car-gear-50" / "sitemap.xml",
     "pet-premium-50": REPO_ROOT / "pet-premium-50" / "sitemap.xml",
     "camping-gear-50": REPO_ROOT / "camping-gear-50" / "sitemap.xml",
+    # 별도 운영 사이트(기존 10개와 분리) — 배포 때 이 slug 로 부른다
+    "lottien-curation": REPO_ROOT / "lottien-curation" / "sitemap.xml",
 }
 
 LOC_RE = re.compile(r"<loc>\s*([^<\s]+)\s*</loc>")
