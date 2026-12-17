@@ -1,6 +1,6 @@
 // 플러스저널 측정. GA4 측정 ID(G-...)를 넣으면 방문·클릭 측정이 켜진다.
 // ID가 비어 있으면 아무것도 전송하지 않는다. 개인정보는 수집하지 않는다.
-var GA_MEASUREMENT_ID = "";
+var GA_MEASUREMENT_ID = "G-9CE5P9TY5P";
 (function(){
   window.dataLayer = window.dataLayer || [];
   function gtag(){ window.dataLayer.push(arguments); }
