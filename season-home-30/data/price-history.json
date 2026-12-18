@@ -7,7 +7,8 @@
 902730
 ],
 "boguk-water-mat": [
-349000
+349000,
+314100
 ],
 "bosch-dishwasher": [
 665090
@@ -45,7 +46,8 @@
 "emtech-foot-warmer": [
 84000,
 71900,
-85280
+85280,
+76900
 ],
 "everybot-trispin-pro-ts800": [
 575040
@@ -131,7 +133,8 @@
 "lg-hydrotower-26": [
 1180070,
 1180000,
-1210000
+1210000,
+1165800
 ],
 "lg-rd20gng-objet": [
 1350000
@@ -141,11 +144,13 @@
 ],
 "lounis-foot-heater": [
 33310,
-33650
+33650,
+35700
 ],
 "lumenar-bath-wall-heater": [
 129000,
-127000
+127000,
+117410
 ],
 "minix-mndw110g": [
 306240
@@ -215,7 +220,8 @@
 "shinil-heating-humidifier": [
 71980,
 71830,
-71600
+71600,
+71520
 ],
 "shinil-hyperair-27l-27": [
 258000
@@ -252,6 +258,7 @@
 ],
 "zojirushi-heating-humidifier": [
 280790,
-280570
+280570,
+289520
 ]
 }
