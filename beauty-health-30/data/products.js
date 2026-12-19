@@ -1,5 +1,5 @@
 /* 뷰티·건기식 30 — 상품 데이터
- * 가격 확인일: 2026-12-18 (쿠팡 실제 판매가)
+ * 가격 확인일: 2026-12-19 (쿠팡 실제 판매가)
  * affiliateUrl 은 쿠팡 파트너스 단축 링크(link.coupang.com/a/..., ID AF8029035),
  * image 는 images/{id}.jpg 에 내려받아 둔 실제 상품 이미지입니다.
  * 정가(listPrice)는 판매 페이지에 표시된 정가이며, 할인 중이 아닌 상품은 null 입니다.
@@ -31,7 +31,7 @@
       price: 2320000,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['모델', 'MQ-M2134'],
         ['유형', 'LED 광선 마스크 (하드 타입)'],
@@ -67,7 +67,7 @@
       price: 495900,
       listPrice: 699000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['모델', '492321-01'],
         ['구성', '본체 + 스타일링 노즐 세트'],
@@ -103,7 +103,7 @@
       price: 416480,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['모델', 'PL5257'],
         ['방식', 'IPL (강펄스광) 제모'],
@@ -139,7 +139,7 @@
       price: 292400,
       listPrice: 698000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['모델', 'BWJ1'],
         ['유형', 'LED 광선 마스크'],
@@ -175,7 +175,7 @@
       price: 249000,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['모델', '에이지알 부스터 프로 X2'],
         ['기능', '부스터·EMS 마사지·진동'],
@@ -211,7 +211,7 @@
       price: 229000,
       listPrice: 500000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['모델', 'ME-UTUN'],
         ['방식', '초음파 + 고주파(RF)'],
@@ -249,7 +249,7 @@
       price: 219120,
       listPrice: 259000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['용량', '230ml'],
         ['제형', '워터리 에센스'],
@@ -285,7 +285,7 @@
       price: 160000,
       listPrice: 200000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['용량', '50ml'],
         ['제형', '가벼운 세럼'],
@@ -321,7 +321,7 @@
       price: 104580,
       listPrice: 140000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['용량', '90ml'],
         ['세대', '6세대'],
@@ -357,7 +357,7 @@
       price: 85000,
       listPrice: 116000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['구성', '스킨 + 로션 + 크림'],
         ['추가', '견본 5종'],
@@ -393,7 +393,7 @@
       price: 44800,
       listPrice: 44300,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['용량', '30ml'],
         ['제형', '앰플(점도 있는 세럼)'],
@@ -429,7 +429,7 @@
       price: 27970,
       listPrice: 38500,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['용량', '90ml'],
         ['제형', '고보습 크림'],
@@ -467,7 +467,7 @@
       price: 152000,
       listPrice: 576000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['구성', '6개입 × 5봉 (30회분)'],
         ['핵심 성분', '리포좀 글루타치온'],
@@ -503,7 +503,7 @@
       price: 60700,
       listPrice: 158000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['구성', '84정 × 2개'],
         ['핵심 성분', '저분자 콜라겐'],
@@ -539,7 +539,7 @@
       price: 30170,
       listPrice: 53970,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['구성', '240정'],
         ['1정', '석류 추출물 500mg'],
@@ -575,7 +575,7 @@
       price: 29700,
       listPrice: 59400,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['구성', '30정 × 3박스'],
         ['핵심 성분', '이소플라본'],
@@ -608,10 +608,10 @@
       name: '순수식품 홍삼정진액 에브리데이 365 스틱, 10g, 100개',
       short: '순수식품 홍삼정진액 스틱',
       summary: '하루 한 포 홍삼, 100포 대용량',
-      price: 28890,
+      price: 27810,
       listPrice: 50000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['구성', '10g × 100포'],
         ['형태', '액상 스틱'],
@@ -647,7 +647,7 @@
       price: 17970,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['구성', '56정'],
         ['핵심 성분', '히알루론산'],
@@ -685,7 +685,7 @@
       price: 86000,
       listPrice: 87000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['구성', '1일분 × 30입'],
         ['형태', '정 + 액상 병'],
@@ -718,10 +718,10 @@
       name: '고려은단 비타민C 1000 플러스, 100ml, 80개',
       short: '고려은단 비타민C 1000',
       summary: '국민 비타민C, 80병 대용량',
-      price: 31100,
+      price: 34450,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['구성', '100ml × 80병'],
         ['1병', '비타민C 1,000mg'],
@@ -757,7 +757,7 @@
       price: 29890,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['구성', '180g (약 2g × 90포)'],
         ['섭취', '1일 1포'],
@@ -793,7 +793,7 @@
       price: 27280,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['구성', '180정'],
         ['형태', 'rTG(재구성 트리글리세리드)'],
@@ -829,7 +829,7 @@
       price: 23390,
       listPrice: 26580,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['구성', '90정'],
         ['1정', '밀크씨슬 추출물 750mg'],
@@ -865,7 +865,7 @@
       price: 18990,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['구성', '90정'],
         ['핵심 성분', '루테인 + 지아잔틴'],
@@ -903,7 +903,7 @@
       price: 88800,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['구성', '120ml + 120ml'],
         ['용량', '240ml'],
@@ -939,7 +939,7 @@
       price: 54000,
       listPrice: 140000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['구성', '500g × 4개 (+소분 파우치)'],
         ['용량', '2,000g'],
@@ -975,7 +975,7 @@
       price: 29430,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['용량', '75ml'],
         ['핵심 성분', '시어 버터'],
@@ -1011,7 +1011,7 @@
       price: 22120,
       listPrice: 34500,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['용량', '800ml'],
         ['핵심 성분', '세라마이드'],
@@ -1047,7 +1047,7 @@
       price: 18380,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['용량', '50ml'],
         ['자외선 차단', 'SPF50+ / PA++++'],
@@ -1083,7 +1083,7 @@
       price: 15410,
       listPrice: 19000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['용량', '120ml'],
         ['형태', '펌프형 오일 세럼'],
@@ -1119,7 +1119,7 @@
       price: 158000,
       listPrice: 258000,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['방식', '고주파(온열) + 갈바닉'],
         ['구성', '본체 + 젤(상품 페이지 표기 확인)'],
@@ -1146,10 +1146,10 @@
       name: '메디큐브 에이지알 부스터 글로우 그레이 + PDRN 앰플 기획',
       short: '메디큐브 부스터 글로우',
       summary: '물방울 초음파 + 앰플 기획',
-      price: 223000,
+      price: 219000,
       listPrice: 300000,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['방식', '물방울 초음파'],
         ['구성', '본체 + PDRN 앰플 + 융 클리너'],
@@ -1175,10 +1175,10 @@
       name: '센텔리안24 마데카 프라임 팅글 샷 (민트, DKPC24-5)',
       short: '마데카 프라임 팅글 샷',
       summary: '갈바닉 홈케어 9만원대',
-      price: 99000,
+      price: 90090,
       listPrice: 129000,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['방식', '갈바닉·팅글 진동'],
         ['모델명', 'DKPC24-5'],
@@ -1207,7 +1207,7 @@
       price: 34000,
       listPrice: 34000,
       priceSource: '쿠팡 판매가(2026-12-11 확인)',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['형식', '충전식 히팅뷰러'],
         ['모델명', '와이드핏 24R'],
@@ -1236,7 +1236,7 @@
       price: 29450,
       listPrice: 100000,
       priceSource: '쿠팡 판매가(2026-12-11 확인)',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['용량', '60g × 2개'],
         ['제형', '수분(워터) 타입'],
@@ -1265,7 +1265,7 @@
       price: 26920,
       listPrice: 26920,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['용량', '60ml × 2개'],
         ['차단제', '무기자차(징크옥사이드 계열)'],
@@ -1294,7 +1294,7 @@
       price: 14900,
       listPrice: 19000,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['용량', '50ml + 10ml'],
         ['제형', '아쿠아 프레쉬'],
@@ -1323,7 +1323,7 @@
       price: 41100,
       listPrice: 74000,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['용량', '60ml × 2개'],
         ['제형', '밀크(로션) 타입'],
@@ -1352,7 +1352,7 @@
       price: 30560,
       listPrice: 30560,
       priceSource: '쿠팡 판매가(2026-12-11 확인)',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['구성', '84정'],
         ['섭취', '1일 3정 기준 28일분(상품 페이지 표기 확인)'],
@@ -1381,7 +1381,7 @@
       price: 36230,
       listPrice: 79200,
       priceSource: '쿠팡 판매가(2026-12-11 확인)',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['함량', '1정 글루타치온 600mg(표기)'],
         ['구성', '120정 × 4개'],
@@ -1410,7 +1410,7 @@
       price: 57900,
       listPrice: 57900,
       priceSource: '쿠팡 판매가(2026-12-11 확인)',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['형태', '분말'],
         ['배합', '저분자 피쉬콜라겐·히알루론산·엘라스틴·석류'],
@@ -1439,7 +1439,7 @@
       price: 89490,
       listPrice: 89490,
       priceSource: '쿠팡 판매가(2026-12-11 확인)',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['구성', '84정 × 3개'],
         ['기간', '1일 3정 기준 약 3개월'],
@@ -1468,7 +1468,7 @@
       price: 47900,
       listPrice: 59900,
       priceSource: '쿠팡 판매가(2026-12-11 확인)',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['구성', '60정'],
         ['특징', '7종 기능성 원료 복합'],
@@ -1497,7 +1497,7 @@
       price: 79000,
       listPrice: 79000,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['구성', '90정'],
         ['특징', 'MAG(마그네슘·DHA 결합) 4세대'],
@@ -1526,7 +1526,7 @@
       price: 15900,
       listPrice: 15900,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['구성', '14회분'],
         ['특징', '오메가3·루테인·멀티비타민 올인원'],
@@ -1552,10 +1552,10 @@
       name: '솔가 마그네슘 비타민 B6 포함 타블렛, 100정, 1개',
       short: '솔가 마그네슘+B6 100정',
       summary: '마그네슘에 B6를 더한 기본 영양제',
-      price: 10020,
+      price: 10140,
       listPrice: 11760,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['구성', '100정'],
         ['함께 든 성분', '비타민 B6 (제품명 표기)'],
@@ -1582,10 +1582,10 @@
       name: '닥터그루트 스칼프 솔루션 가려운 두피용 샴푸 (700ml 1개)',
       short: '닥터그루트 가려운 두피',
       summary: '가려운 두피용 700ml',
-      price: 17820,
+      price: 16200,
       listPrice: 22800,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['용량', '700ml'],
         ['대상', '가려운 두피'],
@@ -1614,7 +1614,7 @@
       price: 17820,
       listPrice: 19000,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['용량', '700ml'],
         ['대상', '민감성 두피'],
@@ -1640,10 +1640,10 @@
       name: '닥터그루트 클리니컬 릴리프 지루성 두피용 샴푸 (350ml 1개)',
       short: '닥터그루트 클리니컬 릴리프',
       summary: '지루성 두피용 350ml',
-      price: 35500,
+      price: 35270,
       listPrice: 61200,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['용량', '350ml'],
         ['대상', '지루성 두피'],
@@ -1672,7 +1672,7 @@
       price: 27000,
       listPrice: 31800,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-18',
+      checkedAt: '2026-12-19',
       specs: [
         ['용량', '300ml × 2개'],
         ['대상', '힘없는 모발·볼륨'],

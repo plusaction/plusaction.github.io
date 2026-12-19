@@ -5,7 +5,7 @@
  *   heater 온풍기·히터·전기난로   / dry  건조기·의류관리·침구건조
  *   bath   욕실난방·방한 소형가전
  * scripts/season_rollover.py 가 이 팩을 data/products.js 로 복사합니다.
- * 가격은 2026-12-18 쿠팡 판매가(쿠팡 파트너스 기준)이며 affiliateUrl 은
+ * 가격은 2026-12-19 쿠팡 판매가(쿠팡 파트너스 기준)이며 affiliateUrl 은
  * 쿠팡 파트너스 단축 링크(https://link.coupang.com/a/..., ID AF8029035)입니다.
  */
 (function () {
@@ -60,10 +60,10 @@
     "name": "LG 퓨리케어 오브제컬렉션 하이드로타워 가습기 HY706RSUABM (26년형)",
     "short": "퓨리케어 하이드로타워",
     "summary": "26년형 프리미엄 가습기 + 급수비커",
-    "price": 1165800,
+    "price": 1190070,
     "listPrice": 1578000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -125,8 +125,8 @@
     "summary": "가습·청정·선풍을 한 대로, 흰 가루 없는 기화 가습",
     "price": 853260,
     "listPrice": 1290000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -194,10 +194,10 @@
     "name": "조지루시 가열식 가습기 4L (EE-DVH35K, 끓인 물 스팀)",
     "short": "조지루시 가열식 4L",
     "summary": "끓여서 보내는 스팀, 물통 4L로 밤새 한 번",
-    "price": 289520,
+    "price": 284730,
     "listPrice": 329000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -267,8 +267,8 @@
     "summary": "물이 스스로 올라오는 기화식, 필터만 갈면 되는 가습",
     "price": 902730,
     "listPrice": 1083270,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -334,8 +334,8 @@
     "summary": "27L 대용량·UV살균",
     "price": 258000,
     "listPrice": 390000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "용량",
@@ -397,8 +397,8 @@
     "summary": "스테인리스 물통에 급속가열, 국산 A/S 3.8L",
     "price": 180000,
     "listPrice": null,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -468,8 +468,8 @@
     "summary": "7.5L 대용량, 물통 세척이 쉬운 복합식",
     "price": 99000,
     "listPrice": 179000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -535,8 +535,8 @@
     "summary": "9만원대 복합식·자동습도조절",
     "price": 89900,
     "listPrice": 139900,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "용량",
@@ -602,8 +602,8 @@
     "summary": "7만원대 가열식, 위생부터 챙기는 첫 스팀",
     "price": 71520,
     "listPrice": 89000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -673,8 +673,8 @@
     "summary": "3만원대 가열식, 책상·원룸 한 칸용",
     "price": 29800,
     "listPrice": 89800,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -738,10 +738,10 @@
     "name": "27년형 귀뚜라미 카본매트 KMF 리모컨 AI 블루투스 (싱글 105×200)",
     "short": "귀뚜라미 카본매트 KMF",
     "summary": "DC 탄소매트·AI 블루투스",
-    "price": 323840,
+    "price": 308940,
     "listPrice": 497000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "방식",
@@ -785,7 +785,7 @@
     "image": "images/products/kiturami-kmf-27.jpg",
     "affiliateUrl": "https://link.coupang.com/a/jnSvFvBfLE",
     "searchQuery": "귀뚜라미 27년형 카본매트 KMF",
-    "drawback": "32만원대로 일반 전기요보다 비싸고, 싱글 사이즈라 2인 침대에는 두 장이 필요합니다.",
+    "drawback": "30만원대로 일반 전기요보다 비싸고, 싱글 사이즈라 2인 침대에는 두 장이 필요합니다.",
     "notFor": "2인 침대 한 장으로 쓰려는 분, 10만원 이하 전기요를 찾는 분",
     "season": "winter",
     "affiliateType": "partners",
@@ -807,8 +807,8 @@
     "summary": "DC 전원에 3단 조절, 보일러 회사의 매트",
     "price": 218000,
     "listPrice": 393000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -878,8 +878,8 @@
     "summary": "물로 데우는 매트, 건조함이 없다",
     "price": 314100,
     "listPrice": 582000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -949,8 +949,8 @@
     "summary": "물로 데우는 13만원대, 건조함이 없다",
     "price": 135590,
     "listPrice": 237700,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -1020,8 +1020,8 @@
     "summary": "8만원대 퀸더블, 좌우 분리난방",
     "price": 84900,
     "listPrice": 179800,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -1091,8 +1091,8 @@
     "summary": "7만원대 국산 카본, 보관 가방까지",
     "price": 79000,
     "listPrice": 289000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -1158,8 +1158,8 @@
     "summary": "하루 200원대, 이불 속 난방",
     "price": 36900,
     "listPrice": 82000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "브랜드",
@@ -1229,8 +1229,8 @@
     "summary": "3만원대 전기요, 이불 안 난방비 절약",
     "price": 37800,
     "listPrice": 60900,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -1300,8 +1300,8 @@
     "summary": "5만원대 7중 안전장치, 1인용 기본기",
     "price": 50950,
     "listPrice": 82800,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -1371,8 +1371,8 @@
     "summary": "4만원대, 통째로 빨 수 있는 카본매트",
     "price": 39900,
     "listPrice": 81000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -1438,8 +1438,8 @@
     "summary": "기름으로 데우는 강한 난방, 환기는 필수",
     "price": 429000,
     "listPrice": 436000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "방식",
@@ -1509,8 +1509,8 @@
     "summary": "카본 열선 타워형, 소리 없이 은은하게",
     "price": 118000,
     "listPrice": 199000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -1580,8 +1580,8 @@
     "summary": "작은 방·서재에 맞는 타워형 PTC",
     "price": 149000,
     "listPrice": 199000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -1651,8 +1651,8 @@
     "summary": "기름 대신 전기로, 젖은 빨래도 함께",
     "price": 89000,
     "listPrice": 129000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -1718,8 +1718,8 @@
     "summary": "소리 없이 천천히 데우는 복사 난방, 벽걸이도 가능",
     "price": 115500,
     "listPrice": 198000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -1785,8 +1785,8 @@
     "summary": "AI 온도조절 슬림 온풍기",
     "price": 87890,
     "listPrice": 159000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "방식",
@@ -1848,8 +1848,8 @@
     "summary": "앱으로 켜는 그래핀 온풍기, 전원 넣으면 바로 바람",
     "price": 92280,
     "listPrice": 107500,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -1919,8 +1919,8 @@
     "summary": "책상 위 불멍, 5만원대 감성 난로",
     "price": 58960,
     "listPrice": 67440,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -1986,8 +1986,8 @@
     "summary": "타워형 PTC 12만원대",
     "price": 98900,
     "listPrice": 149000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "방식",
@@ -2049,8 +2049,8 @@
     "summary": "5만원대 입문 온풍기",
     "price": 49900,
     "listPrice": 121900,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "방식",
@@ -2112,8 +2112,8 @@
     "summary": "바지 주름까지 잡는 5벌 스타일러",
     "price": 1429000,
     "listPrice": 1693000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "수용량",
@@ -2179,8 +2179,8 @@
     "summary": "코트와 정장을 씻지 않고 관리",
     "price": 931770,
     "listPrice": 1605400,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "수용량",
@@ -2244,10 +2244,10 @@
     "name": "LG 트롬 오브제컬렉션 건조기 20kg RD20GNG (네이처그린, 방문설치)",
     "short": "LG 트롬 오브제 20kg",
     "summary": "20kg 프리미엄 건조기",
-    "price": 1350000,
+    "price": 1328480,
     "listPrice": 1890000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "용량",
@@ -2291,7 +2291,7 @@
     "image": "images/products/lg-rd20gng-objet.jpg",
     "affiliateUrl": "https://link.coupang.com/a/jnSzkCoT92",
     "searchQuery": "LG 트롬 오브제 건조기 20kg RD20GNG",
-    "drawback": "131만원대로 삼성 21kg보다 30만원 비싸고, 오브제 색상은 주방·세탁실 인테리어와 맞춰야 합니다.",
+    "drawback": "132만원대로 삼성 21kg보다 29만원 비싸고, 오브제 색상은 주방·세탁실 인테리어와 맞춰야 합니다.",
     "notFor": "100만원 이하 예산, 색상 선택이 자유롭지 않은 임대 주택",
     "season": "winter",
     "affiliateType": "partners",
@@ -2309,8 +2309,8 @@
     "summary": "21kg 대용량 AI 건조기",
     "price": 1036240,
     "listPrice": 1599000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "용량",
@@ -2372,8 +2372,8 @@
     "summary": "10kg 히트펌프, 겨울 빨래를 당일 끝",
     "price": 915000,
     "listPrice": 1298000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "용량",
@@ -2439,8 +2439,8 @@
     "summary": "LG 서비스망과 10kg 히트펌프의 안정판",
     "price": 836380,
     "listPrice": 1190000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "용량",
@@ -2510,8 +2510,8 @@
     "summary": "폭이 좁은 3벌 스타일러, 현관 옆에 세워 두는 관리",
     "price": 599000,
     "listPrice": 1420000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -2581,8 +2581,8 @@
     "summary": "노즐 두 개로 이불 속까지, 겨울 결로 대비",
     "price": 157690,
     "listPrice": 178090,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -2652,8 +2652,8 @@
     "summary": "젖은 신발·장갑을 다음 날 아침에",
     "price": 96130,
     "listPrice": 150000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -2723,8 +2723,8 @@
     "summary": "1인 가구·아기 옷만 골라 말리는 3kg",
     "price": 223200,
     "listPrice": null,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -2794,8 +2794,8 @@
     "summary": "벽에 붙이는 3초 온풍, 샤워 전 3분",
     "price": 117410,
     "listPrice": 189000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -2865,8 +2865,8 @@
     "summary": "IP24 방수에 리모컨, 7만원대",
     "price": 79900,
     "listPrice": 129900,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -2936,8 +2936,8 @@
     "summary": "발만 데우는 8만원대, 난방비 가장 적게",
     "price": 76900,
     "listPrice": 109000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -3007,8 +3007,8 @@
     "summary": "책상 위 4만원대, 손끝 난방",
     "price": 48000,
     "listPrice": 79900,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -3078,8 +3078,8 @@
     "summary": "3만원대 국내제조, 어깨·허리·배",
     "price": 35900,
     "listPrice": 76000,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -3149,8 +3149,8 @@
     "summary": "3만원대 무릎담요, 앉아 있는 시간을 데운다",
     "price": 35000,
     "listPrice": null,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -3220,8 +3220,8 @@
     "summary": "3면 파티션으로 발·다리를 감싸는 난방",
     "price": 35700,
     "listPrice": 59900,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -3291,8 +3291,8 @@
     "summary": "USB로 데우는 40cm 방석, 의자 한 자리",
     "price": 29900,
     "listPrice": 69900,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -3362,8 +3362,8 @@
     "summary": "손난로 겸 보조배터리, 2만원대",
     "price": 22900,
     "listPrice": 86330,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
@@ -3433,8 +3433,8 @@
     "summary": "목만 데우는 2만원대, 출근길 필수",
     "price": 25100,
     "listPrice": 58500,
-    "priceSource": "쿠팡 판매가 · 2026-12-18 확인",
-    "checkedAt": "2026-12-18",
+    "priceSource": "쿠팡 판매가 · 2026-12-19 확인",
+    "checkedAt": "2026-12-19",
     "specs": [
       [
         "모델",
