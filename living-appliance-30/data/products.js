@@ -1,5 +1,5 @@
 /* 프리미엄 생활가전 30 — 상품 데이터
- * 기준일: 2026-12-20 (국내 판매가 참고값)
+ * 기준일: 2026-12-21 (국내 판매가 참고값)
  *
  * coupangUrl : 다음 단계에서 쿠팡 파트너스 제휴 링크(link.coupang.com/a/…)로 교체합니다.
  *              지금은 'PENDING' 이고, app.js 가 searchQuery 로 쿠팡 검색 URL을 만들어 씁니다.
@@ -31,7 +31,7 @@
       price: 1364850,
       listPrice: 1378640,
       priceSource: '쿠팡 판매가 · 2026-12-16 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['흡입력', '10,000Pa'],
         ['도크', '먼지 비움 · 걸레 세척·건조 · 물 보충·배수'],
@@ -67,7 +67,7 @@
       price: 479000,
       listPrice: 0,
       priceSource: '쿠팡 판매가 · 2026-12-16 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['흡입력', '8,000Pa'],
         ['도크', '먼지 비움 · 걸레 세척·건조 · 급수'],
@@ -103,7 +103,7 @@
       price: 1312500,
       listPrice: 1458400,
       priceSource: '쿠팡 판매가 · 2026-12-16 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['흡입력', '12,000Pa'],
         ['도크', '먼지 비움 · 걸레 75℃ 온수 세척·건조 · 급수'],
@@ -139,7 +139,7 @@
       price: 499000,
       listPrice: 0,
       priceSource: '쿠팡 판매가 · 2026-12-16 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['청소 방식', '물걸레 전용 (회전 패드)'],
         ['도크', '걸레 세척·건조 · 교체 스테이션'],
@@ -175,7 +175,7 @@
       price: 1738600,
       listPrice: 2173200,
       priceSource: '쿠팡 판매가 · 2026-12-16 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['흡입력', '280AW'],
         ['사용 시간', '최대 약 70분(에코)'],
@@ -211,7 +211,7 @@
       price: 1477170,
       listPrice: 0,
       priceSource: '쿠팡 판매가 · 2026-12-16 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['흡입력', '최대 280W'],
         ['스테이션', '먼지 비움 · 충전 · 액세서리 보관'],
@@ -248,7 +248,7 @@
       price: 990000,
       listPrice: 1510000,
       priceSource: '쿠팡 판매가 · 2026-12-16 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['용량', '14인용'],
         ['소음', '약 39dB'],
@@ -284,7 +284,7 @@
       price: 1189380,
       listPrice: 0,
       priceSource: '쿠팡 판매가 · 2026-12-18 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['용량', '14인용'],
         ['소음', '약 39dB'],
@@ -320,7 +320,7 @@
       price: 299000,
       listPrice: 358000,
       priceSource: '쿠팡 판매가 · 2026-12-16 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['처리 방식', '건조 · 분쇄'],
         ['처리량', '약 1.5kg/일'],
@@ -358,7 +358,7 @@
       price: 379000,
       listPrice: 590000,
       priceSource: '쿠팡 판매가 · 2026-12-16 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['처리 방식', '건조 · 분쇄'],
         ['처리량', '약 1.5kg/일'],
@@ -394,7 +394,7 @@
       price: 690000,
       listPrice: 0,
       priceSource: '쿠팡 판매가 · 2026-12-16 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['화구', '3구 (21 · 18 · 16cm)'],
         ['최대 출력', '5,600W'],
@@ -430,7 +430,7 @@
       price: 1242350,
       listPrice: 0,
       priceSource: '쿠팡 판매가 · 2026-12-17 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['화구', '3구'],
         ['최대 출력', '5,400W'],
@@ -467,7 +467,7 @@
       price: 4990000,
       listPrice: 0,
       priceSource: '쿠팡 판매가 · 2026-12-16 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['세탁 용량', '25kg'],
         ['건조 용량', '20kg'],
@@ -503,7 +503,7 @@
       price: 2890000,
       listPrice: 3500000,
       priceSource: '쿠팡 판매가 · 2026-12-16 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['세탁 용량', '24kg'],
         ['건조 용량', '20kg'],
@@ -536,10 +536,10 @@
       name: 'LG 트롬 오브제컬렉션 건조기 20kg (RD20GNG, 히트펌프)',
       short: 'LG 트롬 건조기 20kg',
       summary: '이불 두 세트를 한 번에, 저온 히트펌프',
-      price: 1350000,
+      price: 1328480,
       listPrice: 1890000,
       priceSource: '쿠팡 판매가 · 2026-12-16 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['용량', '20kg'],
         ['건조 방식', '히트펌프(저온)'],
@@ -575,7 +575,7 @@
       price: 1032000,
       listPrice: 1500000,
       priceSource: '쿠팡 판매가 · 2026-12-16 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['용량', '25kg'],
         ['방식', '드럼'],
@@ -611,7 +611,7 @@
       price: 1377600,
       listPrice: 1641000,
       priceSource: '쿠팡 판매가 · 2026-12-16 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['수용', '5벌 + 팬츠 1'],
         ['방식', '히트펌프 저온 건조 · 스팀'],
@@ -647,7 +647,7 @@
       price: 1854880,
       listPrice: 0,
       priceSource: '쿠팡 판매가 · 2026-12-16 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['수용', '5벌 + 팬츠'],
         ['방식', '제트에어 · 스팀'],
@@ -684,7 +684,7 @@
       price: 843520,
       listPrice: 1290000,
       priceSource: '쿠팡 판매가 · 2026-12-16 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['사용면적', '최대 약 100㎡'],
         ['필터', 'HEPA H13 · 활성탄 · 촉매'],
@@ -720,7 +720,7 @@
       price: 685880,
       listPrice: 0,
       priceSource: '쿠팡 판매가 · 2026-12-18 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['사용면적', '약 85㎡'],
         ['필터', '극세필터 · 탈취 · HEPA'],
@@ -756,7 +756,7 @@
       price: 1475740,
       listPrice: 1899000,
       priceSource: '쿠팡 판매가 · 2026-12-16 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['권장 면적', '30평형 · 약 99㎡'],
         ['필터', '리유저블 극세사 필터'],
@@ -792,7 +792,7 @@
       price: 1510000,
       listPrice: 0,
       priceSource: '쿠팡 판매가 · 2026-12-16 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['정수 방식', 'RO 멤브레인 4단'],
         ['출수', '냉수 · 온수 · 정수'],
@@ -828,7 +828,7 @@
       price: 1369000,
       listPrice: 1940000,
       priceSource: '쿠팡 판매가 · 2026-12-16 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['정수 방식', '직수(4단 필터)'],
         ['출수', '냉수 · 온수 · 정수'],
@@ -864,7 +864,7 @@
       price: 873780,
       listPrice: 910190,
       priceSource: '쿠팡 판매가 · 2026-12-16 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['정수 방식', '직수(4단 필터)'],
         ['출수', '냉수 · 정수'],
@@ -901,7 +901,7 @@
       price: 2990000,
       listPrice: 0,
       priceSource: '쿠팡 판매가 · 2026-12-16 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['패널', '올레드 evo (4스택)'],
         ['밝기', '피크 약 3,000니트'],
@@ -937,7 +937,7 @@
       price: 3905800,
       listPrice: 4339800,
       priceSource: '쿠팡 판매가 · 2026-12-16 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['패널', '네오 QLED · 미니 LED · 매트 디스플레이'],
         ['주사율', '4K 120Hz'],
@@ -973,7 +973,7 @@
       price: 1927500,
       listPrice: 0,
       priceSource: '쿠팡 판매가 · 2026-12-16 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['채널', '11.1.4ch'],
         ['구성', '사운드바 + 서브우퍼 + 리어 2'],
@@ -1009,7 +1009,7 @@
       price: 1510380,
       listPrice: 2265570,
       priceSource: '쿠팡 판매가 · 2026-12-16 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['채널', '9.1.4'],
         ['구성', '사운드바 단품(서브우퍼 별매)'],
@@ -1045,7 +1045,7 @@
       price: 1144940,
       listPrice: 1350000,
       priceSource: '쿠팡 판매가 · 2026-12-16 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['화면', '27인치 QHD (2,560×1,440)'],
         ['구동', '내장 배터리 약 3시간'],
@@ -1081,7 +1081,7 @@
       price: 980000,
       listPrice: 0,
       priceSource: '쿠팡 판매가 · 2026-12-16 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['해상도', '4K UHD'],
         ['밝기', '약 500루멘'],
@@ -1117,7 +1117,7 @@
       price: 1190000,
       listPrice: 1840000,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['구성', '본체 + 올인원 도크'],
         ['모델', 'S90VER+EWFD32HRR'],
@@ -1146,7 +1146,7 @@
       price: 1700000,
       listPrice: 2040000,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['모델', 'VR90F01SAG'],
         ['기능', '스팀·자동 급배수'],
@@ -1175,7 +1175,7 @@
       price: 976400,
       listPrice: 1970000,
       priceSource: '쿠팡 판매가(2026-12-18 확인)',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['모델', 'B94AHB'],
         ['형태', '프리스탠딩 올인원'],
@@ -1204,7 +1204,7 @@
       price: 989990,
       listPrice: 1590000,
       priceSource: '쿠팡 판매가(2026-12-17 확인)',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['모델', 'RCXE0808'],
         ['형태', '올인원 도크'],
@@ -1233,7 +1233,7 @@
       price: 638000,
       listPrice: 1090000,
       priceSource: '쿠팡 판매가(2026-12-18 확인)',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['방식', '건조분쇄'],
         ['모델', 'RC-PrimeS320'],
@@ -1259,10 +1259,10 @@
       name: '쿠첸 제로핏 음식물처리기 CFP-EN302DBII (아이보리)',
       short: '쿠첸 제로핏',
       summary: '39만원대 신제품',
-      price: 398940,
+      price: 399020,
       listPrice: 749000,
       priceSource: '쿠팡 판매가(2026-12-18 확인)',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['모델', 'CFP-EN302DBII'],
         ['색상', '아이보리'],
@@ -1291,7 +1291,7 @@
       price: 332760,
       listPrice: null,
       priceSource: '쿠팡 판매가 · 2026-12-18 확인',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['용량', '6인용'],
         ['모델', 'CDW-D0620TWE'],
@@ -1327,7 +1327,7 @@
       price: 339000,
       listPrice: 499000,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['용량', '3L'],
         ['모델', 'HMS-FD-6000HW'],
@@ -1356,7 +1356,7 @@
       price: 2590000,
       listPrice: 2590000,
       priceSource: '쿠팡 판매가(2026-12-11 확인)',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['구성', '세탁 24kg + 건조 20kg'],
         ['출시', '2026년 신형'],
@@ -1385,7 +1385,7 @@
       price: 2969000,
       listPrice: 3199000,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['용량', '세탁 25kg / 건조 18kg'],
         ['모델', 'WD80H25B'],
@@ -1414,7 +1414,7 @@
       price: 664050,
       listPrice: 769000,
       priceSource: '쿠팡 판매가(2026-12-17 확인)',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['용량', '세탁 12kg / 건조 8kg'],
         ['모델', 'MFK03D120B/WK-KR'],
@@ -1443,7 +1443,7 @@
       price: 980000,
       listPrice: 1399000,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['용량', '25kg'],
         ['모델', 'WF25DG8250BW'],
@@ -1469,10 +1469,10 @@
       name: '위닉스 제로S 공기청정기 43.1㎡ AZSE430-JWK (화이트+캐시미어그레이)',
       short: '위닉스 제로S 43.1㎡',
       summary: '15만원대 공기청정기',
-      price: 155620,
+      price: 154390,
       listPrice: 249000,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['적용면적', '43.1㎡'],
         ['모델', 'AZSE430-JWK'],
@@ -1501,7 +1501,7 @@
       price: 1049000,
       listPrice: 1785000,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['모델', 'WI-53C9600M'],
         ['기능', '얼음·냉수·온수'],
@@ -1531,7 +1531,7 @@
       price: 999000,
       listPrice: 1363000,
       priceSource: '쿠팡 판매가(2026-12-11 확인)',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['모델', 'RWP70F15BNW'],
         ['기능', '냉수·온수 직수'],
@@ -1560,7 +1560,7 @@
       price: 610060,
       listPrice: 690000,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['모델', 'RWP54120BF7M'],
         ['형태', '일체형'],
@@ -1589,7 +1589,7 @@
       price: 1328700,
       listPrice: 1500000,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['화면', '32인치 4K UHD'],
         ['모델', '32LX6BEGA'],
@@ -1618,7 +1618,7 @@
       price: 471000,
       listPrice: 720000,
       priceSource: '쿠팡 판매가(2026-12-18 확인)',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['화면', '43인치 4K UHD QLED'],
         ['구성', 'TV + 이동식 스탠드 V3'],
@@ -1647,7 +1647,7 @@
       price: 399000,
       listPrice: 499000,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['화면', '27인치'],
         ['모델', 'SU27DUO'],
@@ -1676,7 +1676,7 @@
       price: 324720,
       listPrice: 499000,
       priceSource: '쿠팡 판매가(2026-12-17 확인)',
-      checkedAt: '2026-12-20',
+      checkedAt: '2026-12-21',
       specs: [
         ['화면', '43인치 FHD'],
         ['모델', '43S55'],
