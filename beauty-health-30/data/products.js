@@ -1,5 +1,5 @@
 /* 뷰티·건기식 30 — 상품 데이터
- * 가격 확인일: 2026-12-26 (쿠팡 실제 판매가)
+ * 가격 확인일: 2026-12-27 (쿠팡 실제 판매가)
  * affiliateUrl 은 쿠팡 파트너스 단축 링크(link.coupang.com/a/..., ID AF8029035),
  * image 는 images/{id}.jpg 에 내려받아 둔 실제 상품 이미지입니다.
  * 정가(listPrice)는 판매 페이지에 표시된 정가이며, 할인 중이 아닌 상품은 null 입니다.
@@ -31,7 +31,7 @@
       price: 2320000,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['모델', 'MQ-M2134'],
         ['유형', 'LED 광선 마스크 (하드 타입)'],
@@ -67,7 +67,7 @@
       price: 509150,
       listPrice: 699000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['모델', '492321-01'],
         ['구성', '본체 + 스타일링 노즐 세트'],
@@ -103,7 +103,7 @@
       price: 416480,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['모델', 'PL5257'],
         ['방식', 'IPL (강펄스광) 제모'],
@@ -139,7 +139,7 @@
       price: 292400,
       listPrice: 698000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['모델', 'BWJ1'],
         ['유형', 'LED 광선 마스크'],
@@ -175,7 +175,7 @@
       price: 249000,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['모델', '에이지알 부스터 프로 X2'],
         ['기능', '부스터·EMS 마사지·진동'],
@@ -211,7 +211,7 @@
       price: 221740,
       listPrice: 500000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['모델', 'ME-UTUN'],
         ['방식', '초음파 + 고주파(RF)'],
@@ -249,7 +249,7 @@
       price: 219120,
       listPrice: 259000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['용량', '230ml'],
         ['제형', '워터리 에센스'],
@@ -285,7 +285,7 @@
       price: 154440,
       listPrice: 200000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['용량', '50ml'],
         ['제형', '가벼운 세럼'],
@@ -321,7 +321,7 @@
       price: 119700,
       listPrice: 140000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['용량', '90ml'],
         ['세대', '6세대'],
@@ -357,7 +357,7 @@
       price: 85000,
       listPrice: 116000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['구성', '스킨 + 로션 + 크림'],
         ['추가', '견본 5종'],
@@ -393,7 +393,7 @@
       price: 44800,
       listPrice: 44300,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['용량', '30ml'],
         ['제형', '앰플(점도 있는 세럼)'],
@@ -426,10 +426,10 @@
       name: '에스트라 아토베리어365 크림 플러스, 90ml, 1개',
       short: '에스트라 아토베리어365 크림',
       summary: '장벽이 무너졌을 때 돌아오는 크림, 90ml',
-      price: 26830,
+      price: 27680,
       listPrice: 38500,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['용량', '90ml'],
         ['제형', '고보습 크림'],
@@ -467,7 +467,7 @@
       price: 152000,
       listPrice: 576000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['구성', '6개입 × 5봉 (30회분)'],
         ['핵심 성분', '리포좀 글루타치온'],
@@ -500,10 +500,10 @@
       name: '에버콜라겐 관절콜라겐 3000 75.6g, 84정, 2개',
       short: '에버콜라겐 관절콜라겐',
       summary: '피부와 관절을 함께 보는 콜라겐, 84정 2병',
-      price: 51860,
+      price: 49860,
       listPrice: 158000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['구성', '84정 × 2개'],
         ['핵심 성분', '저분자 콜라겐'],
@@ -539,7 +539,7 @@
       price: 30170,
       listPrice: 53970,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['구성', '240정'],
         ['1정', '석류 추출물 500mg'],
@@ -575,7 +575,7 @@
       price: 29700,
       listPrice: 59400,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['구성', '30정 × 3박스'],
         ['핵심 성분', '이소플라본'],
@@ -611,7 +611,7 @@
       price: 27810,
       listPrice: 50000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['구성', '10g × 100포'],
         ['형태', '액상 스틱'],
@@ -644,10 +644,10 @@
       name: '이너비 아쿠아리치 더블업 히알루론산, 56정, 1개',
       short: '이너비 히알루론산',
       summary: '먹는 히알루론산, 보습 이너뷰티',
-      price: 18900,
+      price: 18340,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['구성', '56정'],
         ['핵심 성분', '히알루론산'],
@@ -685,7 +685,7 @@
       price: 86000,
       listPrice: 87000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['구성', '1일분 × 30입'],
         ['형태', '정 + 액상 병'],
@@ -721,7 +721,7 @@
       price: 34850,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['구성', '100ml × 80병'],
         ['1병', '비타민C 1,000mg'],
@@ -757,7 +757,7 @@
       price: 29890,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['구성', '180g (약 2g × 90포)'],
         ['섭취', '1일 1포'],
@@ -793,7 +793,7 @@
       price: 27280,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['구성', '180정'],
         ['형태', 'rTG(재구성 트리글리세리드)'],
@@ -829,7 +829,7 @@
       price: 23390,
       listPrice: 26580,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['구성', '90정'],
         ['1정', '밀크씨슬 추출물 750mg'],
@@ -862,10 +862,10 @@
       name: '아이원 루테인지아잔틴 플러스, 90정, 1개',
       short: '아이원 루테인지아잔틴',
       summary: '루테인+지아잔틴, 90정 석 달분',
-      price: 18540,
+      price: 18390,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['구성', '90정'],
         ['핵심 성분', '루테인 + 지아잔틴'],
@@ -874,7 +874,7 @@
         ['기능성', '황반 색소 밀도 유지'],
         ['브랜드', '아이원']
       ],
-      reasons: '루테인은 단독보다 지아잔틴과 함께 든 복합 제품이 일반적입니다. 90정이 1만 8천원대로 석 달분이라 하루 206원, 모니터·스마트폰을 오래 보는 사람이 부담 없이 1년 루틴으로 가져가기 좋은 가격입니다.',
+      reasons: '루테인은 단독보다 지아잔틴과 함께 든 복합 제품이 일반적입니다. 90정이 1만 8천원대로 석 달분이라 하루 204원, 모니터·스마트폰을 오래 보는 사람이 부담 없이 1년 루틴으로 가져가기 좋은 가격입니다.',
       checkpoints: [
         '루테인·지아잔틴 각각의 함량(예: 10mg/2mg)을 확인하세요.',
         '1일 1정 기준 90일분인지 확인하세요.',
@@ -903,7 +903,7 @@
       price: 88800,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['구성', '120ml + 120ml'],
         ['용량', '240ml'],
@@ -939,7 +939,7 @@
       price: 54000,
       listPrice: 140000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['구성', '500g × 4개 (+소분 파우치)'],
         ['용량', '2,000g'],
@@ -975,7 +975,7 @@
       price: 29430,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['용량', '75ml'],
         ['핵심 성분', '시어 버터'],
@@ -1011,7 +1011,7 @@
       price: 22120,
       listPrice: 34500,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['용량', '800ml'],
         ['핵심 성분', '세라마이드'],
@@ -1047,7 +1047,7 @@
       price: 18380,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['용량', '50ml'],
         ['자외선 차단', 'SPF50+ / PA++++'],
@@ -1083,7 +1083,7 @@
       price: 15410,
       listPrice: 19000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['용량', '120ml'],
         ['형태', '펌프형 오일 세럼'],
@@ -1119,7 +1119,7 @@
       price: 158000,
       listPrice: 258000,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['방식', '고주파(온열) + 갈바닉'],
         ['구성', '본체 + 젤(상품 페이지 표기 확인)'],
@@ -1149,7 +1149,7 @@
       price: 219000,
       listPrice: 300000,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['방식', '물방울 초음파'],
         ['구성', '본체 + PDRN 앰플 + 융 클리너'],
@@ -1178,7 +1178,7 @@
       price: 91910,
       listPrice: 129000,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['방식', '갈바닉·팅글 진동'],
         ['모델명', 'DKPC24-5'],
@@ -1207,7 +1207,7 @@
       price: 34000,
       listPrice: 34000,
       priceSource: '쿠팡 판매가(2026-12-11 확인)',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['형식', '충전식 히팅뷰러'],
         ['모델명', '와이드핏 24R'],
@@ -1236,7 +1236,7 @@
       price: 29450,
       listPrice: 100000,
       priceSource: '쿠팡 판매가(2026-12-11 확인)',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['용량', '60g × 2개'],
         ['제형', '수분(워터) 타입'],
@@ -1265,7 +1265,7 @@
       price: 26920,
       listPrice: 26920,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['용량', '60ml × 2개'],
         ['차단제', '무기자차(징크옥사이드 계열)'],
@@ -1294,7 +1294,7 @@
       price: 14900,
       listPrice: 19000,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['용량', '50ml + 10ml'],
         ['제형', '아쿠아 프레쉬'],
@@ -1323,7 +1323,7 @@
       price: 35100,
       listPrice: 74000,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['용량', '60ml × 2개'],
         ['제형', '밀크(로션) 타입'],
@@ -1352,7 +1352,7 @@
       price: 30560,
       listPrice: 30560,
       priceSource: '쿠팡 판매가(2026-12-11 확인)',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['구성', '84정'],
         ['섭취', '1일 3정 기준 28일분(상품 페이지 표기 확인)'],
@@ -1381,7 +1381,7 @@
       price: 36230,
       listPrice: 79200,
       priceSource: '쿠팡 판매가(2026-12-11 확인)',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['함량', '1정 글루타치온 600mg(표기)'],
         ['구성', '120정 × 4개'],
@@ -1410,7 +1410,7 @@
       price: 57900,
       listPrice: 57900,
       priceSource: '쿠팡 판매가(2026-12-11 확인)',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['형태', '분말'],
         ['배합', '저분자 피쉬콜라겐·히알루론산·엘라스틴·석류'],
@@ -1439,7 +1439,7 @@
       price: 89490,
       listPrice: 89490,
       priceSource: '쿠팡 판매가(2026-12-11 확인)',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['구성', '84정 × 3개'],
         ['기간', '1일 3정 기준 약 3개월'],
@@ -1468,7 +1468,7 @@
       price: 47900,
       listPrice: 59900,
       priceSource: '쿠팡 판매가(2026-12-11 확인)',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['구성', '60정'],
         ['특징', '7종 기능성 원료 복합'],
@@ -1497,7 +1497,7 @@
       price: 79000,
       listPrice: 79000,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['구성', '90정'],
         ['특징', 'MAG(마그네슘·DHA 결합) 4세대'],
@@ -1526,7 +1526,7 @@
       price: 15900,
       listPrice: 15900,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['구성', '14회분'],
         ['특징', '오메가3·루테인·멀티비타민 올인원'],
@@ -1555,7 +1555,7 @@
       price: 8820,
       listPrice: 11760,
       priceSource: '쿠팡 판매가(2026-12-26 확인)',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['구성', '100정'],
         ['함께 든 성분', '비타민 B6 (제품명 표기)'],
@@ -1585,7 +1585,7 @@
       price: 17780,
       listPrice: 22800,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['용량', '700ml'],
         ['대상', '가려운 두피'],
@@ -1614,7 +1614,7 @@
       price: 17820,
       listPrice: 19000,
       priceSource: '쿠팡 판매가(2026-12-26 확인)',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['용량', '700ml'],
         ['대상', '민감성 두피'],
@@ -1640,15 +1640,15 @@
       name: '닥터그루트 클리니컬 릴리프 지루성 두피용 샴푸 (350ml 1개)',
       short: '닥터그루트 클리니컬 릴리프',
       summary: '지루성 두피용 350ml',
-      price: 31900,
+      price: 34000,
       listPrice: 61200,
-      priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-26',
+      priceSource: '쿠팡 판매가(2026-12-27 확인)',
+      checkedAt: '2026-12-27',
       specs: [
         ['용량', '350ml'],
         ['대상', '지루성 두피'],
         ['리뷰', '502건 평점 5.0'],
-        ['정가', '61,200원 → 31,900원']
+        ['정가', '61,200원 → 34,000원']
       ],
       reasons: '지루성 두피를 겨냥한 클리니컬 라인입니다. 350ml 소용량에 정가 6만원대인 프리미엄 구성으로, 일반 샴푸로 해결되지 않는 기름짐·각질을 겨냥합니다. 리뷰 502건 평점 5.0입니다.',
       checkpoints: ['지루성 피부염은 질환입니다. 증상이 심하면 피부과 진료를 먼저 받으세요.', '350ml는 매일 쓰면 한 달 남짓입니다. 700ml 대용량과 단가를 비교하세요.', '두피가 건조해지는 느낌이 있으면 사용 횟수를 줄이세요.'],
@@ -1657,7 +1657,7 @@
       image: 'images/drgroot-clinical-relief.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jnR5ThHiU0',
       searchQuery: '닥터그루트 클리니컬 릴리프 지루성',
-      drawback: '350ml에 3만 2천원이라 700ml 제품보다 단가가 두 배 이상이고, 지루성 두피가 아니면 효과를 체감하기 어렵습니다.',
+      drawback: '350ml에 3만 4천원이라 700ml 제품보다 단가가 두 배 이상이고, 지루성 두피가 아니면 효과를 체감하기 어렵습니다.',
       notFor: '건성·민감성 두피, 가성비 대용량을 찾는 분'
     },
     {
@@ -1672,7 +1672,7 @@
       price: 27000,
       listPrice: 31800,
       priceSource: '쿠팡 판매가(2026-12-16 확인)',
-      checkedAt: '2026-12-26',
+      checkedAt: '2026-12-27',
       specs: [
         ['용량', '300ml × 2개'],
         ['대상', '힘없는 모발·볼륨'],
