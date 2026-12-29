@@ -1,8 +1,8 @@
 # 쇼츠 일본 주방·홈 50선
-> 쇼츠·릴스에서 반복해 본 일본 주방·홈 아이템 50가지를 실제 쿠팡 판매가와 사진으로 정리한 큐레이션. 가격 기준 2026-12-28, 5개 분류 각 10개, 세트 6가지, 비교 가이드 5편.
+> 쇼츠·릴스에서 반복해 본 일본 주방·홈 아이템 50가지를 실제 쿠팡 판매가와 사진으로 정리한 큐레이션. 가격 기준 2026-12-30, 5개 분류 각 10개, 세트 6가지, 비교 가이드 5편.
 
 - 사이트: https://plusaction.github.io/japan-shorts-30/
-- 상품 수: 50개 / 가격 범위 3,480원~151,190원 / 합계 1,787,690원
+- 상품 수: 50개 / 가격 범위 3,480원~129,500원 / 합계 1,750,550원
 - 링크: 쿠팡 파트너스(AF8029035) 상품 단축 링크 50개(전 상품 개별 상품 페이지).
 - 가격·재고는 쿠팡 쿠폰과 재고에 따라 달라집니다. 매일 아침 점검에서 갱신합니다.
 
@@ -15,7 +15,7 @@
 
 ## 세트
 - 싱크대 정리 3종(좁은 주방): 3개 합계 152,790원 — 야마자키 슬림2단 식기건조대 + 수전결합 수세미거치대 + 야마자키 회전식 냉장고 트레이
-- 주방 수납 확장 3종(주방 인기): 3개 합계 104,070원 — 야마자키 자석 조미료통 타워 + 야마자키 음식물 봉투 꽂이 + 야마자키 클리너 툴 오거나이저
+- 주방 수납 확장 3종(주방 인기): 3개 합계 104,300원 — 야마자키 자석 조미료통 타워 + 야마자키 음식물 봉투 꽂이 + 야마자키 클리너 툴 오거나이저
 - 첫 자취 조리 3종(자취 시작): 3개 합계 47,720원 — 요시카와 편수냄비 18cm + 시모무라 야채공방 채칼 세트 + 시모무라 무채칼 VSV-02
 - 반찬·도시락 3종(도시락): 3개 합계 94,550원 — 이와키 내열유리 7개 세트 + 이와키 내열유리 3P + 이와키 팩&레인지 800ml
 - 욕실·세탁 3종(욕실 정리): 3개 합계 55,750원 — 야마자키 세제 캡슐 보관함 + 아즈마 배수구 집게·브러시 + 무형광 3중 세탁망 5종
@@ -29,16 +29,16 @@
 - 시모무라 채칼 4종 세트 vs 무채칼: https://plusaction.github.io/japan-shorts-30/guides/shimomura-slicer-vs-mujin.html
 
 ## 50선 요약 (가격 내림차순)
-- 니코트 4인 홈세트 25p — 151,190원 · 4인 가구 한 상 차림을 한 번에 · https://plusaction.github.io/japan-shorts-30/#p=jp-nikot-4in-home25p
 - 파커 아사히 고무 도마 LL — 129,500원 · 일본 식당에서 쓰는 항균 고무 도마 · https://plusaction.github.io/japan-shorts-30/#p=jp-asahimusen-board-ll
+- 니코트 4인 홈세트 25p — 123,000원 · 4인 가구 한 상 차림을 한 번에 · https://plusaction.github.io/japan-shorts-30/#p=jp-nikot-4in-home25p
 - 야마자키 슬림2단 식기건조대 — 114,000원 · 싱크대 옆 좁은 틈에 접시 12장 · https://plusaction.github.io/japan-shorts-30/#p=yamazaki-tower-dish-rack
 - 하세가와 소프트 도마 — 85,900원 · 칼날이 덜 죽고 물이 스며들지 않는 도마 · https://plusaction.github.io/japan-shorts-30/#p=hasegawa-cutting-board
 - 시모무라 류지 셰프나이프 — 78,830원 · 일본 셰프용 올스텐 우도(규토) · https://plusaction.github.io/japan-shorts-30/#p=jp-shimomura-chef-knife
 - 이와키 어반 클리어팩 — 66,230원 · 그라탕 접시까지 되는 7개 세트 · https://plusaction.github.io/japan-shorts-30/#p=iwaki-urban7
 - 요시카와 튀김냄비 20cm — 56,390원 · 기름 600ml로 튀기는 전용 냄비 · https://plusaction.github.io/japan-shorts-30/#p=yoshikawa-tempura-pot
-- 니코트 2인 홈세트 10p — 56,150원 · 밥그릇부터 앞접시까지 2인 기본 구성 · https://plusaction.github.io/japan-shorts-30/#p=jp-nikot-2in-home10p
-- 야마자키 클리너 툴 오거나이저 — 50,770원 · 청소도구를 한 통에 세워 보관 · https://plusaction.github.io/japan-shorts-30/#p=yamazaki-cleaner-organizer
+- 야마자키 클리너 툴 오거나이저 — 51,000원 · 청소도구를 한 통에 세워 보관 · https://plusaction.github.io/japan-shorts-30/#p=yamazaki-cleaner-organizer
 - 이와노 반달 도마 D형 — 49,500원 · 반달형 고무 도마, 싱크대에 세워 보관 · https://plusaction.github.io/japan-shorts-30/#p=jp-iwano-elastomer-board
+- 니코트 2인 홈세트 10p — 47,850원 · 밥그릇부터 앞접시까지 2인 기본 구성 · https://plusaction.github.io/japan-shorts-30/#p=jp-nikot-2in-home10p
 - 이와키 팩&레인지 3종 — 46,950원 · 200ml 4개 + 500ml 2개 + 1.2L · https://plusaction.github.io/japan-shorts-30/#p=iwaki-pack3
 - 이와키 내열유리 7개 세트 — 45,610원 · 반찬·국·소분까지 한 번에 · https://plusaction.github.io/japan-shorts-30/#p=iwaki-7set
 - 무인양품 스테인리스 트레이 S — 43,560원 · 주방·욕실 공통으로 쓰는 스텐 트레이 · https://plusaction.github.io/japan-shorts-30/#p=jp-muji-steel-tray-s
@@ -57,7 +57,7 @@
 - 무인양품 목제 트레이 — 28,460원 · 컵과 소품을 한 자리에 · https://plusaction.github.io/japan-shorts-30/#p=nitori-wood-tray
 - 카오 퀵클 세면대 클리너 3개 — 27,900원 · 세면대 물때·비누때 전용 클리너 · https://plusaction.github.io/japan-shorts-30/#p=jp-kao-quickle-3p
 - 요시카와 편수냄비 18cm — 26,670원 · 라면·국·죽 한 그릇 · https://plusaction.github.io/japan-shorts-30/#p=yoshikawa-stainless-pot
-- 메종오브제 모루 면기 4종 — 24,800원 · 일본풍 면기 4색, 라면·우동·덮밥용 · https://plusaction.github.io/japan-shorts-30/#p=jp-maisonobjet-moru-menki
+- 메종오브제 모루 면기 4종 — 23,920원 · 일본풍 면기 4색, 라면·우동·덮밥용 · https://plusaction.github.io/japan-shorts-30/#p=jp-maisonobjet-moru-menki
 - 야마자키 자석 칫솔 홀더 5구 — 21,670원 · 철제 벽면에 붙이는 5구 홀더 · https://plusaction.github.io/japan-shorts-30/#p=magnet-toothbrush-holder
 - 니토리 무소음 시계 26cm — 20,270원 · 째깍 소리 없는 무소음 초침 · https://plusaction.github.io/japan-shorts-30/#p=nitori-silent-clock
 - 이노마타 냉장고 바스켓 5개 — 19,690원 · 냉장고 선반을 5개 바스켓으로 구획 · https://plusaction.github.io/japan-shorts-30/#p=jp-inomata-fridge-basket
