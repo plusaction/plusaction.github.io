@@ -1,0 +1,71 @@
+# 플러스저널 og JPG 자동 생성
+name: og-jpg
+
+on:
+  push:
+    paths:
+      - "magazine/images/*-hero.svg"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: og-jpg
+  cancel-in-progress: false
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Extract JPEG from hero SVG wrappers
+        shell: python
+        run: |
+          import base64, glob, os, re, sys
+
+          pattern = re.compile(r'data:image/jpeg;base64,([A-Za-z0-9+/=\s]+)')
+          changed, skipped, failed = [], [], []
+
+          for svg_path in sorted(glob.glob("magazine/images/*-hero.svg")):
+              jpg_path = svg_path[: -len(".svg")] + ".jpg"
+              text = open(svg_path, encoding="utf-8").read()
+              m = pattern.search(text)
+              if not m:
+                  failed.append(f"{svg_path}: base64 JPEG 없음")
+                  continue
+              try:
+                  data = base64.b64decode(re.sub(r"\s+", "", m.group(1)), validate=True)
+              except Exception as e:
+                  failed.append(f"{svg_path}: base64 디코딩 실패 {e}")
+                  continue
+              if not (data.startswith(b"\xff\xd8") and data.endswith(b"\xff\xd9")):
+                  failed.append(f"{svg_path}: JPEG 헤더/종료 마커 불일치 ({len(data)} bytes)")
+                  continue
+              if os.path.exists(jpg_path) and open(jpg_path, "rb").read() == data:
+                  skipped.append(jpg_path)
+                  continue
+              with open(jpg_path, "wb") as f:
+                  f.write(data)
+              changed.append(f"{jpg_path} ({len(data)} bytes)")
+
+          print(f"변경/생성 {len(changed)}개, 동일해 건너뜀 {len(skipped)}개, 실패 {len(failed)}개")
+          for line in changed:
+              print("  +", line)
+          for line in failed:
+              print("  !", line)
+          if failed:
+              sys.exit(1)
+
+      - name: Commit JPGs if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add magazine/images/*-hero.jpg
+          if git diff --cached --quiet; then
+            echo "변경 없음 — 커밋 생략"
+            exit 0
+          fi
+          git commit -m "og JPG 자동 생성: hero SVG에서 추출"
+          git push || { git pull --rebase origin "${GITHUB_REF_NAME}" && git push; }
