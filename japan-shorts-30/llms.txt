@@ -1,8 +1,8 @@
 # 쇼츠 일본 주방·홈 50선
-> 쇼츠·릴스에서 반복해 본 일본 주방·홈 아이템 50가지를 실제 쿠팡 판매가와 사진으로 정리한 큐레이션. 가격 기준 2026-12-30, 5개 분류 각 10개, 세트 6가지, 비교 가이드 5편.
+> 쇼츠·릴스에서 반복해 본 일본 주방·홈 아이템 50가지를 실제 쿠팡 판매가와 사진으로 정리한 큐레이션. 가격 기준 2026-12-31, 5개 분류 각 10개, 세트 6가지, 비교 가이드 5편.
 
 - 사이트: https://plusaction.github.io/japan-shorts-30/
-- 상품 수: 50개 / 가격 범위 3,480원~129,500원 / 합계 1,750,550원
+- 상품 수: 50개 / 가격 범위 3,480원~129,500원 / 합계 1,753,740원
 - 링크: 쿠팡 파트너스(AF8029035) 상품 단축 링크 50개(전 상품 개별 상품 페이지).
 - 가격·재고는 쿠팡 쿠폰과 재고에 따라 달라집니다. 매일 아침 점검에서 갱신합니다.
 
@@ -36,9 +36,9 @@
 - 시모무라 류지 셰프나이프 — 78,830원 · 일본 셰프용 올스텐 우도(규토) · https://plusaction.github.io/japan-shorts-30/#p=jp-shimomura-chef-knife
 - 이와키 어반 클리어팩 — 66,230원 · 그라탕 접시까지 되는 7개 세트 · https://plusaction.github.io/japan-shorts-30/#p=iwaki-urban7
 - 요시카와 튀김냄비 20cm — 56,390원 · 기름 600ml로 튀기는 전용 냄비 · https://plusaction.github.io/japan-shorts-30/#p=yoshikawa-tempura-pot
+- 니코트 2인 홈세트 10p — 51,040원 · 밥그릇부터 앞접시까지 2인 기본 구성 · https://plusaction.github.io/japan-shorts-30/#p=jp-nikot-2in-home10p
 - 야마자키 클리너 툴 오거나이저 — 51,000원 · 청소도구를 한 통에 세워 보관 · https://plusaction.github.io/japan-shorts-30/#p=yamazaki-cleaner-organizer
 - 이와노 반달 도마 D형 — 49,500원 · 반달형 고무 도마, 싱크대에 세워 보관 · https://plusaction.github.io/japan-shorts-30/#p=jp-iwano-elastomer-board
-- 니코트 2인 홈세트 10p — 47,850원 · 밥그릇부터 앞접시까지 2인 기본 구성 · https://plusaction.github.io/japan-shorts-30/#p=jp-nikot-2in-home10p
 - 이와키 팩&레인지 3종 — 46,950원 · 200ml 4개 + 500ml 2개 + 1.2L · https://plusaction.github.io/japan-shorts-30/#p=iwaki-pack3
 - 이와키 내열유리 7개 세트 — 45,610원 · 반찬·국·소분까지 한 번에 · https://plusaction.github.io/japan-shorts-30/#p=iwaki-7set
 - 무인양품 스테인리스 트레이 S — 43,560원 · 주방·욕실 공통으로 쓰는 스텐 트레이 · https://plusaction.github.io/japan-shorts-30/#p=jp-muji-steel-tray-s
