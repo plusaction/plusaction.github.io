@@ -23,12 +23,12 @@
 86000
 ],
 "camp365-ptc-heater": [
-74000,
 68990,
 68960,
 68920,
 68890,
-68860
+68860,
+68830
 ],
 "camp365-roll-table": [
 41790,
@@ -61,13 +61,16 @@
 ],
 "coleman-tough-screen-4p": [
 89510,
-88880
+88880,
+136740
 ],
 "ecoflow-400w-solar": [
-406260
+406260,
+529750
 ],
 "ecoflow-delta-pro-3": [
-2969000
+2969000,
+2932100
 ],
 "ecoflow-river-2": [
 349000
@@ -85,7 +88,8 @@
 148000
 ],
 "helinox-chair-one": [
-87990
+87990,
+87800
 ],
 "helinox-table-one": [
 59000
@@ -131,7 +135,8 @@
 ],
 "kovea-alpine-cookware": [
 42500,
-45500
+45500,
+43200
 ],
 "kovea-gas-heater": [
 75000
@@ -156,16 +161,19 @@
 699000
 ],
 "snowpeak-gigapower-stove": [
-75240
+75240,
+81000
 ],
 "snowpeak-igt-frame": [
-189900
+189900,
+180410
 ],
 "snowpeak-landlock-m": [
 456900
 ],
 "snowpeak-low-chair": [
-28500
+28500,
+29900
 ],
 "snowpeak-mini-hozuki": [
 26100
